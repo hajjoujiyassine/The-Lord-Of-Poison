@@ -25,16 +25,8 @@ class Icon_Menu{
     public:
 
         vector<Texture> Icon_Description_Menu_Texture ;
-        vector<Texture> Icon_Soul_Menu_Texture ;
-
         vector<optional<Sprite>> Icon_Description_Menu_Sprite;
-        vector<vector<optional<Sprite>>> Icon_Soul_Menu_Sprite;
 
-        vector<int> Count_Soul_Animation_Menu;
-        vector<Clock> Clock_Soul_Animation_Menu;
-
-        vector<tuple< int , int , string , float , float , float , float , Color >>  Path_Soul_Menu;
-        
         Icon_Menu();
         void Icon_Draw_Menu(RenderWindow &window);
 };
@@ -45,7 +37,7 @@ class Frame_Menu : virtual public Page_System , virtual public Icon_Menu {
         vector<ConvexShape> Frame_Description_Menu;
         vector<ConvexShape> Frame_Location_Menu;
 
-        vector<tuple< int , float , float , float , float , float , float , Color , Color , int >> Path_Location;
+        vector<tuple< int , float , float , float , float , float , float , Color , int >> Path_Location;
         
         Frame_Menu();
         void Frame_Draw_Menu(RenderWindow &window);
