@@ -2,7 +2,7 @@
 
     Background_Menu::Background_Menu() {
                     
-        if (!Background_Menu_Texture.loadFromFile("assets/Background/BackgroundMenu.png")){}
+        if (!Background_Menu_Texture.loadFromFile("assets/Background/BackgroundMenu1.png")){}
             Background_Menu_Sprite.emplace(Background_Menu_Texture);
     }
 
@@ -13,7 +13,6 @@
             { 0 , "Select"        , 100 , 100  , 866  , 0.35 , 0.3  } , 
             { 1 , "Move Up/Down"  , 100 , 100  , 926  , 0.35 , 0.3  } , 
             { 2 , "Confirm"       , 100 , 100  , 986  , 0.35 , 0.3  } , 
-            { 3 , "Demo"          , 100 , 1130 , 355  , 0.55 , 0.45 } , 
     
         }; 
         
@@ -45,15 +44,14 @@
 
     Icon_Menu::Icon_Menu(){
                     
-        Icon_Description_Menu_Texture.resize(4);
-        Icon_Description_Menu_Sprite.resize(4);
+        Icon_Description_Menu_Texture.resize(3);
+        Icon_Description_Menu_Sprite.resize(3);
         
         vector<tuple< int , string , float , float , float , float , Color >>  Path_Description = { 
 
-            { 0 , "Title.png"  , 625  , 75   , 0.45 , 0.35 , Color(255,255,255,200) } ,
-            { 1 , "Left.png"   , 40   , 862  , 0.7  , 0.7  , Color(255,255,255)     } , 
-            { 2 , "Scroll.png" , 40   , 924  , 0.7  , 0.7  , Color(255,255,255)     } ,
-            { 3 , "Right.png"  , 40   , 982  , 0.7  , 0.7  , Color(255,255,255)     } , 
+            { 0 , "Left.png"   , 40   , 862  , 0.7  , 0.7  , Color(255,255,255)     } , 
+            { 1 , "Scroll.png" , 40   , 924  , 0.7  , 0.7  , Color(255,255,255)     } ,
+            { 2 , "Right.png"  , 40   , 982  , 0.7  , 0.7  , Color(255,255,255)     } , 
 
         };
 
@@ -266,14 +264,16 @@
 
         vector<tuple< int , int , Color , Color , Color , Color >> Path_Hover = {
         
-            { 1 , 0 , Color(0,15,109) , Color(255,255,255) , Color(0,15,109), Color(255,255,255) } ,
-            { 1 , 1 , Color(0, 4, 31) , Color(0, 0, 0,230) , Color(0,15,109), Color(255,255,255) } ,
-            { 2 , 2 , Color(0,15,109) , Color(255,255,255) , Color(0,15,109), Color(255,255,255) } ,
-            { 2 , 3 , Color(0, 4, 31) , Color(0, 0, 0,230) , Color(0,15,109), Color(255,255,255) } ,
-            { 3 , 4 , Color(0,15,109) , Color(255,255,255) , Color(0,15,109), Color(255,255,255) } ,
-            { 3 , 5 , Color(0, 4, 31) , Color(0, 0, 0,230) , Color(0,15,109), Color(255,255,255) } ,
+            { 1 , 0 , Color(0, 124, 25) , Color(255,255,255) , Color(0, 124, 25), Color(255,255,255) } ,
+            { 1 , 1 , Color(6,75,2) , Color(0, 0, 0,230) , Color(0, 124, 25), Color(255,255,255) } ,
+            { 2 , 2 , Color(0, 124, 25) , Color(255,255,255) , Color(0, 124, 25), Color(255,255,255) } ,
+            { 2 , 3 , Color(6,75,2) , Color(0, 0, 0,230) , Color(0, 124, 25), Color(255,255,255) } ,
+            { 3 , 4 , Color(0, 124, 25) , Color(255,255,255) , Color(0, 124, 25), Color(255,255,255) } ,
+            { 3 , 5 , Color(6,75,2) , Color(0, 0, 0,230) , Color(0, 124, 25), Color(255,255,255) } ,
 
         };
+
+        //rgb(0, 124, 25)
 
         for( auto [ Hover , Index ,  Rgb , Rgba ,OutRgb , OutRgba ] : Path_Hover ){
 
