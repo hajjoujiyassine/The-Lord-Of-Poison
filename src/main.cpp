@@ -10,9 +10,7 @@
                 My_Classe.Event_Location(*event);
             }
 
-            //(2,14,20)
-            //(0, 10, 12)
-            My_Classe.window.clear(Color(0,10,12));
+            My_Classe.window.clear(Color(0,0,0));
             My_Classe.Display_Location();
             My_Classe.window.display();
         }

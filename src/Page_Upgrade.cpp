@@ -524,271 +524,69 @@
 
     }
 
-     void Page_Upgrade::Animation_Actuel_Upgrade()
-{
-    // =====================================================
-    // INITIALISATION
-    // =====================================================
-
-    if (!Animation_Initialized)
-    {
-        const int Number_Of_Circles = 100;
-
-        circle_Animation.resize(Number_Of_Circles);
-        velocities_Animation.resize(Number_Of_Circles);
-        phases_Animation.resize(Number_Of_Circles);
-
-        for (int i = 0; i < Number_Of_Circles; i++)
-        {
-            // ---------------------------------------------
-            // Position
-            // ---------------------------------------------
-
-            float Position_X =
-                static_cast<float>(rand() % 1920);
-
-            float Position_Y =
-                static_cast<float>(rand() % 1080);
-
-            // ---------------------------------------------
-            // Radius
-            // ---------------------------------------------
-
-            float Radius =
-                2.f + static_cast<float>(rand() % 10);
-
-            // ---------------------------------------------
-            // Alpha
-            // ---------------------------------------------
-
-            int Alpha =
-                50 + rand() % 120;
-
-            // ---------------------------------------------
-            // Vitesse
-            // ---------------------------------------------
-
-            float speedX =
-                -20.f + static_cast<float>(rand() % 41);
-
-            float speedY =
-                -20.f + static_cast<float>(rand() % 41);
-
-            // ---------------------------------------------
-            // Circle
-            // ---------------------------------------------
-
-            circle_Animation[i].setRadius(Radius);
-
-            circle_Animation[i].setOrigin(
-                sf::Vector2f(Radius, Radius)
-            );
-
-            circle_Animation[i].setPosition(
-                sf::Vector2f(
-                    Position_X,
-                    Position_Y
-                )
-            );
-
-            // ---------------------------------------------
-            // SKY BLUE
-            // ---------------------------------------------
-
-            circle_Animation[i].setFillColor(
-                sf::Color(
-                    80,
-                    200,
-                    255,
-                    static_cast<std::uint8_t>(Alpha)
-                )
-            );
-
-            // ---------------------------------------------
-            // Velocity
-            // ---------------------------------------------
-
-            velocities_Animation[i] =
-                sf::Vector2f(
-                    speedX,
-                    speedY
-                );
-
-            // ---------------------------------------------
-            // Phase
-            // ---------------------------------------------
-
-            phases_Animation[i] =
-                static_cast<float>(rand() % 628) / 100.f;
-        }
-
-        Animation_Initialized = true;
-
-        clock_Animation.restart();
-    }
-
-    // =====================================================
-    // DELTA TIME
-    // =====================================================
-
-    float dt =
-        clock_Animation.restart().asSeconds();
-
-    // Évite un gros déplacement après un freeze
-    if (dt > 0.05f)
-        dt = 0.05f;
-
-    // =====================================================
-    // ANIMATION
-    // =====================================================
-
-    for (std::size_t i = 0;
-         i < circle_Animation.size();
-         i++)
-    {
-        // ---------------------------------------------
-        // Déplacement
-        // ---------------------------------------------
-
-        circle_Animation[i].move(
-            velocities_Animation[i] * dt
-        );
-
-        // ---------------------------------------------
-        // Animation de pulsation
-        // ---------------------------------------------
-
-        phases_Animation[i] += dt * 2.f;
-
-        float scale =
-            0.75f +
-            0.25f *
-            std::sin(phases_Animation[i]);
-
-        circle_Animation[i].setScale(
-            sf::Vector2f(
-                scale,
-                scale
-            )
-        );
-
-        // ---------------------------------------------
-        // Position actuelle
-        // ---------------------------------------------
-
-        sf::Vector2f pos =
-            circle_Animation[i].getPosition();
-
-        // =================================================
-        // RESPAWN
-        // =================================================
-
-        if (
-            pos.x < -100.f ||
-            pos.x > 2020.f ||
-            pos.y < -100.f ||
-            pos.y > 1180.f
-        )
-        {
-            pos.x =
-                static_cast<float>(rand() % 1920);
-
-            pos.y =
-                static_cast<float>(rand() % 1080);
-
-            circle_Animation[i].setPosition(pos);
-
-            // Nouvelle vitesse
-            velocities_Animation[i] =
-                sf::Vector2f(
-                    -20.f +
-                        static_cast<float>(rand() % 41),
-
-                    -20.f +
-                        static_cast<float>(rand() % 41)
-                );
-
-            // Nouvelle phase
-            phases_Animation[i] =
-                static_cast<float>(
-                    rand() % 628
-                ) / 100.f;
-        }
-    }
-
-    // =====================================================
-    // DRAW
-    // =====================================================
-
-    for (auto& circle : circle_Animation)
-    {
-        window.draw(circle);
-    }
-}
-
-
-    // void Page_Upgrade::Animation_Actuel_Upgrade(){
+    void Page_Upgrade::Animation_Actuel_Upgrade(){
     
-    //     if (!Animation_Initialized){
+        if (!Animation_Initialized){
 
-    //         circle_Animation.resize(100);
-    //         velocities_Animation.resize(100);
-    //         phases_Animation.resize(100);
+            const int Number_Of_Circles = 150;
 
-    //         for (int i = 0; i < 100; i++){
+            circle_Animation.resize(Number_Of_Circles);
+            velocities_Animation.resize(Number_Of_Circles);
+            phases_Animation.resize(Number_Of_Circles);
 
-    //             float Position_X = rand() % 1920;
-    //             float Position_Y = rand() % 1080;
+            for (int i = 0; i < Number_Of_Circles; i++){
 
-    //             float Radius = 2.f + rand() % 10;
-    //             int Alpha = 50 + rand() % 120;
+                float Position_X = static_cast<float>(rand() % 1920);
+                float Position_Y = static_cast<float>(rand() % 1080);
+                float Radius = 1.f + static_cast<float>(rand() % 5);
+                int Alpha = 50 + rand() % 120;
+                float speedX = -20.f + static_cast<float>(rand() % 41);
+                float speedY = -20.f + static_cast<float>(rand() % 41);
 
-    //             float speedX = -20.f + rand() % 41;
-    //             float speedY = -20.f + rand() % 41;
+                circle_Animation[i].setRadius(Radius);
+                circle_Animation[i].setOrigin(Vector2f(Radius, Radius));
+                circle_Animation[i].setPosition(Vector2f(Position_X,Position_Y));
+                circle_Animation[i].setFillColor(Color(255,255,255,static_cast<uint8_t>(Alpha)));
 
-    //             circle_Animation[i].setRadius(Radius);
-    //             circle_Animation[i].setPosition({ Position_X , Position_Y });
-    //             circle_Animation[i].setFillColor( Color(255, 255, 255, Alpha) );
+                velocities_Animation[i] = Vector2f(speedX,speedY);
+                phases_Animation[i] = static_cast<float>(rand() % 628) / 100.f;
 
-    //             velocities_Animation[i] = { speedX , speedY };
-    //             phases_Animation[i] = rand() % 628 / 100.f;
+            }
 
-    //         }
+            Animation_Initialized = true;
+            clock_Animation.restart();
+        }
 
-    //         Animation_Initialized = true;
-    //         clock_Animation.restart();
-    //     }
+        float dt = clock_Animation.restart().asSeconds();
 
-    //     float dt = clock_Animation.restart().asSeconds();
+        if (dt > 0.05f)
+            dt = 0.05f;
 
-    //     for (size_t i = 0; i < circle_Animation.size(); i++){
+        for (size_t i = 0;i < circle_Animation.size();i++){
 
-    //         circle_Animation[i].move( velocities_Animation[i] * dt );
-    //         phases_Animation[i] += dt * 2.f;
-
-    //         float scale = 0.75f + 0.25f * sin(phases_Animation[i]);
-    //         circle_Animation[i].setScale({ scale , scale });
-
-    //         Vector2f pos = circle_Animation[i].getPosition();
-
-    //         if (pos.x < -100.f || pos.x > 2020.f || pos.y < -100.f || pos.y > 1180.f){
-
-    //             pos.x = rand() % 1920;
-    //             pos.y = rand() % 1080;
-
-    //             circle_Animation[i].setPosition(pos);
-
-    //             velocities_Animation[i] = { -20.f + rand() % 41 , -20.f + rand() % 41 };
-
-    //             phases_Animation[i] = rand() % 628 / 100.f;
-    //         }
+            circle_Animation[i].move(velocities_Animation[i] * dt);
+            phases_Animation[i] += dt * 2.f;
+            float scale = 0.75f + 0.25f * sin(phases_Animation[i]);
             
-    //     }
+            circle_Animation[i].setScale(Vector2f(scale,scale));
+            Vector2f pos = circle_Animation[i].getPosition();
 
-    //     for (auto& c : circle_Animation)
-    //         window.draw(c);
-    
-    // }
+            if ( pos.x < -100.f || pos.x > 2020.f || pos.y < -100.f || pos.y > 1180.f ){
+                
+                pos.x = static_cast<float>(rand() % 1920);
+                pos.y = static_cast<float>(rand() % 1080);
+                circle_Animation[i].setPosition(pos);
+                velocities_Animation[i] = Vector2f(-20.f + static_cast<float>(rand() % 41),-20.f + static_cast<float>(rand() % 41));
+
+                phases_Animation[i] = static_cast<float>(rand() % 628) / 100.f;
+            }
+
+        }
+
+        for (auto& circle : circle_Animation)
+            window.draw(circle);
+        
+    }
 
     void Frame_Upgrade::Frame_Option_Upgrade( RenderWindow &window , bool Is_Unlocks_Skills , vector<bool> &Is_Draw_Skills , vector<int> Tab_Rectangle, vector<int> Tab_Circle ) {
 
