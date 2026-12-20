@@ -1,6 +1,16 @@
 #pragma once
 #include "../include/Page_System.h"
 
+class Background_Upgrade{
+    public :
+
+        Texture Background_Upgrade_Texture ;
+        optional<Sprite> Background_Upgrade_Sprite;
+
+        Background_Upgrade();
+        void Background_Draw_Upgrade(RenderWindow &window);
+        
+};
 class Text_Upgrade  : virtual public Page_System{
     public :
 
@@ -45,7 +55,7 @@ class Frame_Upgrade :public Icon_Upgrade , virtual public Page_System{
         void Frame_Draw_Upgrade(RenderWindow &window);
 };
 
-class Page_Upgrade : public Text_Upgrade , public Frame_Upgrade , virtual public Page_System {
+class Page_Upgrade : public Text_Upgrade , public Frame_Upgrade , virtual public Page_System , public Background_Upgrade{
 
     public:
 

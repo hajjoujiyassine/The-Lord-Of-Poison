@@ -1,12 +1,21 @@
 #include "../include/Page_Upgrade.h"
 
+    Background_Upgrade::Background_Upgrade() {
+                    
+        if (!Background_Upgrade_Texture.loadFromFile("assets/Background/BackgroundUpgrade.png")){}
+            Background_Upgrade_Sprite.emplace(Background_Upgrade_Texture);
+
+    }
+
     Text_Upgrade::Text_Upgrade(){
       
         vector<tuple< int , string , int , float , float , float , float >> Path_Discription = {
             
-            { 0 , "Upgrade"       , 100 , 120  , 740 , 0.35 , 0.3  } , { 1 , "Zoom In/Out"   , 100 , 120  , 815 , 0.35 , 0.3  } , 
-            { 2 , "Default State" , 100 , 120  , 890 , 0.35 , 0.3  } , { 3 , "Menu"          , 100 , 120  , 965 , 0.35 , 0.3  } , 
-            { 4 , "Start"         , 100 , 1600 , 915 , 0.75 , 0.55 } ,
+            { 0 , "Upgrade"        , 100 , 100  , 806  , 0.35 , 0.3  } , 
+            { 1 , "Zoom In/Out"    , 100 , 100  , 866  , 0.35 , 0.3  } , 
+            { 2 , "Default State"  , 100 , 100  , 926  , 0.35 , 0.3  } , 
+            { 3 , "Menu"           , 100 , 100  , 986  , 0.35 , 0.3  } ,
+            { 4 , "Start"          , 100 , 1625 , 915  , 0.55 , 0.5  } ,
         
         }; 
         
@@ -20,10 +29,13 @@
 
         vector<tuple<  int , string , int , float , float , float , float >> Path_Coins = {
             
-            { 0 , "0" , 100 , 110 , 55  , 0.3 , 0.3 } , { 1 , "0" , 100 , 110 , 125 , 0.3 , 0.3 } ,
-            { 2 , "0" , 100 , 110 , 195 , 0.3 , 0.3 } , { 3 , "0" , 100 , 110 , 265 , 0.3 , 0.3 } ,
-            { 4 , "0" , 100 , 110 , 335 , 0.3 , 0.3 } , { 5 , "0" , 100 , 110 , 405 , 0.3 , 0.3 } ,
-        
+            { 0 , "0" , 100 , 90   , 55 , 0.25 , 0.25 } , 
+            { 1 , "0" , 100 , 310  , 55 , 0.25 , 0.25 } ,
+            { 2 , "0" , 100 , 530  , 55 , 0.25 , 0.25 } , 
+            { 3 , "0" , 100 , 750  , 55 , 0.25 , 0.25 } ,
+            { 4 , "0" , 100 , 970  , 55 , 0.25 , 0.25 } , 
+            { 5 , "0" , 100 , 1190 , 55 , 0.25 , 0.25 } ,
+            
         };
 
         for( auto [ Index , Content , Size , Position_X , Position_Y , Size_X , Size_Y ] : Path_Coins ){
@@ -52,18 +64,21 @@
 
     Icon_Upgrade::Icon_Upgrade()  {
 
-        Icon_Discription_Upgrade_Texture.resize(4);
+        Icon_Discription_Upgrade_Texture.resize(5);
         Icon_Coins_Upgrade_Texture.resize(12);
         Icon_Skills_Upgrade_Texture.resize(19);
 
-        Icon_Discription_Upgrade_Sprite.resize(4);
+        Icon_Discription_Upgrade_Sprite.resize(5);
         Icon_Coins_Upgrade_Sprite.resize(12);
         Icon_Skills_Upgrade_Sprite.resize(103);
 
         vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
-            { 0 , "Left.png"    , 50   , 730 , 0.8  , 0.8  } , { 1 , "Scroll.png"  , 50   , 805 , 0.8  , 0.8  } ,
-            { 2 , "Right.png"   , 50   , 882 , 0.9  , 0.8  } , { 3 , "ESC.png"     , 47.5 , 955 , 0.9  , 0.8  } ,
+            { 0 , "Left.png"     , 40 , 802 , 0.7  , 0.7 } , 
+            { 1 , "Scroll.png"   , 40 , 864 , 0.7  , 0.7 } ,
+            { 2 , "Right.png"    , 40 , 922 , 0.7  , 0.7 } , 
+            { 3 , "Esc.png"      , 40 , 982 , 0.7  , 0.7 } ,
+            { 4 , "Settings.png" , 1815 , 50 , 0.6  , 0.6 } ,  
 
         };
 
@@ -79,18 +94,20 @@
 
         vector<tuple< int , int , string , float , float , float  >>  Path_Coins = { 
 
-            { 0  , 0 , "Poison1.png" , 40 , 47  , 1.4 } , 
+            { 0  , 0 , "Poison1.png" , 40 , 50  , 1.2 } , 
+            { 1  , 1 , "Poison2.png" , 260 , 50 , 1.2 } , 
+            { 2  , 2 , "Poison3.png" , 480 , 50 , 1.2 } ,
+            { 3  , 3 , "Poison4.png" , 700 , 50 , 1.2 } , 
+            { 4  , 4 , "Poison5.png" , 920 , 50 , 1.2 } ,
+            { 5  , 5 , "Poison6.png" , 1140 , 50 , 1.2 } , 
+
             { 6  , 0 , "Poison1.png" , 40 , 45  , 0.6 } ,   
-            { 1  , 1 , "Poison2.png" , 40 , 117 , 1.4 } , 
-            { 7  , 1 , "Poison2.png" , 40 , 115 , 0.6 } , 
-            { 2  , 2 , "Poison3.png" , 40 , 187 , 1.4 } , 
+            { 7  , 1 , "Poison2.png" , 40 , 115 , 0.6 } ,   
             { 8  , 2 , "Poison3.png" , 40 , 185 , 0.6 } , 
-            { 3  , 3 , "Poison4.png" , 40 , 257 , 1.4 } , 
             { 9  , 3 , "Poison4.png" , 40 , 255 , 0.6 } , 
-            { 4  , 4 , "Poison5.png" , 40 , 327 , 1.4 } , 
             { 10 , 4 , "Poison5.png" , 40 , 325 , 0.6 } ,
-            { 5  , 5 , "Poison6.png" , 40 , 397 , 1.4 } , 
             { 11 , 5 , "Poison6.png" , 40 , 397 , 0.65 } ,
+
 
         };
         
@@ -177,78 +194,79 @@
 
     Frame_Upgrade::Frame_Upgrade(){
 
-        Frame_Description_Upgrade.resize(10);
+        Frame_Description_Upgrade.resize(12);
         Frame_Coins_Upgrade.resize(12);
         Frame_Skills_Upgrade.resize(2);
         
         Frame_Rectangle_Upgrade.resize(126);
         Frame_Circle_Upgrade.resize(103);
        
-        vector<tuple< int , float , float , float , float , float , float , Color , Color >> Path_Description = {
+        vector<tuple< int , float , float , float , float , float , float , Color >> Path_Description = {
         
-            { 0  , 2 , 30 , 955 , 200 , 65  , 12 , Color(41, 132, 64,100) , Color(41, 132, 64,100) } ,
-            { 1  , 2 , 35 , 950 , 200 , 65  , 12 , Color(0, 0, 0, 220 )   , Color(41, 132, 64,100) } ,
-            { 2  , 2 , 30 , 880 , 340 , 65  , 12 , Color(41, 132, 64,100) , Color(41, 132, 64,100) } , 
-            { 3  , 2 , 35 , 875 , 340 , 65  , 12 , Color(0, 0, 0, 220 )   , Color(41, 132, 64,100) } , 
-            { 4  , 2 , 30 , 805 , 315 , 65  , 12 , Color(41, 132, 64,100) , Color(41, 132, 64,100) } ,
-            { 5  , 2 , 35 , 800 , 315 , 65  , 12 , Color(0, 0, 0, 220 )   , Color(41, 132, 64,100) } ,
-            { 6  , 2 , 30 , 730 , 250 , 65  , 12 , Color(41, 132, 64,100) , Color(41, 132, 64,100) } , 
-            { 7  , 2 , 35 , 725 , 250 , 65  , 12 , Color(0, 0, 0, 220 )   , Color(41, 132, 64,100) } , 
             
-            { 8  , 2 , 1560 , 900 , 280 , 105 , 12 , Color(41, 132, 64,100) , Color(41, 132, 64,100) } ,
-            { 9  , 2 , 1560 , 900 , 280 , 95  , 12 , Color(0, 0, 0, 220 )   , Color(41, 132, 64,100) } ,
+            { 0  , 2 , 30   , 983 , 170 , 50 , 12 , Color(255,255,255) } ,
+            { 1  , 2 , 33   , 980 , 170 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 2  , 2 , 30   , 923 , 320 , 50 , 12 , Color(255,255,255) } ,
+            { 3  , 2 , 33   , 920 , 320 , 50 , 12 , Color(0  , 0 , 0 ,220) } , 
+            { 4  , 2 , 30   , 863 , 300 , 50 , 12 , Color(255,255,255) } ,
+            { 5  , 2 , 33   , 860 , 300 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 6  , 2 , 30   , 803 , 230 , 50 , 12 , Color(255,255,255) } ,
+            { 7  , 2 , 33   , 800 , 230 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 8  , 2 , 1560 , 900 , 280 , 102, 12 , Color(255,255,255) } ,
+            { 9  , 2 , 1560 , 900 , 280 , 95 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 10 , 2 , 1800 , 43  , 70  , 53 , 12 , Color(255,255,255) } ,
+            { 11 , 2 , 1800 , 43  , 70  , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
             
         };
 
-        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba , Outline ] : Path_Description){
+        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Description){
               
             Frame_Edge_System( Frame_Description_Upgrade[Index] , Size_X , Size_Y ,Radius );
             Frame_Description_Upgrade[Index].setPosition({ Position_X, Position_Y });
             Frame_Description_Upgrade[Index].setOutlineThickness( Thickness );
-            Frame_Description_Upgrade[Index].setOutlineColor( Outline );
             Frame_Description_Upgrade[Index].setFillColor( Rgba );
             
         }
 
-        vector<tuple< int , float , float , float , float , float , float , Color , Color >> Path_Coins = {
+        vector<tuple< int , float , float , float , float , float , float , Color >> Path_Coins = {
            
-            { 0  , 2 , 20 , 45  , 250 , 60 , 12 , Color(4,82,33, 150)  ,  Color(41, 132, 64,100) } ,
-            { 6  , 2 , 25 , 40  , 250 , 60 , 12 , Color(0, 0, 0, 220 ) ,  Color(41, 132, 64,100) } ,
-            { 1  , 2 , 20 , 115 , 250 , 60 , 12 , Color(4,82,33, 150)  ,  Color(41, 132, 64,100) } ,
-            { 7  , 2 , 25 , 110 , 250 , 60 , 12 , Color(0, 0, 0, 220 ) ,  Color(41, 132, 64,100) } ,
-            { 2  , 2 , 20 , 185 , 250 , 60 , 12 , Color(4,82,33, 150)  ,  Color(41, 132, 64,100) } ,
-            { 8  , 2 , 25 , 180 , 250 , 60 , 12 , Color(0, 0, 0, 220 ) ,  Color(41, 132, 64,100) } ,
-            { 3  , 2 , 20 , 255 , 250 , 60 , 12 , Color(4,82,33, 150)  ,  Color(41, 132, 64,100) } ,
-            { 9  , 2 , 25 , 250 , 250 , 60 , 12 , Color(0, 0, 0, 220 ) ,  Color(41, 132, 64,100) } ,
-            { 4  , 2 , 20 , 325 , 250 , 60 , 12 , Color(4,82,33, 150)  ,  Color(41, 132, 64,100) } ,
-            { 10 , 2 , 25 , 320 , 250 , 60 , 12 , Color(0, 0, 0, 220 ) ,  Color(41, 132, 64,100) } ,
-            { 5  , 2 , 20 , 395 , 250 , 60 , 12 , Color(4,82,33, 150)  ,  Color(41, 132, 64,100) } ,
-            { 11 , 2 , 25 , 390 , 250 , 60 , 12 , Color(0, 0, 0, 220 ) ,  Color(41, 132, 64,100) } ,
            
+            { 0  , 2 , 30   , 43 , 200 , 53 , 12 , Color(255,255,255) } ,
+            { 1  , 2 , 250  , 43 , 200 , 53 , 12 , Color(255,255,255) } ,
+            { 2  , 2 , 470  , 43 , 200 , 53 , 12 , Color(255,255,255) } ,
+            { 3  , 2 , 690  , 43 , 200 , 53 , 12 , Color(255,255,255) } ,
+            { 4  , 2 , 910  , 43 , 200 , 53 , 12 , Color(255,255,255) } ,
+            { 5  , 2 , 1130 , 43 , 200 , 53 , 12 , Color(255,255,255) } ,
+
+            { 6  , 2 , 30   , 43 , 200 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 7  , 2 , 250  , 43 , 200 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 8  , 2 , 470  , 43 , 200 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 9  , 2 , 690  , 43 , 200 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 10 , 2 , 910  , 43 , 200 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            { 11 , 2 , 1130 , 43 , 200 , 50 , 12 , Color(0  , 0 , 0 ,220) } ,
+            
         };
 
-        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba , Outline ] : Path_Coins){
+        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Coins){
               
             Frame_Edge_System( Frame_Coins_Upgrade[Index] , Size_X , Size_Y ,Radius );
             Frame_Coins_Upgrade[Index].setPosition({ Position_X, Position_Y });
             Frame_Coins_Upgrade[Index].setOutlineThickness( Thickness );
-            Frame_Coins_Upgrade[Index].setOutlineColor( Outline );
             Frame_Coins_Upgrade[Index].setFillColor( Rgba );
             
         }
         
-        vector<tuple< int , float , float , float , float , Color , Color >> Path_Skills = {
+        vector<tuple< int , float , float , float , float , Color  >> Path_Skills = {
            
-            { 0 , 2 , 270 , 83 , 12 , Color(4,82,33, 150 ) ,  Color(41, 132, 64,100) } ,
-            { 1 , 2 , 270 , 83 , 12 , Color(0, 0, 0, 220 ) ,  Color(41, 132, 64,100) } ,
+            { 0 , 2 , 270 , 83 , 12 , Color(255,255,255) } ,
+            { 1 , 2 , 270 , 83 , 12 , Color(0  , 0 , 0 ,240) } ,
            
         };
 
-        for (auto [ Index , Thickness , Size_X , Size_Y , Radius , Rgba , Outline ] : Path_Skills){
+        for (auto [ Index , Thickness , Size_X , Size_Y , Radius , Rgba ] : Path_Skills){
               
             Frame_Edge_System( Frame_Skills_Upgrade[Index] , Size_X , Size_Y ,Radius );
             Frame_Skills_Upgrade[Index].setOutlineThickness( Thickness );
-            Frame_Skills_Upgrade[Index].setOutlineColor( Outline );
             Frame_Skills_Upgrade[Index].setFillColor( Rgba );
             
         }
@@ -373,69 +391,69 @@
 
         vector<tuple<int, int, float, float, float, float, Color>> Path_Rectangle = {
 
-            { 0  , 0 , 475  , 175 , 50 , 3  , Color(18, 73, 132) } , { 1  , 0 , 575  , 175 , 50 , 3  , Color(18, 73, 132) } ,
-            { 2  , 0 , 675  , 175 , 50 , 3  , Color(18, 73, 132) } , { 3  , 0 , 775  , 175 , 50 , 3  , Color(18, 73, 132) } ,
-            { 4  , 0 , 950  , 175 , 50 , 3  , Color(18, 73, 132) } , { 5  , 0 , 1050 , 175 , 50 , 3  , Color(18, 73, 132) } ,
-            { 6  , 0 , 1150 , 175 , 50 , 3  , Color(18, 73, 132) } , { 7  , 0 , 1250 , 175 , 50 , 3  , Color(18, 73, 132) } ,
-            { 8  , 0 , 1350 , 175 , 50 , 3  , Color(18, 73, 132) } , { 9  , 0 , 400  , 275 , 50 , 3  , Color(18, 73, 132) } ,
-            { 10 , 0 , 500  , 275 , 50 , 3  , Color(18, 73, 132) } , { 11 , 0 , 600  , 275 , 50 , 3  , Color(18, 73, 132) } ,
-            { 12 , 0 , 700  , 275 , 50 , 3  , Color(18, 73, 132) } , { 13 , 0 , 1025 , 275 , 50 , 3  , Color(18, 73, 132) } ,
-            { 14 , 0 , 1125 , 275 , 50 , 3  , Color(18, 73, 132) } , { 15 , 0 , 1225 , 275 , 50 , 3  , Color(18, 73, 132) } ,
-            { 16 , 0 , 1325 , 275 , 50 , 3  , Color(18, 73, 132) } , { 17 , 0 , 1425 , 275 , 50 , 3  , Color(18, 73, 132) } ,
-            { 18 , 0 , 775  , 350 , 50 , 3  , Color(18, 73, 132) } , { 19 , 0 , 875  , 350 , 50 , 3  , Color(18, 73, 132) } ,
-            { 20 , 0 , 295  , 375 , 50 , 3  , Color(18, 73, 132) } , { 21 , 0 , 395  , 375 , 50 , 3  , Color(18, 73, 132) } ,
-            { 22 , 0 , 595  , 375 , 50 , 3  , Color(18, 73, 132) } , { 23 , 0 , 1100 , 375 , 50 , 3  , Color(18, 73, 132) } ,
-            { 24 , 0 , 1300 , 375 , 50 , 3  , Color(18, 73, 132) } , { 25 , 0 , 1400 , 375 , 50 , 3  , Color(18, 73, 132) } ,
-            { 26 , 0 , 1500 , 375 , 50 , 3  , Color(18, 73, 132) } , { 27 , 0 , 270  , 450 , 50 , 3  , Color(18, 73, 132) } ,
-            { 28 , 0 , 370  , 450 , 50 , 3  , Color(18, 73, 132) } , { 29 , 0 , 470  , 450 , 50 , 3  , Color(18, 73, 132) } ,
-            { 30 , 0 , 570  , 450 , 50 , 3  , Color(18, 73, 132) } , { 31 , 0 , 670  , 450 , 50 , 3  , Color(18, 73, 132) } ,
-            { 32 , 0 , 770  , 450 , 56 , 3  , Color(18, 73, 132) } , { 33 , 0 , 850  , 425 , 50 , 3  , Color(18, 73, 132) } ,
-            { 34 , 0 , 950  , 425 , 50 , 3  , Color(18, 73, 132) } , { 35 , 0 , 1025 , 450 , 50 , 3  , Color(18, 73, 132) } ,
-            { 36 , 0 , 1125 , 450 , 50 , 3  , Color(18, 73, 132) } , { 37 , 0 , 1225 , 450 , 50 , 3  , Color(18, 73, 132) } ,
-            { 38 , 0 , 1325 , 450 , 50 , 3  , Color(18, 73, 132) } , { 39 , 0 , 1425 , 450 , 50 , 3  , Color(18, 73, 132) } ,
-            { 40 , 0 , 1525 , 450 , 50 , 3  , Color(18, 73, 132) } , { 41 , 0 , 295  , 525 , 50 , 3  , Color(18, 73, 132) } ,
-            { 42 , 0 , 395  , 525 , 50 , 3  , Color(18, 73, 132) } , { 43 , 0 , 595  , 525 , 50 , 3  , Color(18, 73, 132) } ,
-            { 44 , 0 , 695  , 525 , 50 , 3  , Color(18, 73, 132) } , { 45 , 0 , 850  , 525 , 50 , 3  , Color(18, 73, 132) } ,
-            { 46 , 0 , 950  , 525 , 50 , 3  , Color(18, 73, 132) } , { 47 , 0 , 1000 , 800 , 3  , 50 , Color(18, 73, 132) } ,
-            { 48 , 0 , 1100 , 525 , 50 , 3  , Color(18, 73, 132) } , { 49 , 0 , 1200 , 525 , 50 , 3  , Color(18, 73, 132) } ,
-            { 50 , 0 , 1400 , 525 , 50 , 3  , Color(18, 73, 132) } , { 51 , 0 , 1500 , 525 , 50 , 3  , Color(18, 73, 132) } ,
-            { 52 , 0 , 270  , 600 , 50 , 3  , Color(18, 73, 132) } , { 53 , 0 , 370  , 600 , 50 , 3  , Color(18, 73, 132) } ,
-            { 54 , 0 , 470  , 600 , 50 , 3  , Color(18, 73, 132) } , { 55 , 0 , 570  , 600 , 50 , 3  , Color(18, 73, 132) } ,
-            { 56 , 0 , 670  , 600 , 50 , 3  , Color(18, 73, 132) } , { 57 , 0 , 770  , 600 , 56 , 3  , Color(18, 73, 132) } ,
-            { 58 , 0 , 1025 , 600 , 50 , 3  , Color(18, 73, 132) } , { 59 , 0 , 1125 , 600 , 50 , 3  , Color(18, 73, 132) } ,
-            { 60 , 0 , 1225 , 600 , 50 , 3  , Color(18, 73, 132) } , { 61 , 0 , 1325 , 600 , 50 , 3  , Color(18, 73, 132) } ,
-            { 62 , 0 , 1425 , 600 , 50 , 3  , Color(18, 73, 132) } , { 63 , 0 , 1525 , 600 , 50 , 3  , Color(18, 73, 132) } ,
-            { 64 , 0 , 295  , 675 , 50 , 3  , Color(18, 73, 132) } , { 65 , 0 , 395  , 675 , 50 , 3  , Color(18, 73, 132) } ,
-            { 66 , 0 , 495  , 675 , 50 , 3  , Color(18, 73, 132) } , { 67 , 0 , 695  , 675 , 50 , 3  , Color(18, 73, 132) } ,
-            { 68 , 0 , 850  , 625 , 50 , 3  , Color(18, 73, 132) } , { 69 , 0 , 950  , 625 , 50 , 3  , Color(18, 73, 132) } ,
-            { 70 , 0 , 1200 , 675 , 50 , 3  , Color(18, 73, 132) } , { 71 , 0 , 1400 , 675 , 50 , 3  , Color(18, 73, 132) } ,
-            { 72 , 0 , 1500 , 675 , 50 , 3  , Color(18, 73, 132) } , { 73 , 0 , 925  , 700 , 50 , 3  , Color(18, 73, 132) } ,
-            { 74 , 0 , 1025 , 700 , 50 , 3  , Color(18, 73, 132) } , { 75 , 0 , 375  , 775 , 50 , 3  , Color(18, 73, 132) } ,
-            { 76 , 0 , 475  , 775 , 50 , 3  , Color(18, 73, 132) } , { 77 , 0 , 575  , 775 , 50 , 3  , Color(18, 73, 132) } ,
-            { 78 , 0 , 675  , 775 , 50 , 3  , Color(18, 73, 132) } , { 79 , 0 , 775  , 775 , 50 , 3  , Color(18, 73, 132) } ,
-            { 80 , 0 , 1100 , 775 , 50 , 3  , Color(18, 73, 132) } , { 81 , 0 , 1200 , 775 , 50 , 3  , Color(18, 73, 132) } ,
-            { 82 , 0 , 1300 , 775 , 50 , 3  , Color(18, 73, 132) } , { 83 , 0 , 1400 , 775 , 50 , 3  , Color(18, 73, 132) } ,
-            { 84 , 0 , 450  , 875 , 50 , 3  , Color(18, 73, 132) } , { 85 , 0 , 550  , 875 , 50 , 3  , Color(18, 73, 132) } ,
-            { 86 , 0 , 650  , 875 , 50 , 3  , Color(18, 73, 132) } , { 87 , 0 , 750  , 875 , 50 , 3  , Color(18, 73, 132) } ,
-            { 88 , 0 , 850  , 875 , 50 , 3  , Color(18, 73, 132) } , { 89 , 0 , 1025 , 875 , 50 , 3  , Color(18, 73, 132) } ,
-            { 90 , 0 , 1125 , 875 , 50 , 3  , Color(18, 73, 132) } , { 91 , 0 , 1225 , 875 , 50 , 3  , Color(18, 73, 132) } ,
-            { 92 , 0 , 1325 , 875 , 50 , 3  , Color(18, 73, 132) } , { 93 , 0 , 850  , 200 , 3  , 50 , Color(18, 73, 132) } ,
-            { 94 , 0 , 925  , 200 , 3  , 50 , Color(18, 73, 132) } , { 95 , 0 , 775  , 300 , 3  , 50 , Color(18, 73, 132) } ,
-            { 96 , 0 , 850  , 300 , 3  , 25 , Color(18, 73, 132) } , { 97 , 0 , 922  , 300 , 3  , 50 , Color(18, 73, 132) } ,
-            { 98 , 0 , 997  , 300 , 3  , 25 , Color(18, 73, 132) } , { 99 , 0 , 445  , 375 , 3  , 50 , Color(18, 73, 132) } ,
-            { 100, 0 , 645  , 375 , 3  , 50 , Color(18, 73, 132) } , { 101, 0 , 850  , 375 , 3  , 50 , Color(18, 73, 132) } ,
-            { 102, 0 , 997  , 375 , 3  , 50 , Color(18, 73, 132) } , { 103, 0 , 1100 , 375 , 3  , 50 , Color(18, 73, 132) } ,
-            { 104, 0 , 1300 , 375 , 3  , 50 , Color(18, 73, 132) } , { 105, 0 , 823  , 450 , 3  , 50 , Color(18, 73, 132) } ,
-            { 106, 0 , 923  , 450 , 3  , 50 , Color(18, 73, 132) } , { 107, 0 , 1025 , 450 , 3  , 50 , Color(18, 73, 132) } ,
-            { 108, 0 , 1100 , 475 , 3  , 50 , Color(18, 73, 132) } , { 109, 0 , 1400 , 475 , 3  , 50 , Color(18, 73, 132) } ,
-            { 110, 0 , 445  , 525 , 3  , 50 , Color(18, 73, 132) } , { 111, 0 , 745  , 525 , 3  , 50 , Color(18, 73, 132) } ,
-            { 112, 0 , 823  , 550 , 3  , 50 , Color(18, 73, 132) } , { 113, 0 , 923  , 550 , 3  , 50 , Color(18, 73, 132) } ,
-            { 114, 0 , 1025 , 550 , 3  , 50 , Color(18, 73, 132) } , { 115, 0 , 542  , 625 , 3  , 50 , Color(18, 73, 132) } ,
-            { 116, 0 , 742  , 625 , 3  , 50 , Color(18, 73, 132) } , { 117, 0 , 850  , 625 , 3  , 50 , Color(18, 73, 132) } ,
-            { 118, 0 , 1000 , 625 , 3  , 50 , Color(18, 73, 132) } , { 119, 0 , 1200 , 625 , 3  , 50 , Color(18, 73, 132) } ,
-            { 120, 0 , 1400 , 625 , 3  , 50 , Color(18, 73, 132) } , { 121, 0 , 847  , 725 , 3  , 25 , Color(18, 73, 132) } ,
-            { 122, 0 , 997  , 725 , 3  , 25 , Color(18, 73, 132) } , { 123, 0 , 922  , 700 , 3  , 50 , Color(18, 73, 132) } ,
-            { 124, 0 , 1072 , 700 , 3  , 50 , Color(18, 73, 132) } , { 125, 0 , 925  , 800 , 3  , 50 , Color(18, 73, 132) } ,
+            { 0  , 0 , 475  , 175 , 50 , 3  , Color(100, 89, 55) } , { 1  , 0 , 575  , 175 , 50 , 3  , Color(100, 89, 55) } ,
+            { 2  , 0 , 675  , 175 , 50 , 3  , Color(100, 89, 55) } , { 3  , 0 , 775  , 175 , 50 , 3  , Color(100, 89, 55) } ,
+            { 4  , 0 , 950  , 175 , 50 , 3  , Color(100, 89, 55) } , { 5  , 0 , 1050 , 175 , 50 , 3  , Color(100, 89, 55) } ,
+            { 6  , 0 , 1150 , 175 , 50 , 3  , Color(100, 89, 55) } , { 7  , 0 , 1250 , 175 , 50 , 3  , Color(100, 89, 55) } ,
+            { 8  , 0 , 1350 , 175 , 50 , 3  , Color(100, 89, 55) } , { 9  , 0 , 400  , 275 , 50 , 3  , Color(100, 89, 55) } ,
+            { 10 , 0 , 500  , 275 , 50 , 3  , Color(100, 89, 55) } , { 11 , 0 , 600  , 275 , 50 , 3  , Color(100, 89, 55) } ,
+            { 12 , 0 , 700  , 275 , 50 , 3  , Color(100, 89, 55) } , { 13 , 0 , 1025 , 275 , 50 , 3  , Color(100, 89, 55) } ,
+            { 14 , 0 , 1125 , 275 , 50 , 3  , Color(100, 89, 55) } , { 15 , 0 , 1225 , 275 , 50 , 3  , Color(100, 89, 55) } ,
+            { 16 , 0 , 1325 , 275 , 50 , 3  , Color(100, 89, 55) } , { 17 , 0 , 1425 , 275 , 50 , 3  , Color(100, 89, 55) } ,
+            { 18 , 0 , 775  , 350 , 50 , 3  , Color(100, 89, 55) } , { 19 , 0 , 875  , 350 , 50 , 3  , Color(100, 89, 55) } ,
+            { 20 , 0 , 295  , 375 , 50 , 3  , Color(100, 89, 55) } , { 21 , 0 , 395  , 375 , 50 , 3  , Color(100, 89, 55) } ,
+            { 22 , 0 , 595  , 375 , 50 , 3  , Color(100, 89, 55) } , { 23 , 0 , 1100 , 375 , 50 , 3  , Color(100, 89, 55) } ,
+            { 24 , 0 , 1300 , 375 , 50 , 3  , Color(100, 89, 55) } , { 25 , 0 , 1400 , 375 , 50 , 3  , Color(100, 89, 55) } ,
+            { 26 , 0 , 1500 , 375 , 50 , 3  , Color(100, 89, 55) } , { 27 , 0 , 270  , 450 , 50 , 3  , Color(100, 89, 55) } ,
+            { 28 , 0 , 370  , 450 , 50 , 3  , Color(100, 89, 55) } , { 29 , 0 , 470  , 450 , 50 , 3  , Color(100, 89, 55) } ,
+            { 30 , 0 , 570  , 450 , 50 , 3  , Color(100, 89, 55) } , { 31 , 0 , 670  , 450 , 50 , 3  , Color(100, 89, 55) } ,
+            { 32 , 0 , 770  , 450 , 56 , 3  , Color(100, 89, 55) } , { 33 , 0 , 850  , 425 , 50 , 3  , Color(100, 89, 55) } ,
+            { 34 , 0 , 950  , 425 , 50 , 3  , Color(100, 89, 55) } , { 35 , 0 , 1025 , 450 , 50 , 3  , Color(100, 89, 55) } ,
+            { 36 , 0 , 1125 , 450 , 50 , 3  , Color(100, 89, 55) } , { 37 , 0 , 1225 , 450 , 50 , 3  , Color(100, 89, 55) } ,
+            { 38 , 0 , 1325 , 450 , 50 , 3  , Color(100, 89, 55) } , { 39 , 0 , 1425 , 450 , 50 , 3  , Color(100, 89, 55) } ,
+            { 40 , 0 , 1525 , 450 , 50 , 3  , Color(100, 89, 55) } , { 41 , 0 , 295  , 525 , 50 , 3  , Color(100, 89, 55) } ,
+            { 42 , 0 , 395  , 525 , 50 , 3  , Color(100, 89, 55) } , { 43 , 0 , 595  , 525 , 50 , 3  , Color(100, 89, 55) } ,
+            { 44 , 0 , 695  , 525 , 50 , 3  , Color(100, 89, 55) } , { 45 , 0 , 850  , 525 , 50 , 3  , Color(100, 89, 55) } ,
+            { 46 , 0 , 950  , 525 , 50 , 3  , Color(100, 89, 55) } , { 47 , 0 , 1000 , 800 , 3  , 50 , Color(100, 89, 55) } ,
+            { 48 , 0 , 1100 , 525 , 50 , 3  , Color(100, 89, 55) } , { 49 , 0 , 1200 , 525 , 50 , 3  , Color(100, 89, 55) } ,
+            { 50 , 0 , 1400 , 525 , 50 , 3  , Color(100, 89, 55) } , { 51 , 0 , 1500 , 525 , 50 , 3  , Color(100, 89, 55) } ,
+            { 52 , 0 , 270  , 600 , 50 , 3  , Color(100, 89, 55) } , { 53 , 0 , 370  , 600 , 50 , 3  , Color(100, 89, 55) } ,
+            { 54 , 0 , 470  , 600 , 50 , 3  , Color(100, 89, 55) } , { 55 , 0 , 570  , 600 , 50 , 3  , Color(100, 89, 55) } ,
+            { 56 , 0 , 670  , 600 , 50 , 3  , Color(100, 89, 55) } , { 57 , 0 , 770  , 600 , 56 , 3  , Color(100, 89, 55) } ,
+            { 58 , 0 , 1025 , 600 , 50 , 3  , Color(100, 89, 55) } , { 59 , 0 , 1125 , 600 , 50 , 3  , Color(100, 89, 55) } ,
+            { 60 , 0 , 1225 , 600 , 50 , 3  , Color(100, 89, 55) } , { 61 , 0 , 1325 , 600 , 50 , 3  , Color(100, 89, 55) } ,
+            { 62 , 0 , 1425 , 600 , 50 , 3  , Color(100, 89, 55) } , { 63 , 0 , 1525 , 600 , 50 , 3  , Color(100, 89, 55) } ,
+            { 64 , 0 , 295  , 675 , 50 , 3  , Color(100, 89, 55) } , { 65 , 0 , 395  , 675 , 50 , 3  , Color(100, 89, 55) } ,
+            { 66 , 0 , 495  , 675 , 50 , 3  , Color(100, 89, 55) } , { 67 , 0 , 695  , 675 , 50 , 3  , Color(100, 89, 55) } ,
+            { 68 , 0 , 850  , 625 , 50 , 3  , Color(100, 89, 55) } , { 69 , 0 , 950  , 625 , 50 , 3  , Color(100, 89, 55) } ,
+            { 70 , 0 , 1200 , 675 , 50 , 3  , Color(100, 89, 55) } , { 71 , 0 , 1400 , 675 , 50 , 3  , Color(100, 89, 55) } ,
+            { 72 , 0 , 1500 , 675 , 50 , 3  , Color(100, 89, 55) } , { 73 , 0 , 925  , 700 , 50 , 3  , Color(100, 89, 55) } ,
+            { 74 , 0 , 1025 , 700 , 50 , 3  , Color(100, 89, 55) } , { 75 , 0 , 375  , 775 , 50 , 3  , Color(100, 89, 55) } ,
+            { 76 , 0 , 475  , 775 , 50 , 3  , Color(100, 89, 55) } , { 77 , 0 , 575  , 775 , 50 , 3  , Color(100, 89, 55) } ,
+            { 78 , 0 , 675  , 775 , 50 , 3  , Color(100, 89, 55) } , { 79 , 0 , 775  , 775 , 50 , 3  , Color(100, 89, 55) } ,
+            { 80 , 0 , 1100 , 775 , 50 , 3  , Color(100, 89, 55) } , { 81 , 0 , 1200 , 775 , 50 , 3  , Color(100, 89, 55) } ,
+            { 82 , 0 , 1300 , 775 , 50 , 3  , Color(100, 89, 55) } , { 83 , 0 , 1400 , 775 , 50 , 3  , Color(100, 89, 55) } ,
+            { 84 , 0 , 450  , 875 , 50 , 3  , Color(100, 89, 55) } , { 85 , 0 , 550  , 875 , 50 , 3  , Color(100, 89, 55) } ,
+            { 86 , 0 , 650  , 875 , 50 , 3  , Color(100, 89, 55) } , { 87 , 0 , 750  , 875 , 50 , 3  , Color(100, 89, 55) } ,
+            { 88 , 0 , 850  , 875 , 50 , 3  , Color(100, 89, 55) } , { 89 , 0 , 1025 , 875 , 50 , 3  , Color(100, 89, 55) } ,
+            { 90 , 0 , 1125 , 875 , 50 , 3  , Color(100, 89, 55) } , { 91 , 0 , 1225 , 875 , 50 , 3  , Color(100, 89, 55) } ,
+            { 92 , 0 , 1325 , 875 , 50 , 3  , Color(100, 89, 55) } , { 93 , 0 , 850  , 200 , 3  , 50 , Color(100, 89, 55) } ,
+            { 94 , 0 , 925  , 200 , 3  , 50 , Color(100, 89, 55) } , { 95 , 0 , 775  , 300 , 3  , 50 , Color(100, 89, 55) } ,
+            { 96 , 0 , 850  , 300 , 3  , 25 , Color(100, 89, 55) } , { 97 , 0 , 922  , 300 , 3  , 50 , Color(100, 89, 55) } ,
+            { 98 , 0 , 997  , 300 , 3  , 25 , Color(100, 89, 55) } , { 99 , 0 , 445  , 375 , 3  , 50 , Color(100, 89, 55) } ,
+            { 100, 0 , 645  , 375 , 3  , 50 , Color(100, 89, 55) } , { 101, 0 , 850  , 375 , 3  , 50 , Color(100, 89, 55) } ,
+            { 102, 0 , 997  , 375 , 3  , 50 , Color(100, 89, 55) } , { 103, 0 , 1100 , 375 , 3  , 50 , Color(100, 89, 55) } ,
+            { 104, 0 , 1300 , 375 , 3  , 50 , Color(100, 89, 55) } , { 105, 0 , 823  , 450 , 3  , 50 , Color(100, 89, 55) } ,
+            { 106, 0 , 923  , 450 , 3  , 50 , Color(100, 89, 55) } , { 107, 0 , 1025 , 450 , 3  , 50 , Color(100, 89, 55) } ,
+            { 108, 0 , 1100 , 475 , 3  , 50 , Color(100, 89, 55) } , { 109, 0 , 1400 , 475 , 3  , 50 , Color(100, 89, 55) } ,
+            { 110, 0 , 445  , 525 , 3  , 50 , Color(100, 89, 55) } , { 111, 0 , 745  , 525 , 3  , 50 , Color(100, 89, 55) } ,
+            { 112, 0 , 823  , 550 , 3  , 50 , Color(100, 89, 55) } , { 113, 0 , 923  , 550 , 3  , 50 , Color(100, 89, 55) } ,
+            { 114, 0 , 1025 , 550 , 3  , 50 , Color(100, 89, 55) } , { 115, 0 , 542  , 625 , 3  , 50 , Color(100, 89, 55) } ,
+            { 116, 0 , 742  , 625 , 3  , 50 , Color(100, 89, 55) } , { 117, 0 , 850  , 625 , 3  , 50 , Color(100, 89, 55) } ,
+            { 118, 0 , 1000 , 625 , 3  , 50 , Color(100, 89, 55) } , { 119, 0 , 1200 , 625 , 3  , 50 , Color(100, 89, 55) } ,
+            { 120, 0 , 1400 , 625 , 3  , 50 , Color(100, 89, 55) } , { 121, 0 , 847  , 725 , 3  , 25 , Color(100, 89, 55) } ,
+            { 122, 0 , 997  , 725 , 3  , 25 , Color(100, 89, 55) } , { 123, 0 , 922  , 700 , 3  , 50 , Color(100, 89, 55) } ,
+            { 124, 0 , 1072 , 700 , 3  , 50 , Color(100, 89, 55) } , { 125, 0 , 925  , 800 , 3  , 50 , Color(100, 89, 55) } ,
 
         };
 
@@ -461,7 +479,11 @@
         for( int Count = 0 ; Count < Is_Unlocks_Skills.size() ; Count++ )
             Is_Unlocks_Skills[Count] = false;
 
-        Is_Draw_Poison[0] = true; 
+        // skills
+        for( int Count = 0 ; Count < Is_Draw_Poison.size() ; Count++ )
+            Is_Draw_Poison[Count] = true; 
+        
+        // Is_Draw_Poison[0] = true; 
         Is_Draw_Skills[51] = true ;
         Is_Move_Click = false;
 
@@ -513,22 +535,23 @@
 
         view_Upgrade = window.getDefaultView();
         view_Upgrade.move({-40,0});
-        view_Upgrade.zoom(0.6);
+        view_Upgrade.zoom(0.7);
 
         Default_Upgrade = view_Upgrade ;
         
         End_Skills = 0; 
 
         for( int Count = 0 ; Count < Coins_Actuel.size() ; Count++ )
-            Coins_Actuel[Count] = 9999999;
+            Coins_Actuel[Count] = 9999;
 
     }
+
 
     void Page_Upgrade::Animation_Actuel_Upgrade(){
     
         if (!Animation_Initialized){
 
-            const int Number_Of_Circles = 150;
+            const int Number_Of_Circles = 100;
 
             circle_Animation.resize(Number_Of_Circles);
             velocities_Animation.resize(Number_Of_Circles);
@@ -624,13 +647,13 @@
 
             if(Coins_Actuel[Coins] >= Content && !Is_Unlocks_Skills[Index]){
                         
-                Icon_Skills_Upgrade_Sprite[Index]->setColor(Color(41, 132, 64));
-                Frame_Circle_Upgrade[Index].setOutlineColor(Color(41, 132, 64));
-
+                Icon_Skills_Upgrade_Sprite[Index]->setColor(Color(175, 165, 133));
+                Frame_Circle_Upgrade[Index].setOutlineColor(Color(175, 165, 133));
+            
             }else if(Coins_Actuel[Coins] < Content && !Is_Unlocks_Skills[Index]){
                                 
-                Icon_Skills_Upgrade_Sprite[Index]->setColor(Color(127, 29, 29));
-                Frame_Circle_Upgrade[Index].setOutlineColor(Color(127, 29, 29));
+                Icon_Skills_Upgrade_Sprite[Index]->setColor(Color(54,54,54));
+                Frame_Circle_Upgrade[Index].setOutlineColor(Color(54,54,54));
 
             }  
 
@@ -642,9 +665,11 @@
 
         vector<tuple< int , Color , Color >> Path_Hover = {
         
-            { 8  , Color(41,132,64,100) , Color(41, 132, 64,100) } ,
-            { 9  , Color( 8 , 39 , 16 ) , Color( 0 , 0 , 0 ,220) } ,
-        
+            { 8  , Color(255, 255, 255) , Color(255,255,255) } ,
+            { 9  , Color(63, 56, 34) , Color(0, 0, 0,230) } ,
+            { 10 , Color(255, 255, 255) , Color(255,255,255) } ,
+            { 11 , Color(63, 56, 34) , Color(0, 0, 0,230) } ,
+
         };
 
         bool Is_Inside = false;
@@ -806,8 +831,8 @@
 
                     if(Frame_Circle_Upgrade[Index].getGlobalBounds().contains(Mouse_View) && !Is_Unlocks_Skills[Index] && Is_Draw_Skills[Index] && Coins_Actuel[Coins] >= Content ){
 
-                        Icon_Skills_Upgrade_Sprite[Index]->setColor(Color(18, 73, 132));
-                        Frame_Circle_Upgrade[Index].setOutlineColor(Color(18, 73, 132));
+                        Icon_Skills_Upgrade_Sprite[Index]->setColor(Color(100, 89, 55));
+                        Frame_Circle_Upgrade[Index].setOutlineColor(Color(100, 89, 55));
 
                         Is_Unlocks_Skills[Index] = true ;
                         Coins_Actuel[Coins] -= Content;
@@ -836,7 +861,7 @@
             if(Mouse::isButtonPressed(Mouse::Button::Right)){
                 
                 view_Upgrade = Default_Upgrade ;
-                view_Upgrade.setCenter({922.f, 539.f});  
+                view_Upgrade.setCenter({945.f, 500.f}); 
 
             }
             
@@ -1031,6 +1056,7 @@
 
     void Page_Upgrade::Display_Upgrade(RenderWindow &window){
 
+        Background_Draw_Upgrade(window);
         Animation_Actuel_Upgrade();
         Option_Upgrade(window);
         Frame_Draw_Upgrade(window);
@@ -1039,6 +1065,9 @@
         
     }
 
+    void Background_Upgrade::Background_Draw_Upgrade(RenderWindow &window){
+        window.draw(Background_Upgrade_Sprite.value());
+    }
 
     void Text_Upgrade::Text_Draw_Upgrade(RenderWindow &window, vector<int> Coins_Actuel,vector<bool> Is_Draw_Poison ){
         
