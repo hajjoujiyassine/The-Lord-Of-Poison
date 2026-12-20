@@ -2,7 +2,7 @@
 
     Background_Start::Background_Start() {
                     
-        if (!Background_Start_Texture.loadFromFile("assets/Background/BackgroundMap.png")){}
+        if (!Background_Start_Texture.loadFromFile("assets/Background/BackgroundStart.png")){}
             Backgroaund_Start_Sprite.emplace(Background_Start_Texture);
 
     }
@@ -11,9 +11,9 @@
 
         vector<tuple< int , string , int , float , float , float , float >> Path_Description = {
         
-            { 0 , "Select" , 100 , 150  , 965 , 0.35 , 0.3 } , 
-            { 1 , "Back"   , 100 , 1740 , 965 , 0.35 , 0.3 } ,
-            
+            { 0 , "Select" , 100 , 100 , 926 , 0.35 , 0.3 } , 
+            { 1 , "Back"   , 100 , 100 , 986 , 0.35 , 0.3 } ,
+
         }; 
         
         for( auto [ Index , Content , Size , Position_X , Position_Y , Size_X , Size_Y ] : Path_Description ){
@@ -56,7 +56,6 @@
             { 22 , "Enemies     x999" , 100 , 1250 , 810 , 0.35 , 0.3  } ,
             { 23 , "Play"             , 100 , 1335 , 875 , 0.4  , 0.35 } ,
          
-         
         }; 
         
         for( auto [ Index , Content , Size , Position_X , Position_Y , Size_X , Size_Y ] : Path_Map ){
@@ -75,74 +74,25 @@
         Icon_Description_Start_Texture.resize(2);
         Icon_Map_Start_Texture.resize(1);
         Icon_Icon_Start_Texture.resize(6);
-        Icon_Soul_Start_Texture.resize(8);
 
         Icon_Description_Start_Sprite.resize(2);
         Icon_Map_Start_Sprite.resize(6);
         Icon_Icon_Start_Sprite.resize(6);
-        Icon_Soul_Start_Sprite.resize(3);
 
-        for( int Count = 0 ; Count < Icon_Soul_Start_Sprite.size() ; Count++ )
-            Icon_Soul_Start_Sprite[Count].resize(8);
-        
-        vector<tuple< int , string , float , float , float , float , Color >>  Path_Description = { 
+        vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
-            { 0 , "Left.png" , 80   , 955 , 0.8 , 0.8  , Color(255,255,255) } , 
-            { 1 , "ESC.png"  , 1665 , 955 , 0.8 , 0.8  , Color(255,255,255) } ,
+            { 0 , "Left.png" , 40  , 924 , 0.7  , 0.7 } ,
+            { 1 , "ESC.png"  , 40  , 982 , 0.7  , 0.7 } , 
 
         };
 
-        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba ] : Path_Description ){
+        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Description ){
  
             if (!Icon_Description_Start_Texture[Index].loadFromFile("assets/Icon/" + Content )){}
 
             Icon_Description_Start_Sprite[Index].emplace( Icon_Description_Start_Texture[Index] );
             Icon_Description_Start_Sprite[Index]->setPosition({ Position_X , Position_Y });
             Icon_Description_Start_Sprite[Index]->setScale({ Size_X , Size_Y });
-            Icon_Description_Start_Sprite[Index]->setColor( Rgba );
-            
-        }
-
-        Path_Soul_Start = { 
- 
-            { 0 , 0 , "Soul_1.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } ,  
-            { 0 , 1 , "Soul_2.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-            { 0 , 2 , "Soul_3.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } ,  
-            { 0 , 3 , "Soul_4.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-            { 0 , 4 , "Soul_5.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } , 
-            { 0 , 5 , "Soul_6.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-            { 0 , 6 , "Soul_7.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } , 
-            { 0 , 7 , "Soul_8.png" , 100   , 295 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-
-            { 1 , 0 , "Soul_1.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } , 
-            { 1 , 1 , "Soul_2.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-            { 1 , 2 , "Soul_3.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } , 
-            { 1 , 3 , "Soul_4.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-            { 1 , 4 , "Soul_5.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } , 
-            { 1 , 5 , "Soul_6.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-            { 1 , 6 , "Soul_7.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } , 
-            { 1 , 7 , "Soul_8.png" , 1760 , 300 , 1.1 , 1.5 , Color(41,132,64,25) } ,
-
-            { 2 , 0 , "Soul_1.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } , 
-            { 2 , 1 , "Soul_2.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } ,
-            { 2 , 2 , "Soul_3.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } , 
-            { 2 , 3 , "Soul_4.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } ,
-            { 2 , 4 , "Soul_5.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } , 
-            { 2 , 5 , "Soul_6.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } ,
-            { 2 , 6 , "Soul_7.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } , 
-            { 2 , 7 , "Soul_8.png" , 1195 , 270 , 0.9 , 1 , Color(41,132,64,25) } ,
-
-        };
-
-        for( auto [ Index , Soul , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba ] : Path_Soul_Start ){
-
-            if(Icon_Soul_Start_Texture[Soul].getSize().x == 0 )
-                if (!Icon_Soul_Start_Texture[Soul].loadFromFile("assets/Sprite/Soul/" + Content )){}
-            
-            Icon_Soul_Start_Sprite[Index][Soul].emplace( Icon_Soul_Start_Texture[Soul] );
-            Icon_Soul_Start_Sprite[Index][Soul]->setPosition({ Position_X , Position_Y });
-            Icon_Soul_Start_Sprite[Index][Soul]->setScale({ Size_X , Size_Y });
-            Icon_Soul_Start_Sprite[Index][Soul]->setColor( Rgba );
             
         }
 
@@ -201,21 +151,20 @@
         Frame_Map_Start.resize(12);
         Frame_Icon_Start.resize(6);
        
-        vector<tuple< int , float , float , float , float , float , float , Color , Color >> Path_Description = {
+        vector<tuple< int , float , float , float , float , float , float , Color >> Path_Description = {
         
-            { 0  , 2 , 60   , 955 , 225 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } , 
-            { 1  , 2 , 65   , 950 , 225 , 65 , 12 , Color(0,0,0,220)     , Color(41,132,64,100) } ,
-            { 2  , 2 , 1655 , 955 , 200 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            { 3  , 2 , 1650 , 950 , 200 , 65 , 12 , Color(0,0,0,220 )    , Color(41,132,64,100) } ,
+            { 0 , 2 , 30   , 983 , 170 , 50 , 12 , Color(255,255,255)  } ,
+            { 1 , 2 , 33   , 980 , 170 , 50 , 12 , Color(0, 0, 0, 220) } ,
+            { 2 , 2 , 30   , 923 , 200 , 50 , 12 , Color(255,255,255)  } ,
+            { 3 , 2 , 33   , 920 , 200 , 50 , 12 , Color(0, 0, 0, 220) } , 
            
         };
 
-        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba , Outline ] : Path_Description){
+        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Description){
               
             Frame_Edge_System( Frame_Description_Start[Index] , Size_X , Size_Y ,Radius );
             Frame_Description_Start[Index].setPosition({ Position_X, Position_Y });
             Frame_Description_Start[Index].setOutlineThickness( Thickness );
-            Frame_Description_Start[Index].setOutlineColor( Outline );
             Frame_Description_Start[Index].setFillColor( Rgba );
             
         }
@@ -232,8 +181,8 @@
             { 7  , 2 , 1000 , 412 , 550 , 250 , 12 , Color(0,0,0,230 )    , Color(41,132,64,100) } ,
             { 8  , 2 , 400  , 700 , 550 , 257 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
             { 9  , 2 , 400  , 700 , 550 , 250 , 12 , Color(0,0,0,230 )    , Color(41,132,64,100) } ,
-            { 10  , 2 , 1000 , 700 , 550 , 257 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            { 11  , 2 , 1000 , 700 , 550 , 250 , 12 , Color(0,0,0,230 )    , Color(41,132,64,100) } ,
+            { 10 , 2 , 1000 , 700 , 550 , 257 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
+            { 11 , 2 , 1000 , 700 , 550 , 250 , 12 , Color(0,0,0,230 )    , Color(41,132,64,100) } ,
 
         };
 
@@ -272,39 +221,7 @@
 
     Page_Start::Page_Start(){
 
-        Count_Soul_Animation_Start.resize(3);
-        Clock_Soul_Animation_Start.resize(3);
-
-        for( int Count = 0 ; Count < Count_Soul_Animation_Start.size() ; Count++ )  
-            Count_Soul_Animation_Start[Count] = 0;
-
         Number_Map = -1;
-
-    }
-
-    void Page_Start::Animation_Actuel_Start(){
-
-        for( int Count = 0 ; Count < Icon_Soul_Start_Sprite[2].size() ; Count++ ){
-       
-            if(Is_Draw_Poison[1])
-                Icon_Soul_Start_Sprite[2][Count]->setColor( Color(0,0,0,0) );
-
-        }
-
-        for( auto [ Index , Soul , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba ] : Path_Soul_Start ){
-
-            if (Clock_Soul_Animation_Start[Index].getElapsedTime().asSeconds() >= 0.10){
-                Count_Soul_Animation_Start[Index]++;
-
-                if (Count_Soul_Animation_Start[Index] >= 8)
-                    Count_Soul_Animation_Start[Index] = 0;
-
-                Clock_Soul_Animation_Start[Index].restart();
-            }
-
-            window.draw(Icon_Soul_Start_Sprite[Index][Count_Soul_Animation_Start[Index]].value());
-
-        }
 
     }
 
@@ -439,7 +356,6 @@
 
         Background_Draw_Start(window);
         Option_Start(window);
-        Animation_Actuel_Start();
         Frame_Draw_Start(window);
         Icon_Draw_Start(window);
         Text_Draw_Start(window);

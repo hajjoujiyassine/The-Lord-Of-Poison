@@ -75,11 +75,11 @@
        
         vector<tuple< int , float , float , float , float , float , float , Color >> Path_Description = {
         
-            { 0  , 2 , 30   , 983 , 210 , 50 , 12 , Color(255,255,255,200) } ,
+            { 0  , 2 , 30   , 983 , 210 , 50 , 12 , Color(255,255,255) } ,
             { 1  , 2 , 33   , 980 , 210 , 50 , 12 , Color(0, 0, 0, 220 )   } ,
-            { 2  , 2 , 30   , 923 , 320 , 50 , 12 , Color(255,255,255,200) } ,
+            { 2  , 2 , 30   , 923 , 320 , 50 , 12 , Color(255,255,255) } ,
             { 3  , 2 , 33   , 920 , 320 , 50 , 12 , Color(0, 0, 0, 220)    } , 
-            { 4  , 2 , 30   , 863 , 200 , 50 , 12 , Color(255,255,255,200) } ,
+            { 4  , 2 , 30   , 863 , 200 , 50 , 12 , Color(255,255,255) } ,
             { 5  , 2 , 33   , 860 , 200 , 50 , 12 , Color(0, 0, 0, 220)    } ,
                
         };
@@ -259,8 +259,6 @@
 
     }
 
-
-    //rgb(63, 56, 34)
     void Page_Menu::Option_Menu(RenderWindow &window){
 
         vector<tuple< int , int , Color , Color >> Path_Hover = {

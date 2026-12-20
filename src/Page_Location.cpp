@@ -8,9 +8,9 @@
                 Display_Menu(window);
             break;
 
-            case Location::Settings :
-                Display_Settings(window);
-            break;
+            // case Location::Settings :
+            //     Display_Settings(window);
+            // break;
 
             case Location::Upgrade :
                 Display_Upgrade(window);
@@ -45,9 +45,9 @@
                 Event_Menu(event);
             break;
                 
-            case Location::Settings :
-                Event_Settings(event);
-            break;
+            // case Location::Settings :
+            //     Event_Settings(event);
+            // break;
 
             case Location::Upgrade :
                 Event_Upgrade(event);

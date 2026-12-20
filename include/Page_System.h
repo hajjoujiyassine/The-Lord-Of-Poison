@@ -16,12 +16,12 @@ using namespace std;
 enum class Location {
 
         Menu,
-        Settings,
         Upgrade,
-        Map,
         Start,
         Game
 
+
+        // Settings,
 };
 
 enum class Menu {

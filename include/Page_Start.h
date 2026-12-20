@@ -29,17 +29,10 @@ class Icon_Start : virtual public Page_Upgrade{
         vector<Texture> Icon_Description_Start_Texture ;
         vector<Texture> Icon_Map_Start_Texture ;
         vector<Texture> Icon_Icon_Start_Texture ;
-        vector<Texture> Icon_Soul_Start_Texture ;
         
         vector<optional<Sprite>> Icon_Description_Start_Sprite;
         vector<optional<Sprite>> Icon_Map_Start_Sprite;
         vector<optional<Sprite>> Icon_Icon_Start_Sprite;
-        vector<vector<optional<Sprite>>> Icon_Soul_Start_Sprite;
-
-        vector<int> Count_Soul_Animation_Start;
-        vector<Clock> Clock_Soul_Animation_Start;
-       
-        vector<tuple< int , int , string , float , float , float , float , Color >>  Path_Soul_Start;
         
         Icon_Start();
         void Icon_Draw_Start(RenderWindow &window);
@@ -63,7 +56,6 @@ class Page_Start : public Background_Start , public Text_Start , public Icon_Sta
 
         int Number_Map;
 
-        void Animation_Actuel_Start();
         void Hover_Actuel_Start(Event &event , Vector2f &Mouse_Hover);
         void Click_Actuel_Start(Event &event , Vector2f &Mouse_Hover);
 

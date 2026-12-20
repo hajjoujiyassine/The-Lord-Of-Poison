@@ -478,12 +478,8 @@
 
         for( int Count = 0 ; Count < Is_Unlocks_Skills.size() ; Count++ )
             Is_Unlocks_Skills[Count] = false;
-
-        // skills
-        for( int Count = 0 ; Count < Is_Draw_Poison.size() ; Count++ )
-            Is_Draw_Poison[Count] = true; 
         
-        // Is_Draw_Poison[0] = true; 
+        Is_Draw_Poison[0] = true; 
         Is_Draw_Skills[51] = true ;
         Is_Move_Click = false;
 
@@ -542,7 +538,7 @@
         End_Skills = 0; 
 
         for( int Count = 0 ; Count < Coins_Actuel.size() ; Count++ )
-            Coins_Actuel[Count] = 9999;
+            Coins_Actuel[Count] = 9999999;
 
     }
 
