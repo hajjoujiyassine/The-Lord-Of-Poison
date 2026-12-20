@@ -2,7 +2,7 @@
 
     Background_Menu::Background_Menu() {
                     
-        if (!Background_Menu_Texture.loadFromFile("assets/Background/BackgroundMenu11.png")){}
+        if (!Background_Menu_Texture.loadFromFile("assets/Background/BackgroundMenu1.png")){}
             Background_Menu_Sprite.emplace(Background_Menu_Texture);
     }
 
@@ -26,9 +26,9 @@
 
         vector<tuple< int , string , int , float , float , float , float >> Path_Location = {
             
-            { 0 , "Start"   , 100 , 900 , 565 , 0.55 , 0.5 } , 
-            { 1 , "Upgrade" , 100 , 865 , 675 , 0.55 , 0.5 } , 
-            { 2 , "Exit"    , 100 , 915 , 785 , 0.55 , 0.5 } ,
+            { 0 , "Start"   , 100 , 800 , 565 , 0.55 , 0.5 } , 
+            { 1 , "Upgrade" , 100 , 765 , 675 , 0.55 , 0.5 } , 
+            { 2 , "Exit"    , 100 , 815 , 785 , 0.55 , 0.5 } ,
         
         }; 
         
@@ -44,25 +44,25 @@
 
     Icon_Menu::Icon_Menu(){
                     
-        Icon_Description_Menu_Texture.resize(3);
-        Icon_Description_Menu_Sprite.resize(3);
+        Icon_Description_Menu_Texture.resize(4);
+        Icon_Description_Menu_Sprite.resize(4);
         
-        vector<tuple< int , string , float , float , float , float , Color >>  Path_Description = { 
+        vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
-            { 0 , "Left.png"   , 40   , 862  , 0.7  , 0.7  , Color(255,255,255)     } , 
-            { 1 , "Scroll.png" , 40   , 924  , 0.7  , 0.7  , Color(255,255,255)     } ,
-            { 2 , "Right.png"  , 40   , 982  , 0.7  , 0.7  , Color(255,255,255)     } , 
+            { 0 , "Left.png"   , 40  , 862 , 0.7  , 0.7 } , 
+            { 1 , "Scroll.png" , 40  , 924 , 0.7  , 0.7 } ,
+            { 2 , "Right.png"  , 40  , 982 , 0.7  , 0.7 } , 
+            { 3 , "Title.png"  , 325 , 75  , 0.5  , 0.5 } ,  
 
         };
 
-        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba ] : Path_Description ){
+        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Description ){
  
             if (!Icon_Description_Menu_Texture[Index].loadFromFile("assets/Icon/" + Content )){}
 
             Icon_Description_Menu_Sprite[Index].emplace( Icon_Description_Menu_Texture[Index] );
             Icon_Description_Menu_Sprite[Index]->setPosition({ Position_X , Position_Y });
             Icon_Description_Menu_Sprite[Index]->setScale({ Size_X , Size_Y });
-            Icon_Description_Menu_Sprite[Index]->setColor( Rgba );
             
         }
 
@@ -76,11 +76,11 @@
         vector<tuple< int , float , float , float , float , float , float , Color >> Path_Description = {
         
             { 0  , 2 , 30   , 983 , 210 , 50 , 12 , Color(255,255,255,200) } ,
-            { 1  , 2 , 33   , 980 , 210 , 50 , 12 , Color(0,0,0,220 )      } ,
+            { 1  , 2 , 33   , 980 , 210 , 50 , 12 , Color(0, 0, 0, 220 )   } ,
             { 2  , 2 , 30   , 923 , 320 , 50 , 12 , Color(255,255,255,200) } ,
-            { 3  , 2 , 33   , 920 , 320 , 50 , 12 , Color(0,0,0,220)       } , 
+            { 3  , 2 , 33   , 920 , 320 , 50 , 12 , Color(0, 0, 0, 220)    } , 
             { 4  , 2 , 30   , 863 , 200 , 50 , 12 , Color(255,255,255,200) } ,
-            { 5  , 2 , 33   , 860 , 200 , 50 , 12 , Color(0,0,0,220)       } ,
+            { 5  , 2 , 33   , 860 , 200 , 50 , 12 , Color(0, 0, 0, 220)    } ,
                
         };
 
@@ -95,12 +95,12 @@
 
         Path_Location = {
         
-            { 0 , 2 , 810 , 555 , 320 , 97 , 12 , Color(255,255,255,200), 1 } ,
-            { 1 , 2 , 810 , 555 , 320 , 90 , 12 , Color(0,0,0,200 )     , 1 } ,
-            { 2 , 2 , 810 , 665 , 320 , 97 , 12 , Color(255,255,255,200), 2 } , 
-            { 3 , 2 , 810 , 665 , 320 , 90 , 12 , Color(0,0,0,200)      , 2 } ,  
-            { 4 , 2 , 810 , 775 , 320 , 97 , 12 , Color(255,255,255,200), 3 } ,
-            { 5 , 2 , 810 , 775 , 320 , 90 , 12 , Color(0,0,0,200)      , 3 } ,
+            { 0 , 2 , 710 , 555 , 320 , 97 , 12 , Color(255,255,255,200), 1 } ,
+            { 1 , 2 , 710 , 555 , 320 , 90 , 12 , Color(0,0,0,200 )     , 1 } ,
+            { 2 , 2 , 710 , 665 , 320 , 97 , 12 , Color(255,255,255,200), 2 } , 
+            { 3 , 2 , 710 , 665 , 320 , 90 , 12 , Color(0,0,0,200)      , 2 } ,  
+            { 4 , 2 , 710 , 775 , 320 , 97 , 12 , Color(255,255,255,200), 3 } ,
+            { 5 , 2 , 710 , 775 , 320 , 90 , 12 , Color(0,0,0,200)      , 3 } ,
 
         };
 
@@ -262,35 +262,25 @@
 
     void Page_Menu::Option_Menu(RenderWindow &window){
 
-        vector<tuple< int , int , Color , Color , Color , Color >> Path_Hover = {
+        vector<tuple< int , int , Color , Color >> Path_Hover = {
         
-            { 1 , 0 , Color(0, 124, 25) , Color(255,255,255) , Color(0, 124, 25), Color(255,255,255) } ,
-            { 1 , 1 , Color(6,75,2) , Color(0, 0, 0,230) , Color(0, 124, 25), Color(255,255,255) } ,
-            { 2 , 2 , Color(0, 124, 25) , Color(255,255,255) , Color(0, 124, 25), Color(255,255,255) } ,
-            { 2 , 3 , Color(6,75,2) , Color(0, 0, 0,230) , Color(0, 124, 25), Color(255,255,255) } ,
-            { 3 , 4 , Color(0, 124, 25) , Color(255,255,255) , Color(0, 124, 25), Color(255,255,255) } ,
-            { 3 , 5 , Color(6,75,2) , Color(0, 0, 0,230) , Color(0, 124, 25), Color(255,255,255) } ,
+            { 1 , 0 , Color(255, 255, 255) , Color(255,255,255) } ,
+            { 1 , 1 , Color(128, 128, 128) , Color(0, 0, 0,230) } ,
+            { 2 , 2 , Color(255, 255, 255) , Color(255,255,255) } ,
+            { 2 , 3 , Color(128, 128, 128) , Color(0, 0, 0,230) } ,
+            { 3 , 4 , Color(255, 255, 255) , Color(255,255,255) } ,
+            { 3 , 5 , Color(128, 128, 128) , Color(0, 0, 0,230) } ,
 
         };
 
-        //rgb(0, 124, 25)
+        for( auto [ Hover , Index ,  Rgb , Rgba ] : Path_Hover ){
 
-        for( auto [ Hover , Index ,  Rgb , Rgba ,OutRgb , OutRgba ] : Path_Hover ){
-
-            if( Hover_Location_Menu == Hover){
-
+            if( Hover_Location_Menu == Hover)
                 Frame_Location_Menu[Index].setFillColor( Rgb );
-                Frame_Location_Menu[Index].setOutlineColor( OutRgb );
 
-            }
-
-            if( Hover_Location_Menu != Hover){
-
+            if( Hover_Location_Menu != Hover)
                 Frame_Location_Menu[Index].setFillColor( Rgba );
-                Frame_Location_Menu[Index].setOutlineColor( OutRgba );
-
-            }
-
+                
         }
 
     }
