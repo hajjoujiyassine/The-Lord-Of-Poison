@@ -20,9 +20,9 @@
                 Display_Start(window);
             break;
 
-            case Location::Game :   
-                Display_Game(window);
-            break;
+            // case Location::Game :   
+            //     Display_Game(window);
+            // break;
 
         }
 
@@ -57,9 +57,9 @@
                 Event_Start(event);
             break;
 
-            case Location::Game :   
-                Event_Game(event);
-            break;
+            // case Location::Game :   
+            //     Event_Game(event);
+            // break;
 
         }
 

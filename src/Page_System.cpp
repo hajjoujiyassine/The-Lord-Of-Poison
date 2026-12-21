@@ -28,6 +28,7 @@
         if(!Cursor_Texture.loadFromFile("assets/Icon/Cursor.png")){} 
             window.setMouseCursorVisible(false);
             Cursor_Sprite.emplace(Cursor_Texture);
+            Cursor_Sprite->setScale({0.5,0.5});
             
     }
 

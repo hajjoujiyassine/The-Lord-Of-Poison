@@ -28,11 +28,9 @@ class Icon_Start : virtual public Page_Upgrade{
 
         vector<Texture> Icon_Description_Start_Texture ;
         vector<Texture> Icon_Map_Start_Texture ;
-        vector<Texture> Icon_Icon_Start_Texture ;
         
         vector<optional<Sprite>> Icon_Description_Start_Sprite;
         vector<optional<Sprite>> Icon_Map_Start_Sprite;
-        vector<optional<Sprite>> Icon_Icon_Start_Sprite;
         
         Icon_Start();
         void Icon_Draw_Start(RenderWindow &window);
@@ -43,9 +41,9 @@ class Frame_Start : virtual public Page_System , virtual public Page_Upgrade{
 
         vector<ConvexShape> Frame_Description_Start;
         vector<ConvexShape> Frame_Map_Start;
-        vector<ConvexShape> Frame_Icon_Start;
+        vector<ConvexShape> Frame_Play_Start;
         
-        vector<tuple< int , float , float , float , float , float , float , Color , Color >> Path_Icon_Frame;
+        vector<tuple< int , float , float , float , float , float , float , Color >> Path_Play_Frame;
         
         Frame_Start();
         void Frame_Draw_Start(RenderWindow &window);
