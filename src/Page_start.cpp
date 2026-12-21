@@ -26,35 +26,35 @@
 
         vector<tuple< int , string , int , float , float , float , float >> Path_Map = {
             
-            { 0  , "Coins         x1"   , 100 , 650  , 160 , 0.35 , 0.3  } ,
-            { 1  , "Spaces      x1"   , 100 , 650  , 200 , 0.35 , 0.3  } ,
-            { 2  , "Enemies     x1"   , 100 , 650  , 240 , 0.35 , 0.3  } ,
-            { 3  , "Play"             , 100 , 735  , 305 , 0.4  , 0.35 } ,
+            { 0  , "Coins         x1"   , 100 , 675  , 160 , 0.3 , 0.25  } ,
+            { 1  , "Spaces      x1"     , 100 , 675  , 200 , 0.3 , 0.25  } ,
+            { 2  , "Enemies     x1"     , 100 , 675  , 240 , 0.3 , 0.25  } ,
+            { 3  , "Select"             , 100 , 730  , 310 , 0.35  , 0.3 } ,
 
-            { 4  , "Coins         x1.2" , 100 , 1250 , 160 , 0.35 , 0.3  } ,
-            { 5  , "Spaces      x1.6" , 100 , 1250 , 200 , 0.35 , 0.3  } ,
-            { 6  , "Enemies     x1.6" , 100 , 1250 , 240 , 0.35 , 0.3  } ,
-            { 7  , "Play"             , 100 , 1335 , 305 , 0.4  , 0.35 } ,
+            { 4  , "Coins         x1.2" , 100 , 1275 , 160 , 0.3 , 0.25  } ,
+            { 5  , "Spaces      x1.6"   , 100 , 1275 , 200 , 0.3 , 0.25  } ,
+            { 6  , "Enemies     x1.6"   , 100 , 1275 , 240 , 0.3 , 0.25  } ,
+            { 7  , "Select"             , 100 , 1330 , 310 , 0.35  , 0.3 } ,
  
-            { 8  , "Coins         x1.4" , 100 , 650  , 442 , 0.35 , 0.3  } ,
-            { 9  , "Spaces      x2.2" , 100 , 650  , 482 , 0.35 , 0.3  } ,
-            { 10 , "Enemies     x2.2" , 100 , 650  , 522 , 0.35 , 0.3  } ,
-            { 11 , "Play"             , 100 , 735  , 587 , 0.4  , 0.35 } , 
+            { 8  , "Coins         x1.4" , 100 , 675  , 442 , 0.3 , 0.25  } ,
+            { 9  , "Spaces      x2.2"   , 100 , 675  , 482 , 0.3 , 0.25  } ,
+            { 10 , "Enemies     x2.2"   , 100 , 675  , 522 , 0.3 , 0.25  } ,
+            { 11 , "Select"             , 100 , 730  , 592 , 0.35  , 0.3 } , 
             
-            { 12 , "Coins         x1.6" , 100 , 1250 , 442 , 0.35 , 0.3  } ,
-            { 13 , "Spaces      x2.8" , 100 , 1250 , 482 , 0.35 , 0.3  } ,
-            { 14 , "Enemies     x2.8" , 100 , 1250 , 522 , 0.35 , 0.3  } ,
-            { 15 , "Play"             , 100 , 1335 , 587 , 0.4  , 0.35 } ,
+            { 12 , "Coins         x1.6" , 100 , 1275 , 442 , 0.3 , 0.25  } ,
+            { 13 , "Spaces      x2.8"   , 100 , 1275 , 482 , 0.3 , 0.25  } ,
+            { 14 , "Enemies     x2.8"   , 100 , 1275 , 522 , 0.3 , 0.25  } ,
+            { 15 , "Select"             , 100 , 1330 , 592 , 0.35  , 0.3 } ,
 
-            { 16 , "Coins         x1.8" , 100 , 650 , 730 , 0.35 , 0.3  } ,
-            { 17 , "Spaces      x3.5" , 100 , 650 , 770 , 0.35 , 0.3  } ,
-            { 18 , "Enemies     x3.5" , 100 , 650 , 810 , 0.35 , 0.3  } ,
-            { 19 , "Play"             , 100 , 735 , 875 , 0.4  , 0.35 } ,
+            { 16 , "Coins         x1.8" , 100 , 675  , 730 , 0.3 , 0.25  } ,
+            { 17 , "Spaces      x3.5"   , 100 , 675  , 770 , 0.3 , 0.25  } ,
+            { 18 , "Enemies     x3.5"   , 100 , 675  , 810 , 0.3 , 0.25  } ,
+            { 19 , "Select"             , 100 , 730  , 880 , 0.35  , 0.3 } ,
 
-            { 20 , "Coins         x99"   , 100 , 1250 , 730 , 0.35 , 0.3  } ,
-            { 21 , "Spaces      x2.5"   , 100 , 1250 , 770 , 0.35 , 0.3  } ,
-            { 22 , "Enemies     x999" , 100 , 1250 , 810 , 0.35 , 0.3  } ,
-            { 23 , "Play"             , 100 , 1335 , 875 , 0.4  , 0.35 } ,
+            { 20 , "Coins         x99"  , 100 , 1275 , 730 , 0.3 , 0.25  } ,
+            { 21 , "Spaces      x2.5"   , 100 , 1275 , 770 , 0.3 , 0.25  } ,
+            { 22 , "Enemies     x999"   , 100 , 1275 , 810 , 0.3 , 0.25  } ,
+            { 23 , "Select"             , 100 , 1330 , 880 , 0.35  , 0.3 } ,
          
         }; 
         
@@ -72,16 +72,16 @@
     Icon_Start::Icon_Start(){
                     
         Icon_Description_Start_Texture.resize(3);
-        Icon_Map_Start_Texture.resize(11);
+        Icon_Map_Start_Texture.resize(6);
 
         Icon_Description_Start_Sprite.resize(3);
-        Icon_Map_Start_Sprite.resize(11);
+        Icon_Map_Start_Sprite.resize(6);
 
         vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
             { 0 , "Left.png"     , 40   , 924 , 0.7 , 0.7 } ,
             { 1 , "ESC.png"      , 40   , 982 , 0.7 , 0.7 } ,
-            { 2 , "Settings.png" , 1815 , 68  , 0.6 , 0.6 } ,   
+            { 2 , "Settings.png" , 1803 , 57  , 1   , 1   } ,   
 
         };
 
@@ -95,28 +95,22 @@
             
         }
 
-        vector<tuple< int , int , string , float , float , float , float >>  Path_Map = { 
+        vector<tuple< int , string , float , float , float , float >>  Path_Map = { 
 
-            { 0 , 0 , "coins1.png" , 415  , 145 , 1.5 , 1.5 } ,
-            { 1 , 1 , "coins2.png" , 1070 , 145 , 1.5 , 1.5 } ,
-            { 2 , 2 , "coins3.png" , 470  , 427 , 1.5 , 1.5 } ,
-            { 3 , 3 , "coins4.png" , 1070 , 427 , 1.5 , 1.5 } ,
-            { 4 , 4 , "coins5.png" , 470  , 715 , 1.5 , 1.5 } ,
-            { 5 , 5 , "coins6.png" , 1015 , 715 , 1.5 , 1.5 } ,
-            { 6 , 0 , "coins2.png" , 1015 , 145 , 1.5 , 1.5 } ,
-            { 7 , 1 , "coins3.png" , 415  , 427 , 1.5 , 1.5 } ,
-            { 8 , 2 , "coins4.png" , 1015 , 427 , 1.5 , 1.5 } ,
-            { 9 , 3 , "coins5.png" , 415  , 715 , 1.5 , 1.5 } ,
-
+            { 0 , "Map1.png" , 390  , 130 , 0.2  , 0.2  } ,
+            { 1 , "Map2.png" , 1010 , 140 , 0.18 , 0.18 } ,
+            { 2 , "Map3.png" , 410  , 422 , 0.18 , 0.18 } ,
+            { 3 , "Map4.png" , 1000 , 422 , 0.2  , 0.18 } ,
+            { 4 , "Map5.png" , 400  , 710 , 0.18 , 0.18 } ,
+            { 5 , "Map6.png" , 1010 , 700 , 0.18 , 0.18 } ,
 
         };
 
-        for( auto [ Index , Count , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Map ){
+        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Map ){
 
-            if(Icon_Map_Start_Texture[Count].getSize().x == 0)
-                if (!Icon_Map_Start_Texture[Count].loadFromFile("assets/Skills/" + Content )){}
+            if (!Icon_Map_Start_Texture[Index].loadFromFile("assets/Skills/" + Content )){}
 
-            Icon_Map_Start_Sprite[Index].emplace( Icon_Map_Start_Texture[Count] );
+            Icon_Map_Start_Sprite[Index].emplace( Icon_Map_Start_Texture[Index] );
             Icon_Map_Start_Sprite[Index]->setPosition({ Position_X , Position_Y });
             Icon_Map_Start_Sprite[Index]->setScale({ Size_X , Size_Y });
             
@@ -178,12 +172,12 @@
 
         Path_Play_Frame = {
            
-                { 0  , 2 , 700  , 300 , 150 , 55  , 12 , Color(0,0,0,200)} ,
-                { 1  , 2 , 1300 , 300 , 150 , 55  , 12 , Color(0,0,0,200)} ,
-                { 2  , 2 , 700  , 582 , 150 , 55  , 12 , Color(0,0,0,200)} ,
-                { 3  , 2 , 1300 , 582 , 150 , 55  , 12 , Color(0,0,0,200)} ,
-                { 4  , 2 , 700  , 870 , 150 , 55  , 12 , Color(0,0,0,200)} ,
-                { 5  , 2 , 1300 , 870 , 150 , 55  , 12 , Color(0,0,0,200)} ,
+                { 0  , 2 , 700  , 300 , 170 , 55  , 12 , Color(0,0,0,200)} ,
+                { 1  , 2 , 1300 , 300 , 170 , 55  , 12 , Color(0,0,0,200)} ,
+                { 2  , 2 , 700  , 582 , 170 , 55  , 12 , Color(0,0,0,200)} ,
+                { 3  , 2 , 1300 , 582 , 170 , 55  , 12 , Color(0,0,0,200)} ,
+                { 4  , 2 , 700  , 870 , 170 , 55  , 12 , Color(0,0,0,200)} ,
+                { 5  , 2 , 1300 , 870 , 170 , 55  , 12 , Color(0,0,0,200)} ,
 
         };
 
@@ -200,47 +194,20 @@
 
     Page_Start::Page_Start(){
 
-        Number_Map = -1;
+        Number_Map = 0;
 
     }
+
 
     void Page_Start::Hover_Actuel_Start(Event &event , Vector2f &Mouse_Hover){
 
         if(event.is<Event::MouseMoved>()){
 
-            for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Play_Frame ){
+            if (Frame_Description_Start[5].getGlobalBounds().contains(Mouse_Hover))
+                Frame_Description_Start[5].setFillColor(Color(63, 56, 34));
 
-                if(Frame_Play_Start[Index].getGlobalBounds().contains(Mouse_Hover))
-                    Frame_Play_Start[Index].setFillColor( Color(63, 56, 34) );
-
-                if(!Frame_Play_Start[Index].getGlobalBounds().contains(Mouse_Hover))
-                    Frame_Play_Start[Index].setFillColor( Color(0,0,0,200) );
-                    
-            } 
-
-            vector<tuple< int , Color , Color >> Path_Description = {
-                { 5 , Color(63, 56, 34)  ,  Color(0,0,0,220) } , 
-            };
-
-            for (auto [Index, Rgb, Rgba] : Path_Description ){
-
-                if (Frame_Description_Start[Index].getGlobalBounds().contains(Mouse_Hover))
-                    Frame_Description_Start[Index].setFillColor(Rgb);
-
-                if (!Frame_Description_Start[Index].getGlobalBounds().contains(Mouse_Hover))
-                    Frame_Description_Start[Index].setFillColor(Rgba);
-
-            }
-
-            for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Play_Frame ){
-
-                if(Frame_Play_Start[Index].getGlobalBounds().contains(Mouse_Hover))
-                    Frame_Play_Start[Index].setFillColor( Color(63, 56, 34) );
-
-                if(!Frame_Play_Start[Index].getGlobalBounds().contains(Mouse_Hover))
-                    Frame_Play_Start[Index].setFillColor( Color(0,0,0,200) );
-                    
-            } 
+            if (!Frame_Description_Start[5].getGlobalBounds().contains(Mouse_Hover))
+                Frame_Description_Start[5].setFillColor(Color(0,0,0,220));
 
         }
 
@@ -255,12 +222,10 @@
                 if(Mouse::isButtonPressed(Mouse::Button::Left)){
 
                     if(Frame_Play_Start[Index].getGlobalBounds().contains(Mouse_Hover) ){
-                        
-                        Number_Map = Index + 1 ;
-                        Local = Location::Menu;
-                        Choix = Menu::None;
-                  
-                    } 
+                    
+                        Number_Map = Index;
+
+                    }
 
                 }
             
@@ -287,24 +252,14 @@
 
         }
 
-        vector<tuple< int , int >>  Map_Icon = { 
-
-            { 0 , 0 } , { 1 , 1 } , { 2 , 2 } , { 3 , 3 } , { 4 , 4 } ,
-            { 5 , 5 } , { 6 , 0 } , { 7 , 1 } , { 8 , 2 } , { 9 , 3 } ,
-
-        };
-
-        for( auto [ Index , Count  ] : Map_Icon ){
-        
-            if(Is_Draw_Poison[Count])
-                window.draw(Icon_Map_Start_Sprite[Index].value());
-
-        }
-
         for(int Count = 0 ; Count < Is_Draw_Poison.size() ; Count++ ){
         
-            if(Is_Draw_Poison[Count])
+            if(Is_Draw_Poison[Count]){
+
+                window.draw(Icon_Map_Start_Sprite[Count].value());
                 window.draw(Frame_Play_Start[Count]);
+
+            }
 
         }
 
@@ -323,6 +278,16 @@
 
             if(Is_Draw_Poison[Counts])
                 window.draw(Text_Map_Start[Index]);
+
+        }
+
+        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Play_Frame ){
+            
+            if(Index == Number_Map)
+                Frame_Play_Start[Index].setFillColor(Color(63, 56, 34));
+        
+            if(Index != Number_Map)
+                Frame_Play_Start[Index].setFillColor(Color(0,0,0,200));
 
         }
 
