@@ -126,9 +126,9 @@
 
         switch(Choix){
 
-            case Menu::Start :   
+            case Menu::Game :   
 
-                Local = Location::Start;
+                Local = Location::Game;
                 Choix = Menu::None; 
 
             break;
@@ -198,7 +198,7 @@
 
                         if(Frame_Location_Menu[Index].getGlobalBounds().contains(Mouse_Click)){
 
-                            Choix = Menu::Start;
+                            Choix = Menu::Game;
                             Button_System->play();
 
                         }
@@ -237,7 +237,7 @@
                     
                     if( !Frame_Location_Menu[0].getGlobalBounds().contains(Mouse_Click) && 
                         !Frame_Location_Menu[1].getGlobalBounds().contains(Mouse_Click) )
-                            Choix = Menu::Start;
+                            Choix = Menu::Game;
 
                 }else if(Hover_Location_Menu == 2){
 

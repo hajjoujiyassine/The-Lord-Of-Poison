@@ -17,7 +17,7 @@ enum class Location {
 
         Menu,
         Upgrade,
-        Start,
+        Map,
         Game
 
 
@@ -27,7 +27,7 @@ enum class Location {
 enum class Menu {
 
         None,
-        Start,
+        Game,
         Upgrade,
         Exit
 

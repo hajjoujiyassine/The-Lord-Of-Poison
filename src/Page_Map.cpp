@@ -1,13 +1,13 @@
-#include "../include/Page_Start.h"
+#include "../include/Page_Map.h"
 
-    Background_Start::Background_Start() {
+    Background_Map::Background_Map() {
                     
-        if (!Background_Start_Texture.loadFromFile("assets/Background/BackgroundStart.png")){}
-            Backgroaund_Start_Sprite.emplace(Background_Start_Texture);
+        if (!Background_Map_Texture.loadFromFile("assets/Background/BackgroundMap.png")){}
+            Backgroaund_Map_Sprite.emplace(Background_Map_Texture);
 
     }
 
-    Text_Start::Text_Start(){
+    Text_Map::Text_Map(){
 
         vector<tuple< int , string , int , float , float , float , float >> Path_Description = {
         
@@ -18,9 +18,9 @@
         
         for( auto [ Index , Content , Size , Position_X , Position_Y , Size_X , Size_Y ] : Path_Description ){
 
-            Text_Description_Start.emplace_back( Font_System , Content , Size );
-            Text_Description_Start[Index].setPosition({ Position_X , Position_Y });
-            Text_Description_Start[Index].setScale({ Size_X , Size_Y });
+            Text_Description_Map.emplace_back( Font_System , Content , Size );
+            Text_Description_Map[Index].setPosition({ Position_X , Position_Y });
+            Text_Description_Map[Index].setScale({ Size_X , Size_Y });
 
         }
 
@@ -60,22 +60,22 @@
         
         for( auto [ Index , Content , Size , Position_X , Position_Y , Size_X , Size_Y ] : Path_Map ){
 
-            Text_Map_Start.emplace_back( Font_System , Content , Size );
-            Text_Map_Start[Index].setPosition({ Position_X , Position_Y });
-            Text_Map_Start[Index].setScale({ Size_X , Size_Y });
-            Text_Map_Start[Index].setFillColor(Color(255,255,255,200));
+            Text_Map_Map.emplace_back( Font_System , Content , Size );
+            Text_Map_Map[Index].setPosition({ Position_X , Position_Y });
+            Text_Map_Map[Index].setScale({ Size_X , Size_Y });
+            Text_Map_Map[Index].setFillColor(Color(255,255,255,200));
 
         }
 
     }
 
-    Icon_Start::Icon_Start(){
+    Icon_Map::Icon_Map(){
                     
-        Icon_Description_Start_Texture.resize(3);
-        Icon_Map_Start_Texture.resize(6);
+        Icon_Description_Map_Texture.resize(3);
+        Icon_Map_Map_Texture.resize(6);
 
-        Icon_Description_Start_Sprite.resize(3);
-        Icon_Map_Start_Sprite.resize(6);
+        Icon_Description_Map_Sprite.resize(3);
+        Icon_Map_Map_Sprite.resize(6);
 
         vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
@@ -87,11 +87,11 @@
 
         for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Description ){
  
-            if (!Icon_Description_Start_Texture[Index].loadFromFile("assets/Icon/" + Content )){}
+            if (!Icon_Description_Map_Texture[Index].loadFromFile("assets/Icon/" + Content )){}
 
-            Icon_Description_Start_Sprite[Index].emplace( Icon_Description_Start_Texture[Index] );
-            Icon_Description_Start_Sprite[Index]->setPosition({ Position_X , Position_Y });
-            Icon_Description_Start_Sprite[Index]->setScale({ Size_X , Size_Y });
+            Icon_Description_Map_Sprite[Index].emplace( Icon_Description_Map_Texture[Index] );
+            Icon_Description_Map_Sprite[Index]->setPosition({ Position_X , Position_Y });
+            Icon_Description_Map_Sprite[Index]->setScale({ Size_X , Size_Y });
             
         }
 
@@ -108,21 +108,21 @@
 
         for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Map ){
 
-            if (!Icon_Map_Start_Texture[Index].loadFromFile("assets/Skills/" + Content )){}
+            if (!Icon_Map_Map_Texture[Index].loadFromFile("assets/Skills/" + Content )){}
 
-            Icon_Map_Start_Sprite[Index].emplace( Icon_Map_Start_Texture[Index] );
-            Icon_Map_Start_Sprite[Index]->setPosition({ Position_X , Position_Y });
-            Icon_Map_Start_Sprite[Index]->setScale({ Size_X , Size_Y });
+            Icon_Map_Map_Sprite[Index].emplace( Icon_Map_Map_Texture[Index] );
+            Icon_Map_Map_Sprite[Index]->setPosition({ Position_X , Position_Y });
+            Icon_Map_Map_Sprite[Index]->setScale({ Size_X , Size_Y });
             
         }
 
     }
 
-    Frame_Start::Frame_Start() {
+    Frame_Map::Frame_Map() {
 
-        Frame_Description_Start.resize(6);
-        Frame_Map_Start.resize(12);
-        Frame_Play_Start.resize(6);
+        Frame_Description_Map.resize(6);
+        Frame_Map_Map.resize(12);
+        Frame_Play_Map.resize(6);
        
         vector<tuple< int , float , float , float , float , float , float , Color >> Path_Description = {
         
@@ -137,10 +137,10 @@
 
         for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Description){
               
-            Frame_Edge_System( Frame_Description_Start[Index] , Size_X , Size_Y ,Radius );
-            Frame_Description_Start[Index].setPosition({ Position_X, Position_Y });
-            Frame_Description_Start[Index].setOutlineThickness( Thickness );
-            Frame_Description_Start[Index].setFillColor( Rgba );
+            Frame_Edge_System( Frame_Description_Map[Index] , Size_X , Size_Y ,Radius );
+            Frame_Description_Map[Index].setPosition({ Position_X, Position_Y });
+            Frame_Description_Map[Index].setOutlineThickness( Thickness );
+            Frame_Description_Map[Index].setFillColor( Rgba );
             
         }
 
@@ -163,10 +163,10 @@
 
         for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Map){
               
-            Frame_Edge_System( Frame_Map_Start[Index] , Size_X , Size_Y ,Radius );
-            Frame_Map_Start[Index].setPosition({ Position_X, Position_Y });
-            Frame_Map_Start[Index].setOutlineThickness( Thickness );
-            Frame_Map_Start[Index].setFillColor( Rgba );
+            Frame_Edge_System( Frame_Map_Map[Index] , Size_X , Size_Y ,Radius );
+            Frame_Map_Map[Index].setPosition({ Position_X, Position_Y });
+            Frame_Map_Map[Index].setOutlineThickness( Thickness );
+            Frame_Map_Map[Index].setFillColor( Rgba );
             
         }
 
@@ -183,37 +183,37 @@
 
         for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Play_Frame){
               
-            Frame_Edge_System( Frame_Play_Start[Index] , Size_X , Size_Y ,Radius );
-            Frame_Play_Start[Index].setPosition({ Position_X, Position_Y });
-            Frame_Play_Start[Index].setOutlineThickness( Thickness );
-            Frame_Play_Start[Index].setFillColor( Rgba );
+            Frame_Edge_System( Frame_Play_Map[Index] , Size_X , Size_Y ,Radius );
+            Frame_Play_Map[Index].setPosition({ Position_X, Position_Y });
+            Frame_Play_Map[Index].setOutlineThickness( Thickness );
+            Frame_Play_Map[Index].setFillColor( Rgba );
             
         }
 
     }
 
-    Page_Start::Page_Start(){
+    Page_Map::Page_Map(){
 
         Number_Map = 0;
 
     }
 
 
-    void Page_Start::Hover_Actuel_Start(Event &event , Vector2f &Mouse_Hover){
+    void Page_Map::Hover_Actuel_Map(Event &event , Vector2f &Mouse_Hover){
 
         if(event.is<Event::MouseMoved>()){
 
-            if (Frame_Description_Start[5].getGlobalBounds().contains(Mouse_Hover))
-                Frame_Description_Start[5].setFillColor(Color(63, 56, 34));
+            if (Frame_Description_Map[5].getGlobalBounds().contains(Mouse_Hover))
+                Frame_Description_Map[5].setFillColor(Color(63, 56, 34));
 
-            if (!Frame_Description_Start[5].getGlobalBounds().contains(Mouse_Hover))
-                Frame_Description_Start[5].setFillColor(Color(0,0,0,220));
+            if (!Frame_Description_Map[5].getGlobalBounds().contains(Mouse_Hover))
+                Frame_Description_Map[5].setFillColor(Color(0,0,0,220));
 
         }
 
     }
 
-    void Page_Start::Click_Actuel_Start(Event &event , Vector2f &Mouse_Hover){
+    void Page_Map::Click_Actuel_Map(Event &event , Vector2f &Mouse_Hover){
 
         for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Play_Frame ){
             
@@ -221,7 +221,7 @@
 
                 if(Mouse::isButtonPressed(Mouse::Button::Left)){
 
-                    if(Frame_Play_Start[Index].getGlobalBounds().contains(Mouse_Hover) ){
+                    if(Frame_Play_Map[Index].getGlobalBounds().contains(Mouse_Hover) ){
                     
                         Number_Map = Index;
 
@@ -235,7 +235,7 @@
 
     }
 
-    void Page_Start::Option_Start(RenderWindow &window){
+    void Page_Map::Option_Map(RenderWindow &window){
 
         vector<tuple<int,int>> Map_Frame = {
 
@@ -248,7 +248,7 @@
         for( auto [ Counts , Index ] : Map_Frame ){
         
             if(Is_Draw_Poison[Counts])
-                window.draw(Frame_Map_Start[Index]);
+                window.draw(Frame_Map_Map[Index]);
 
         }
 
@@ -256,8 +256,8 @@
         
             if(Is_Draw_Poison[Count]){
 
-                window.draw(Icon_Map_Start_Sprite[Count].value());
-                window.draw(Frame_Play_Start[Count]);
+                window.draw(Icon_Map_Map_Sprite[Count].value());
+                window.draw(Frame_Play_Map[Count]);
 
             }
 
@@ -277,39 +277,39 @@
         for( auto [ Counts , Index ] : Map_Text ){
 
             if(Is_Draw_Poison[Counts])
-                window.draw(Text_Map_Start[Index]);
+                window.draw(Text_Map_Map[Index]);
 
         }
 
         for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Play_Frame ){
             
             if(Index == Number_Map)
-                Frame_Play_Start[Index].setFillColor(Color(63, 56, 34));
+                Frame_Play_Map[Index].setFillColor(Color(63, 56, 34));
         
             if(Index != Number_Map)
-                Frame_Play_Start[Index].setFillColor(Color(0,0,0,200));
+                Frame_Play_Map[Index].setFillColor(Color(0,0,0,200));
 
         }
 
     }
 
-    void Page_Start::Event_Start(Event &event){
+    void Page_Map::Event_Map(Event &event){
 
         Vector2f Mouse = window.mapPixelToCoords(Mouse::getPosition(window));
 
-        Change_Start(event);
-        Hover_Actuel_Start(event,Mouse);
-        Click_Actuel_Start(event,Mouse);
+        Change_Map(event);
+        Hover_Actuel_Map(event,Mouse);
+        Click_Actuel_Map(event,Mouse);
 
     }
     
-    void Page_Start::Change_Start(Event &event){
+    void Page_Map::Change_Map(Event &event){
 
         if (event.is<Event::KeyPressed>()){
 
             const auto* key = event.getIf<Event::KeyPressed>();
 
-            if (key->code == Keyboard::Key::Escape && Local == Location::Start){
+            if (key->code == Keyboard::Key::Escape && Local == Location::Map){
                 
                 Local = Location::Upgrade;
                 Choix = Menu::None;
@@ -320,38 +320,38 @@
 
     }
 
-    void Page_Start::Display_Start(RenderWindow &window){
+    void Page_Map::Display_Map(RenderWindow &window){
 
-        Background_Draw_Start(window);
-        Option_Start(window);
-        Frame_Draw_Start(window);
-        Icon_Draw_Start(window);
-        Text_Draw_Start(window);
-
-    }
-
-
-    void Background_Start::Background_Draw_Start(RenderWindow &window){
-        window.draw(Backgroaund_Start_Sprite.value());
-    }
-
-    void Text_Start::Text_Draw_Start(RenderWindow &window){
-
-        for( int Count = 0 ; Count < Text_Description_Start.size() ; Count++ )  
-            window.draw(Text_Description_Start[Count]);
+        Background_Draw_Map(window);
+        Option_Map(window);
+        Frame_Draw_Map(window);
+        Icon_Draw_Map(window);
+        Text_Draw_Map(window);
 
     }
 
-    void Icon_Start::Icon_Draw_Start(RenderWindow &window){
 
-        for( int Count = 0 ; Count < Icon_Description_Start_Sprite.size() ; Count++ )  
-            window.draw(Icon_Description_Start_Sprite[Count].value());
+    void Background_Map::Background_Draw_Map(RenderWindow &window){
+        window.draw(Backgroaund_Map_Sprite.value());
+    }
+
+    void Text_Map::Text_Draw_Map(RenderWindow &window){
+
+        for( int Count = 0 ; Count < Text_Description_Map.size() ; Count++ )  
+            window.draw(Text_Description_Map[Count]);
 
     }
 
-    void Frame_Start::Frame_Draw_Start(RenderWindow &window){
+    void Icon_Map::Icon_Draw_Map(RenderWindow &window){
 
-        for( int Count = 0 ; Count < Frame_Description_Start.size() ; Count++)
-            window.draw(Frame_Description_Start[Count]);
+        for( int Count = 0 ; Count < Icon_Description_Map_Sprite.size() ; Count++ )  
+            window.draw(Icon_Description_Map_Sprite[Count].value());
+
+    }
+
+    void Frame_Map::Frame_Draw_Map(RenderWindow &window){
+
+        for( int Count = 0 ; Count < Frame_Description_Map.size() ; Count++)
+            window.draw(Frame_Description_Map[Count]);
 
     }

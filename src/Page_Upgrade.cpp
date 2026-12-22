@@ -816,7 +816,16 @@
                 if(Frame_Description_Upgrade[12].getGlobalBounds().contains(Mouse_Hover) || 
                     Frame_Description_Upgrade[13].getGlobalBounds().contains(Mouse_Hover) ){
 
-                        Local = Location::Start;
+                        Local = Location::Map;
+                        Choix = Menu::None;
+                        Button_System->play();
+                    
+                }
+
+                if(Frame_Description_Upgrade[8].getGlobalBounds().contains(Mouse_Hover) || 
+                    Frame_Description_Upgrade[9].getGlobalBounds().contains(Mouse_Hover) ){
+
+                        Local = Location::Game;
                         Choix = Menu::None;
                         Button_System->play();
                     

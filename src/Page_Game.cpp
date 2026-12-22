@@ -10,9 +10,9 @@
 
         vector<tuple< int , string , int , float , float , float , float >> Path_Description = {
             
-            { 0 , "Select"  , 100 , 120  , 890  , 0.35 , 0.3 } , 
-            { 1 , "Menu"    , 100 , 120  , 965  , 0.35 , 0.3 } ,
-            { 2 , "Game"    , 100 , 600  , 300  , 1.5  , 1.5 } ,
+            // { 0 , "Select"  , 100 , 120  , 890  , 0.35 , 0.3 } , 
+            // { 1 , "Menu"    , 100 , 120  , 965  , 0.35 , 0.3 } ,
+            // { 2 , "Game"    , 100 , 600  , 300  , 1.5  , 1.5 } ,
         
         }; 
         
@@ -33,8 +33,8 @@
         
         vector<tuple< int , string , float , float , float , float , Color >>  Path_Description = { 
 
-            { 0 , "Left.png" , 50   , 882  , 0.8  , 0.8  , Color(255,255,255) } , 
-            { 1 , "ESC.png"  , 50   , 955  , 0.8  , 0.8  , Color(255,255,255) } 
+            // { 0 , "Left.png" , 50   , 882  , 0.8  , 0.8  , Color(255,255,255) } , 
+            // { 1 , "ESC.png"  , 50   , 955  , 0.8  , 0.8  , Color(255,255,255) } 
 
         };
 
@@ -57,10 +57,10 @@
        
         vector<tuple< int , float , float , float , float , float , float , Color , Color >> Path_Description = {
         
-            { 0  , 2 , 30   , 955 , 200 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            { 1  , 2 , 35   , 950 , 200 , 65 , 12 , Color(0,0,0,220 )    , Color(41,132,64,100) } ,
-            { 2  , 2 , 30   , 880 , 225 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } , 
-            { 3  , 2 , 35   , 875 , 225 , 65 , 12 , Color(0,0,0,220)     , Color(41,132,64,100) } 
+            // { 0  , 2 , 30   , 955 , 200 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
+            // { 1  , 2 , 35   , 950 , 200 , 65 , 12 , Color(0,0,0,220 )    , Color(41,132,64,100) } ,
+            // { 2  , 2 , 30   , 880 , 225 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } , 
+            // { 3  , 2 , 35   , 875 , 225 , 65 , 12 , Color(0,0,0,220)     , Color(41,132,64,100) } 
 
         };
 
@@ -94,6 +94,7 @@
     
     void Page_Game::Change_Game(){
 
+        /// remove this !!!
         if(Keyboard::isKeyPressed(Keyboard::Key::Escape)){
 
             Local = Location::Upgrade;
@@ -106,10 +107,10 @@
     void Page_Game::Display_Game(RenderWindow &window){
 
         Background_Draw_Game(window);
-        Option_Game(window);
-        Frame_Draw_Game(window);
-        Icon_Draw_Game(window);
-        Text_Draw_Game(window);
+        // Option_Game(window);
+        // Frame_Draw_Game(window);
+        // Icon_Draw_Game(window);
+        // Text_Draw_Game(window);
         Change_Game();
 
     }

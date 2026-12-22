@@ -16,13 +16,13 @@
                 Display_Upgrade(window);
             break;
 
-            case Location::Start :   
-                Display_Start(window);
+            case Location::Map :   
+                Display_Map(window);
             break;
 
-            // case Location::Game :   
-            //     Display_Game(window);
-            // break;
+            case Location::Game :   
+                Display_Game(window);
+            break;
 
         }
 
@@ -53,13 +53,13 @@
                 Event_Upgrade(event);
             break;
 
-            case Location::Start :   
-                Event_Start(event);
+            case Location::Map :   
+                Event_Map(event);
             break;
 
-            // case Location::Game :   
-            //     Event_Game(event);
-            // break;
+            case Location::Game :   
+                Event_Game(event);
+            break;
 
         }
 
