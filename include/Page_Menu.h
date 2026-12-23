@@ -1,6 +1,5 @@
 #pragma once 
 #include "../include/Page_System.h"
-#include "../include/Page_Upgrade.h"
 class Background_Menu{
     public :
 
@@ -43,7 +42,7 @@ class Frame_Menu : virtual public Page_System , virtual public Icon_Menu {
         void Frame_Draw_Menu(RenderWindow &window);
 };
 
-class Page_Menu : public Background_Menu , public Text_Menu , public Frame_Menu , virtual public Page_Upgrade , virtual public Page_System {
+class Page_Menu : public Background_Menu , public Text_Menu , public Frame_Menu , virtual public Page_System {
     public:
 
         int Hover_Location_Menu;

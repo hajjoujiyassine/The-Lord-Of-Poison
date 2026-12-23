@@ -27,7 +27,7 @@
         vector<tuple< int , string , int , float , float , float , float >> Path_Location = {
             
             { 0 , "Start"   , 100 , 820 , 565 , 0.55 , 0.5 } , 
-            { 1 , "Upgrade" , 100 , 785 , 675 , 0.55 , 0.5 } , 
+            { 1 , "Settings" , 100 , 785 , 675 , 0.55 , 0.5 } , 
             { 2 , "Exit"    , 100 , 835 , 785 , 0.55 , 0.5 } ,
         
         }; 
@@ -44,15 +44,14 @@
 
     Icon_Menu::Icon_Menu(){
                     
-        Icon_Description_Menu_Texture.resize(4);
-        Icon_Description_Menu_Sprite.resize(4);
+        Icon_Description_Menu_Texture.resize(3);
+        Icon_Description_Menu_Sprite.resize(3);
         
         vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
             { 0 , "Left.png"   , 40  , 862 , 0.7  , 0.7 } , 
             { 1 , "Scroll.png" , 40  , 924 , 0.7  , 0.7 } ,
-            { 2 , "Right.png"  , 40  , 982 , 0.7  , 0.7 } , 
-            { 3 , "Title1.png"  , 350 , 75  , 0.5  , 0.5 } ,  
+            { 2 , "Right.png"  , 40  , 982 , 0.7  , 0.7 } ,  
 
         };
 
@@ -126,18 +125,18 @@
 
         switch(Choix){
 
-            case Menu::Game :   
+            case Menu::Start :   
 
                 Local = Location::Game;
                 Choix = Menu::None; 
 
             break;
 
-            case Menu::Upgrade :  
+            case Menu::Settings :  
 
-                Local = Location::Upgrade;
+                Local = Location::Settings;
                 Choix = Menu::None; 
-                view_Upgrade.setCenter({945.f, 500.f});  
+                Is_Page_settings = 1;
 
             break;
 
@@ -198,7 +197,7 @@
 
                         if(Frame_Location_Menu[Index].getGlobalBounds().contains(Mouse_Click)){
 
-                            Choix = Menu::Game;
+                            Choix = Menu::Start;
                             Button_System->play();
 
                         }
@@ -209,7 +208,7 @@
 
                         if(Frame_Location_Menu[Index].getGlobalBounds().contains(Mouse_Click)){
 
-                            Choix = Menu::Upgrade;
+                            Choix = Menu::Settings;
                             Button_System->play();
 
                         }
@@ -237,13 +236,13 @@
                     
                     if( !Frame_Location_Menu[0].getGlobalBounds().contains(Mouse_Click) && 
                         !Frame_Location_Menu[1].getGlobalBounds().contains(Mouse_Click) )
-                            Choix = Menu::Game;
+                            Choix = Menu::Start;
 
                 }else if(Hover_Location_Menu == 2){
 
                     if( !Frame_Location_Menu[2].getGlobalBounds().contains(Mouse_Click) && 
                         !Frame_Location_Menu[3].getGlobalBounds().contains(Mouse_Click) )
-                            Choix = Menu::Upgrade;
+                            Choix = Menu::Settings;
 
                 }else if(Hover_Location_Menu == 3){
 

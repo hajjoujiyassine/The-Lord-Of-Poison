@@ -11,8 +11,8 @@
 
         vector<tuple< int , string , int , float , float , float , float >> Path_Description = {
             
-            { 0 , "Select" , 100 , 150  , 965 , 0.35 , 0.3 } , 
-            { 1 , "Back"   , 100 , 1740 , 965 , 0.35 , 0.3 } ,
+            { 0 , "Select" , 100 , 100 , 926 , 0.35 , 0.3 } , 
+            { 1 , "Back"   , 100 , 100 , 986 , 0.35 , 0.3 } ,
         
         }; 
         
@@ -26,15 +26,15 @@
 
         vector<tuple< int , string , int , float , float , float , float >> Path_Options = {
           
-            { 0 , "Master Volume : " , 100 , 450 , 375 , 0.45 , 0.4 } ,
-            { 1 , "Music Volume : "  , 100 , 450 , 500 , 0.45 , 0.4 } ,
-            { 2 , "SFX Volume : "    , 100 , 450 , 625 , 0.45 , 0.4 } ,
-            { 3 , "Mute : "          , 100 , 450 , 750 , 0.45 , 0.4 } ,
+            { 0 , "Master Volume : " , 100 , 450 , 385 , 0.45 , 0.4 } ,
+            { 1 , "Music Volume : "  , 100 , 450 , 510 , 0.45 , 0.4 } ,
+            { 2 , "SFX Volume : "    , 100 , 450 , 635 , 0.45 , 0.4 } ,
+            { 3 , "Mute : "          , 100 , 450 , 760 , 0.45 , 0.4 } ,
 
-            { 4 , "" , 100 , 1180 , 375 , 0.45, 0.4 } ,
-            { 5 , "" , 100 , 1180 , 500 , 0.45, 0.4 } ,
-            { 6 , "" , 100 , 1180 , 625 , 0.45, 0.4 } ,
-            { 7 , "" , 100 , 1190 , 750 , 0.45, 0.4 } ,
+            { 4 , "" , 100 , 1210 , 385 , 0.45, 0.4 } ,
+            { 5 , "" , 100 , 1210 , 510 , 0.45, 0.4 } ,
+            { 6 , "" , 100 , 1210 , 635 , 0.45, 0.4 } ,
+            { 7 , "" , 100 , 1215 , 760 , 0.45, 0.4 } ,
         
         }; 
         
@@ -52,108 +52,45 @@
 
         Icon_Description_Settings_Texture.resize(3);
         Icon_Options_Settings_Texture.resize(8);
-        Icon_Soul_Settings_Texture.resize(8);
-
-        Icon_Lock_Settings_Texture.resize(1);
-        Icon_Lock_Settings_Sprite.resize(4);
-
+       
         Icon_Description_Settings_Sprite.resize(3);
         Icon_Options_Settings_Sprite.resize(8);
-        Icon_Soul_Settings_Sprite.resize(2);
+       
+        vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
-        for( int Count = 0 ; Count < Icon_Soul_Settings_Sprite.size() ; Count++ )
-            Icon_Soul_Settings_Sprite[Count].resize(8);
-
-        vector<tuple< int , string , float , float , float , float , Color >>  Path_Description = { 
-
-            { 0 , "Left.png"     , 80   , 955 , 0.8 , 0.8   , Color(255,255,255,255) } , 
-            { 1 , "ESC.png"      , 1665 , 955 , 0.8 , 0.8   , Color(255,255,255,255) } ,
-            { 2 , "Settings.png" , 600  , 60 , 0.35, 0.35 , Color(41,132,64) } ,
+            { 0 , "Left.png"     , 40   , 924 , 0.7 , 0.7 } ,
+            { 1 , "ESC.png"      , 40   , 982 , 0.7 , 0.7 } ,
+            { 2 , "Title.png"    , 50    , 0   , 0.2 , .2 } , 
             
         };
 
-        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba ] : Path_Description ){
+        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Description ){
  
             if (!Icon_Description_Settings_Texture[Index].loadFromFile("assets/Icon/" + Content )){}
 
             Icon_Description_Settings_Sprite[Index].emplace( Icon_Description_Settings_Texture[Index] );
             Icon_Description_Settings_Sprite[Index]->setPosition({ Position_X , Position_Y });
             Icon_Description_Settings_Sprite[Index]->setScale({ Size_X , Size_Y });
-            Icon_Description_Settings_Sprite[Index]->setColor( Rgba );
             
         }
 
-        vector<tuple< int , int , string , float , float , float , float , Color , int >>  Path_Lock = { 
+        
+        vector<tuple< int , string , float , float , float , float >>  Path_Options = { 
 
-            { 0 , 0 , "Luck.png" , 370 , 460  , 0.2 , 2.28 , Color(41,132,64) , -90 } ,
-            { 1 , 0 , "Luck.png" , 370 , 585  , 0.2 , 2.28 , Color(41,132,64) , -90 } ,
-            { 2 , 0 , "Luck.png" , 370 , 715  , 0.2 , 2.28 , Color(41,132,64) , -90 } ,
-            { 3 , 0 , "Luck.png" , 370 , 840  , 0.2 , 2.28 , Color(41,132,64) , -90 } ,
-
-        };
-
-        for( auto [ Index , Count , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba , Deg ] : Path_Lock ){
- 
-            if(Icon_Lock_Settings_Texture[Count].getSize().x == 0)
-                if (!Icon_Lock_Settings_Texture[Count].loadFromFile("assets/Icon/" + Content )){}
-
-            Icon_Lock_Settings_Sprite[Index].emplace( Icon_Lock_Settings_Texture[Count] );
-            Icon_Lock_Settings_Sprite[Index]->setPosition({ Position_X , Position_Y });
-            Icon_Lock_Settings_Sprite[Index]->setScale({ Size_X , Size_Y });
-            Icon_Lock_Settings_Sprite[Index]->setRotation(degrees( Deg ));
-            Icon_Lock_Settings_Sprite[Index]->setColor( Rgba );
-            
-        }
-
-        vector<tuple< int , string , float , float >>  Path_Options = { 
-
-            { 0 , "B-Left.png"  , 1395 , 375 } , { 1 , "B-Right.png" , 1000 , 375 } ,
-            { 2 , "B-Left.png"  , 1395 , 500 } , { 3 , "B-Right.png" , 1000 , 500 } ,
-            { 4 , "B-Left.png"  , 1395 , 625 } , { 5 , "B-Right.png" , 1000 , 625 } ,
-            { 6 , "B-Left.png"  , 1395 , 750 } , { 7 , "B-Right.png" , 1000 , 750 } ,
+            { 0 , "B-Left.png"  , 1395 , 384 , 2 , 2 } , { 1 , "B-Right.png" , 1002 , 384 , 2 , 2 } ,
+            { 2 , "B-Left.png"  , 1395 , 511 , 2 , 2 } , { 3 , "B-Right.png" , 1002 , 511 , 2 , 2 } ,
+            { 4 , "B-Left.png"  , 1395 , 638 , 2 , 2 } , { 5 , "B-Right.png" , 1002 , 638 , 2 , 2 } ,
+            { 6 , "B-Left.png"  , 1395 , 765 , 2 , 2 } , { 7 , "B-Right.png" , 1002 , 765 , 2 , 2 } ,
             
         };
 
-        for( auto [ Index , Content , Position_X , Position_Y ] : Path_Options ){
+        for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y] : Path_Options ){
  
             if (!Icon_Options_Settings_Texture[Index].loadFromFile("assets/Icon/" + Content )){}
 
             Icon_Options_Settings_Sprite[Index].emplace( Icon_Options_Settings_Texture[Index] );
             Icon_Options_Settings_Sprite[Index]->setPosition({ Position_X , Position_Y });
-            
-        }
-
-        Path_Soul_Settings = { 
- 
-            { 0 , 0 , "Soul_1.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } ,  
-            { 0 , 1 , "Soul_2.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } ,
-            { 0 , 2 , "Soul_3.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } ,  
-            { 0 , 3 , "Soul_4.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } ,
-            { 0 , 4 , "Soul_5.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } , 
-            { 0 , 5 , "Soul_6.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } ,
-            { 0 , 6 , "Soul_7.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } , 
-            { 0 , 7 , "Soul_8.png" , 37   , 253 , 1 , 1.4 , Color(41,132,64,25) } ,
-
-            { 1 , 0 , "Soul_1.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } , 
-            { 1 , 1 , "Soul_2.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } ,
-            { 1 , 2 , "Soul_3.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } , 
-            { 1 , 3 , "Soul_4.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } ,
-            { 1 , 4 , "Soul_5.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } , 
-            { 1 , 5 , "Soul_6.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } ,
-            { 1 , 6 , "Soul_7.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } , 
-            { 1 , 7 , "Soul_8.png" , 1820 , 255 , 1 , 1.4 , Color(41,132,64,25) } ,
-
-        };
-
-        for( auto [ Index , Soul , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba ] : Path_Soul_Settings ){
-
-            if(Icon_Soul_Settings_Texture[Soul].getSize().x == 0 )
-                if (!Icon_Soul_Settings_Texture[Soul].loadFromFile("assets/Sprite/Soul/" + Content )){}
-            
-            Icon_Soul_Settings_Sprite[Index][Soul].emplace( Icon_Soul_Settings_Texture[Soul] );
-            Icon_Soul_Settings_Sprite[Index][Soul]->setPosition({ Position_X , Position_Y });
-            Icon_Soul_Settings_Sprite[Index][Soul]->setScale({ Size_X , Size_Y });
-            Icon_Soul_Settings_Sprite[Index][Soul]->setColor( Rgba );
+            Icon_Options_Settings_Sprite[Index]->setScale({ Size_X , Size_Y });
             
         }
 
@@ -162,47 +99,54 @@
     Frame_Settings::Frame_Settings(){
 
         Frame_Description_Settings.resize(4);
-        Frame_Options_Settings.resize(8);
+        Frame_Options_Settings.resize(16);
 
-        vector<tuple< int , float , float , float , float , float , float , Color , Color >> Path_Description = {
+        vector<tuple< int , float , float , float , float , float , float , Color >> Path_Description = {
         
-            { 0  , 2 , 60   , 955 , 225 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } , 
-            { 1  , 2 , 65   , 950 , 225 , 65 , 12 , Color(0,0,0,220)     , Color(41,132,64,100) } ,
-            { 2  , 2 , 1655 , 955 , 200 , 65 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            { 3  , 2 , 1650 , 950 , 200 , 65 , 12 , Color(0,0,0,220 )    , Color(41,132,64,100) } ,
+            { 0 , 2 , 30   , 983 , 170 , 50 , 12 , Color(255,255,255) } ,
+            { 1 , 2 , 33   , 980 , 170 , 50 , 12 , Color(0, 0, 0,220) } ,
+            { 2 , 2 , 30   , 923 , 200 , 50 , 12 , Color(255,255,255) } ,
+            { 3 , 2 , 33   , 920 , 200 , 50 , 12 , Color(0, 0, 0,220) } ,   
            
         };
 
-        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba , Outline ] : Path_Description){
+        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba] : Path_Description){
               
             Frame_Edge_System( Frame_Description_Settings[Index] , Size_X , Size_Y ,Radius );
             Frame_Description_Settings[Index].setPosition({ Position_X, Position_Y });
             Frame_Description_Settings[Index].setOutlineThickness( Thickness );
-            Frame_Description_Settings[Index].setOutlineColor( Outline );
             Frame_Description_Settings[Index].setFillColor( Rgba );
             
         }
 
         Path_Options = {
             
-            { 0  , 2 , 400 , 355 , 1100 , 110 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            { 1  , 2 , 400 , 482 , 1100 , 110 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            { 2  , 2 , 400 , 609 , 1100 , 110 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            { 3  , 2 , 400 , 736 , 1100 , 110 , 12 , Color(41,132,64,100) , Color(41,132,64,100) } ,
-            
-            { 4  , 2 , 400 , 350 , 1100 , 110 , 12 , Color(0,0,0,200)     , Color(41,132,64,100) } ,
-            { 5  , 2 , 400 , 477 , 1100 , 110 , 12 , Color(0,0,0,200)     , Color(41,132,64,100) } ,
-            { 6  , 2 , 400 , 604 , 1100 , 110 , 12 , Color(0,0,0,200)     , Color(41,132,64,100) } ,
-            { 7  , 2 , 400 , 731 , 1100 , 110  , 12 , Color(0,0,0,200)    , Color(41,132,64,100) } ,
+            { 0  , 2 , 400 , 355 , 1100 , 110 , 12 , Color(255,255,255) } ,
+            { 1  , 2 , 400 , 482 , 1100 , 110 , 12 , Color(255,255,255) } ,
+            { 2  , 2 , 400 , 609 , 1100 , 110 , 12 , Color(255,255,255) } ,
+            { 3  , 2 , 400 , 736 , 1100 , 110 , 12 , Color(255,255,255) } ,
+            { 4  , 2 , 400 , 350 , 1100 , 110 , 12 , Color(0,0,0,220)   } ,
+            { 5  , 2 , 400 , 477 , 1100 , 110 , 12 , Color(0,0,0,220)   } ,
+            { 6  , 2 , 400 , 604 , 1100 , 110 , 12 , Color(0,0,0,220)   } ,
+            { 7  , 2 , 400 , 731 , 1100 , 110 , 12 , Color(0,0,0,220)   } ,
+
+
+            { 8  , 2 , 985  , 380 , 75 , 50 , 12 , Color(0,0,0,220) } ,
+            { 9  , 2 , 985  , 507 , 75 , 50 , 12 , Color(0,0,0,220) } ,
+            { 10 , 2 , 985  , 634 , 75 , 50 , 12 , Color(0,0,0,220) } ,
+            { 11 , 2 , 985  , 761 , 75 , 50 , 12 , Color(0,0,0,220) } ,
+            { 12 , 2 , 1380 , 380 , 75 , 50 , 12 , Color(0,0,0,220) } ,
+            { 13 , 2 , 1380 , 507 , 75 , 50 , 12 , Color(0,0,0,220) } ,
+            { 14 , 2 , 1380 , 634 , 75 , 50 , 12 , Color(0,0,0,220) } ,
+            { 15 , 2 , 1380 , 761 , 75 , 50 , 12 , Color(0,0,0,220) } ,
          
         };
 
-        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba , Outline ] : Path_Options ){
+        for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Options ){
               
             Frame_Edge_System( Frame_Options_Settings[Index] , Size_X , Size_Y ,Radius );
             Frame_Options_Settings[Index].setPosition({ Position_X, Position_Y });
             Frame_Options_Settings[Index].setOutlineThickness( Thickness );
-            Frame_Options_Settings[Index].setOutlineColor( Outline );
             Frame_Options_Settings[Index].setFillColor( Rgba );
             
         }
@@ -210,13 +154,6 @@
     }
 
     Page_Settings::Page_Settings(){
-
-        Count_Soul_Animation_Settings.resize(2);
-        Clock_Soul_Animation_Settings.resize(2);
-
-        for( int Count = 0 ; Count < Count_Soul_Animation_Settings.size() ; Count++ )  
-            Count_Soul_Animation_Settings[Count] = 0;
-
 
         Path_Master = {
 
@@ -251,12 +188,11 @@
         
         Path_Click = {
 
-            { 0 , 0 , 100 , 10 } , { 1 , 1 , 10 , 10 } , 
-            { 2 , 0 , 100 , 10 } , { 3 , 1 , 0  , 10 } , 
-            { 4 , 0 , 100 , 10 } , { 5 , 1 , 10 , 10 } , 
-            { 6 , 0 , -1  , 0  } , { 7 , 1 , -1 , 0  } , 
+            { 12 , 0 , 100 , 10 } , { 8  , 1 , 10 , 10 } , 
+            { 13 , 0 , 100 , 10 } , { 9  , 1 , 0  , 10 } , 
+            { 14 , 0 , 100 , 10 } , { 10 , 1 , 10 , 10 } , 
+            { 15 , 0 , -1  , 0  } , { 11 , 1 , -1 , 0  } , 
             
-
         };
 
         Master_Volume =  100;
@@ -269,35 +205,26 @@
     }
 
 
-    void Page_Settings::Animation_Actuel_Settings(){
-
-        for( auto [ Index , Soul , Content , Position_X , Position_Y , Size_X , Size_Y , Rgba ] : Path_Soul_Settings ){
-
-            if (Clock_Soul_Animation_Settings[Index].getElapsedTime().asSeconds() >= 0.10){
-                Count_Soul_Animation_Settings[Index]++;
-
-                if (Count_Soul_Animation_Settings[Index] >= 8)
-                    Count_Soul_Animation_Settings[Index] = 0;
-
-                Clock_Soul_Animation_Settings[Index].restart();
-            }
-
-            window.draw(Icon_Soul_Settings_Sprite[Index][Count_Soul_Animation_Settings[Index]].value());
-
-        }
-
-    }
-
     void Page_Settings::Change_Settings(Event &event){
 
         if (event.is<Event::KeyPressed>()){
 
             const auto* key = event.getIf<Event::KeyPressed>();
 
-            if (key->code == Keyboard::Key::Escape){
+            if (key->code == Keyboard::Key::Escape && Is_Page_settings == 1){
                 
                 Local = Location::Menu;
                 Choix = Menu::None;
+                Is_Page_settings = -1;
+                Back_System->play();
+
+            }
+
+            if (key->code == Keyboard::Key::Escape && Is_Page_settings == 2){
+                
+                Local = Location::Upgrade;
+                Choix = Menu::None;
+                Is_Page_settings = -1;
                 Back_System->play();
 
             }
@@ -334,12 +261,12 @@
 
         if(event.is<Event::MouseMoved>()){
 
-            for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba , Outline ] : Path_Options ){
-              
-                if(Index > 3){
+            for (auto [ Index , Thickness , Position_X , Position_Y , Size_X , Size_Y , Radius , Rgba ] : Path_Options ){
 
+                if (Index > 7){
+                
                     if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover))
-                        Frame_Options_Settings[Index].setFillColor(Color(8,39,16));
+                        Frame_Options_Settings[Index].setFillColor(Color(63,56,34));
 
                     if(!Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover))
                         Frame_Options_Settings[Index].setFillColor(Color(0,0,0,200));
@@ -360,16 +287,16 @@
 
                 for( auto [ Index , vect , Volume , Count ] : Path_Click ){
 
-                    if( Index == 0 || Index == 1){
+                    if( Index == 8 || Index == 12){
 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && Master_Volume < Volume && vect == 0 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && Master_Volume < Volume && vect == 0 ){
                            
                             Master_Volume += Count;
                             Button_System->play();
 
                         }
                                 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && Master_Volume > Volume && vect == 1 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && Master_Volume > Volume && vect == 1 ){
                            
                             Master_Volume -= Count;
                             Button_System->play();
@@ -378,15 +305,15 @@
                                 
                         Master_Volume_Menu();
 
-                    }else if( Index == 2 || Index == 3){
+                    }else if( Index == 9 || Index == 13){
 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && Music_Volume < Volume && vect == 0 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && Music_Volume < Volume && vect == 0 ){
 
                             Music_Volume += Count;
                             Button_System->play();
                         }
 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && Music_Volume > Volume && vect == 1 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && Music_Volume > Volume && vect == 1 ){
 
                             Music_Volume -= Count;
                             Button_System->play();
@@ -395,16 +322,16 @@
 
                         Master_Volume_Menu();
 
-                    }else if( Index == 4 || Index == 5){
+                    }else if( Index == 10 || Index == 14){
 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && Sfx_Volume < Volume && vect == 0 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && Sfx_Volume < Volume && vect == 0 ){
 
                             Sfx_Volume += Count;
                             Button_System->play();
 
                         }
 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && Sfx_Volume > Volume && vect == 1 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && Sfx_Volume > Volume && vect == 1 ){
 
                             Sfx_Volume -= Count;
                             Button_System->play();
@@ -413,16 +340,16 @@
 
                         Master_Volume_Menu();
 
-                    }else if( Index == 6 || Index == 7){
+                    }else if( Index == 11 || Index == 15 ){
 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && Is_Mute && vect == 0 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && Is_Mute && vect == 0 ){
 
                             Is_Mute = false;
                             Button_System->play();
                             
                         }
 
-                        if(Icon_Options_Settings_Sprite[Index]->getGlobalBounds().contains(Mouse_Hover) && !Is_Mute && vect == 1 ){
+                        if(Frame_Options_Settings[Index].getGlobalBounds().contains(Mouse_Hover) && !Is_Mute && vect == 1 ){
 
                             Is_Mute = true;
                             Button_System->play();
@@ -440,7 +367,6 @@
         }
 
     }
-
 
     void Page_Settings::Option_Settings(){
 
@@ -467,21 +393,12 @@
 
         for( auto [ Index , Mute , Content ] : Path_Mute ){
 
-            if(Is_Mute && Mute){
-
+            if(Is_Mute && Mute)
                 Text_Options_Settings[Index].setString(Content);
-                Text_Options_Settings[Index].setPosition({ 1195 , 750 });
-
-            }
-
-            if(!Is_Mute && !Mute){
-
+                
+            if(!Is_Mute && !Mute)
                 Text_Options_Settings[Index].setString(Content);
-                Text_Options_Settings[Index].setPosition({ 1190 , 750 });
-
-            }
-
-
+                
         }
 
     }
@@ -500,7 +417,6 @@
 
         Background_Draw_Settings(window);
         Option_Settings();
-        Animation_Actuel_Settings();
         Frame_Draw_Settings(window);
         Text_Draw_Settings(window);
         Icon_Draw_Settings(window);
@@ -533,9 +449,6 @@
     }
 
     void Frame_Settings::Frame_Draw_Settings(RenderWindow &window){
-
-        for( int Count = 0 ; Count < Icon_Lock_Settings_Sprite.size() ; Count++ )
-            window.draw(Icon_Lock_Settings_Sprite[Count].value());
 
         for( int Count = 0 ; Count < Frame_Description_Settings.size() ; Count++ )
             window.draw(Frame_Description_Settings[Count]);

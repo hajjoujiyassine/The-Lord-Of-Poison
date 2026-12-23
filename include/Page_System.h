@@ -16,19 +16,18 @@ using namespace std;
 enum class Location {
 
         Menu,
+        Settings,
         Upgrade,
         Map,
         Game
 
-
-        // Settings,
 };
 
 enum class Menu {
 
         None,
-        Game,
-        Upgrade,
+        Start,
+        Settings,
         Exit
 
 };
@@ -44,6 +43,7 @@ class Page_System{
 
         Texture Cursor_Texture ;
         optional<Sprite> Cursor_Sprite;
+        int Is_Page_settings = -1;
 
         Music Music_System;
 

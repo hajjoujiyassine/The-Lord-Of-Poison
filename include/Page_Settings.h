@@ -27,19 +27,10 @@ class Icon_Settings{
     public:
 
         vector<Texture> Icon_Description_Settings_Texture;
-        vector<Texture> Icon_Lock_Settings_Texture;
         vector<Texture> Icon_Options_Settings_Texture ;
-        vector<Texture> Icon_Soul_Settings_Texture ;
 
         vector<optional<Sprite>> Icon_Description_Settings_Sprite;
-        vector<optional<Sprite>> Icon_Lock_Settings_Sprite;
         vector<optional<Sprite>> Icon_Options_Settings_Sprite ;
-        vector<vector<optional<Sprite>>> Icon_Soul_Settings_Sprite;
-        
-        vector<int> Count_Soul_Animation_Settings;
-        vector<Clock> Clock_Soul_Animation_Settings;
-       
-        vector<tuple< int , int , string , float , float , float , float , Color >>  Path_Soul_Settings;
         
         Icon_Settings();
         void Icon_Draw_Settings(RenderWindow &window);
@@ -52,7 +43,7 @@ class Frame_Settings : virtual public Page_System , public Icon_Settings {
         vector<ConvexShape> Frame_Description_Settings;
         vector<ConvexShape> Frame_Options_Settings;
 
-        vector<tuple< int , float , float , float , float , float , float , Color , Color >> Path_Options;
+        vector<tuple< int , float , float , float , float , float , float , Color >> Path_Options;
 
         Frame_Settings();
         void Frame_Draw_Settings(RenderWindow &window);
@@ -73,7 +64,6 @@ class Page_Settings : public Background_Settings , public Text_Settings , public
         vector<tuple<int,bool,string>> Path_Mute;
         vector<tuple<int,int,int,int>> Path_Click; 
 
-        void Animation_Actuel_Settings();
         void Master_Volume_Menu();
         void Change_Settings(Event &event);
         void Hover_Actuel_Settings(Event event,Vector2f Mouse_Hover);

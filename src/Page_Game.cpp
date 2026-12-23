@@ -95,10 +95,11 @@
     void Page_Game::Change_Game(){
 
         /// remove this !!!
-        if(Keyboard::isKeyPressed(Keyboard::Key::Escape)){
+        if(Keyboard::isKeyPressed(Keyboard::Key::Space)){
 
             Local = Location::Upgrade;
             Choix = Menu::None;
+            view_Upgrade.setCenter({945.f, 500.f});  
 
         }
 

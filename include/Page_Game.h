@@ -1,5 +1,6 @@
 #pragma once 
 #include "../include/Page_System.h"
+#include "../include/Page_Upgrade.h"
 
 class Background_Game{
     public :
@@ -40,7 +41,8 @@ class Frame_Game : virtual public Page_System{
         void Frame_Draw_Game(RenderWindow &window);
 };
 
-class Page_Game : public Background_Game , public Text_Game , public Icon_Game , public Frame_Game , virtual public Page_System  {
+class Page_Game : public Background_Game , public Text_Game , public Icon_Game , public Frame_Game ,
+                  virtual public Page_Upgrade , virtual public Page_System  {
     public:
     
         Page_Game();

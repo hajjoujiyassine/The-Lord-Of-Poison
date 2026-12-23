@@ -54,7 +54,6 @@ class Page_Map : public Background_Map , public Text_Map , public Icon_Map , pub
 
         int Number_Map;
 
-        void Hover_Actuel_Map(Event &event , Vector2f &Mouse_Hover);
         void Click_Actuel_Map(Event &event , Vector2f &Mouse_Hover);
 
         Page_Map();

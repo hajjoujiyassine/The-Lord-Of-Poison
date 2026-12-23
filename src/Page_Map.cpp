@@ -80,8 +80,8 @@
         vector<tuple< int , string , float , float , float , float >>  Path_Description = { 
 
             { 0 , "Left.png"     , 40   , 924 , 0.7 , 0.7 } ,
-            { 1 , "ESC.png"      , 40   , 982 , 0.7 , 0.7 } ,
-            { 2 , "Settings.png" , 1803 , 57  , 1   , 1   } ,   
+            { 1 , "ESC.png"      , 40   , 982 , 0.7 , 0.7 } , 
+            { 2 , "Title.png"    , 50    , 0   , 0.2 , .2 } ,  
 
         };
 
@@ -108,7 +108,7 @@
 
         for( auto [ Index , Content , Position_X , Position_Y , Size_X , Size_Y ] : Path_Map ){
 
-            if (!Icon_Map_Map_Texture[Index].loadFromFile("assets/Skills/" + Content )){}
+            if (!Icon_Map_Map_Texture[Index].loadFromFile("assets/Icon/" + Content )){}
 
             Icon_Map_Map_Sprite[Index].emplace( Icon_Map_Map_Texture[Index] );
             Icon_Map_Map_Sprite[Index]->setPosition({ Position_X , Position_Y });
@@ -120,7 +120,7 @@
 
     Frame_Map::Frame_Map() {
 
-        Frame_Description_Map.resize(6);
+        Frame_Description_Map.resize(4);
         Frame_Map_Map.resize(12);
         Frame_Play_Map.resize(6);
        
@@ -129,9 +129,7 @@
             { 0 , 2 , 30   , 983 , 170 , 50 , 12 , Color(255,255,255) } ,
             { 1 , 2 , 33   , 980 , 170 , 50 , 12 , Color(0, 0, 0,220) } ,
             { 2 , 2 , 30   , 923 , 200 , 50 , 12 , Color(255,255,255) } ,
-            { 3 , 2 , 33   , 920 , 200 , 50 , 12 , Color(0, 0, 0,220) } ,
-            { 4 , 2 , 1800 , 55  , 70  , 68 , 12 , Color(255,255,255) } ,
-            { 5 , 2 , 1800 , 55  , 70  , 65 , 12 , Color(0, 0, 0,220) } , 
+            { 3 , 2 , 33   , 920 , 200 , 50 , 12 , Color(0, 0, 0,220) } , 
            
         };
 
@@ -195,21 +193,6 @@
     Page_Map::Page_Map(){
 
         Number_Map = 0;
-
-    }
-
-
-    void Page_Map::Hover_Actuel_Map(Event &event , Vector2f &Mouse_Hover){
-
-        if(event.is<Event::MouseMoved>()){
-
-            if (Frame_Description_Map[5].getGlobalBounds().contains(Mouse_Hover))
-                Frame_Description_Map[5].setFillColor(Color(63, 56, 34));
-
-            if (!Frame_Description_Map[5].getGlobalBounds().contains(Mouse_Hover))
-                Frame_Description_Map[5].setFillColor(Color(0,0,0,220));
-
-        }
 
     }
 
@@ -298,7 +281,6 @@
         Vector2f Mouse = window.mapPixelToCoords(Mouse::getPosition(window));
 
         Change_Map(event);
-        Hover_Actuel_Map(event,Mouse);
         Click_Actuel_Map(event,Mouse);
 
     }
