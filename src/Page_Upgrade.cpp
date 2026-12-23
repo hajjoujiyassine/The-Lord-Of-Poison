@@ -67,7 +67,7 @@
 
         Icon_Discription_Upgrade_Texture.resize(7);
         Icon_Coins_Upgrade_Texture.resize(12);
-        Icon_Skills_Upgrade_Texture.resize(19);
+        Icon_Skills_Upgrade_Texture.resize(23);
 
         Icon_Discription_Upgrade_Sprite.resize(7);
         Icon_Coins_Upgrade_Sprite.resize(12);
@@ -127,125 +127,126 @@
 
        vector<tuple<int, int, string, float, float , float >> Path_Skills = {
 
-            { 0  , 6 , "Unlock_New_Skills.png1" , 430  , 155 , 0.08 } , 
-            { 1  ,16 , "" , 530  , 155 , 0.08 } , 
-            { 2  , 0 , "Damage.png1" , 629  , 155 , 0.08 } , 
-            { 3  ,15 , "Double_Coins.png1" , 730  , 155 , 0.08 } , 
-            { 4  ,10 , "Area.png1" , 830  , 155 , 0.08 } , 
+            { 0  , 3 , "Health.png" , 430  , 155 , 0.08 } , 
+            { 1  ,16 , "Fire_Rate.png" , 530  , 155 , 0.08 } , 
+            { 2  , 0 , "Damage.png" , 629  , 155 , 0.08 } , 
+            { 3  ,15 , "Double_Coins.png" , 730  , 155 , 0.08 } , 
+            { 4  ,10 , "Area.png" , 830  , 155 , 0.08 } , 
             
-            { 5  ,16 , "" , 905  , 155 , 0.08 } , 
-            { 6  ,16 , "" , 1005 , 155 , 0.08 } , 
-            { 7  , 3 , "Health.png1" , 1104 , 155 , 0.08 } , 
-            { 8  ,10 , "Area.png1" , 1205 , 153 , 0.08 } , 
-            { 9  ,14 , "Damage_Lightning.png1" , 1305 , 155 , 0.08 } , 
-            { 10 , 0 , "Damage.png1" , 1405 , 155 , 0.08 } , 
+            { 5  ,19 , "Healing.png" , 905  , 155 , 0.08 } , 
+            { 6  ,20 , "Timer_Bombe.png" , 1005 , 155 , 0.08 } , 
+            { 7  , 3 , "Health.png" , 1104 , 155 , 0.08 } , 
+            { 8  ,10 , "Area.png" , 1205 , 153 , 0.08 } , 
+            { 9  , 6 , "Unlock_New_Skills.png" ,1305 , 155 , 0.08 } ,
+            { 10 , 0 , "Damage.png" , 1405 , 155 , 0.08 } , 
         
-            { 11 ,16 , "" , 355  , 255 , 0.08 } , 
-            { 12 ,12 , "Damage_Bombe.png1" , 455  , 256 , 0.08 } , 
-            { 13 ,16 , "" , 555  , 255 , 0.08 } , 
-            { 14 , 8 , "Unlock_Lightning.png1" , 655  , 255 , 0.08 } , 
-            { 15 ,13 , "Damage_Freeze.png1" , 754  , 255 , 0.08 } , 
-            { 16 ,16 , "" , 830  , 253 , 0.08 } , 
+            { 11 ,21 , "Timer_Freeze.png" , 355  , 255 , 0.08 } , 
+            { 12 ,12 , "Damage_Bombe.png" , 455  , 256 , 0.08 } , 
+            { 13 ,19 , "Healing.png" , 555  , 255 , 0.08 } , 
+            { 14 , 8 , "Unlock_Lightning.png" , 655  , 255 , 0.08 } , 
+            { 15 ,13 , "Damage_Freeze.png" , 754  , 255 , 0.08 } , 
+            { 16 ,22 , "Timer_Lightning.png" , 830  , 253 , 0.08 } , 
 
-            { 17 , 2 , "Defence.png1" , 905  , 255 , 0.08 } , 
-            { 18 ,16 , "" , 980  , 255 , 0.08 } , 
-            { 19 ,11 , "Critical_Head.png1" , 1079 , 255 , 0.08 } , 
-            { 20 , 0 , "Damage.png1" , 1179 , 255 , 0.08 } , 
-            { 21 ,16 , "" , 1280 , 255 , 0.08 } , 
-            { 22 ,16 , "" , 1379 , 255 , 0.08 } , 
-            { 23 , 1 , "Timer.png1" , 1479 , 255 , 0.08 } ,
+            { 17 , 2 , "Defence.png" , 905  , 255 , 0.08 } , 
+            { 18 ,17 , "Luck.png" , 980  , 255 , 0.08 } , 
+            { 19 ,11 , "Critical_Head.png" , 1079 , 255 , 0.08 } , 
+            { 20 , 0 , "Damage.png" , 1179 , 255 , 0.08 } , 
+            { 21 ,21 , "Timer_Freeze.png" , 1280 , 255 , 0.08 } , 
+            { 22 ,22 , "Timer_Lightning.png" , 1379 , 255 , 0.08 } , 
+            { 23 , 1 , "Timer.png" , 1479 , 255 , 0.08 } ,
 
-            { 24 , 1 , "Timer.png1" , 830  , 330 , 0.08 } , 
-            { 25 ,16 , "" , 980  , 330 , 0.08 } , 
+            { 24 , 1 , "Timer.png" , 830  , 330 , 0.08 } , 
+            { 25 ,16 , "Fire_Rate.png" , 980  , 330 , 0.08 } , 
 
-            { 26 ,13 , "Damage_Freeze.png1" , 250  , 355 , 0.08 } , 
-            { 27 , 6 , "Unlock_New_Skills.png1" , 350  , 355 , 0.08 } , 
-            { 28 ,11 , "Critical_Head.png1" , 549  , 355 , 0.08 } , 
-            { 29 , 3 , "Health.png1" , 1155 , 355 , 0.08 } , 
-            { 30 ,16 , "" , 1355 , 355 , 0.08 } , 
-            { 31 ,13 , "Damage_Freeze.png1" , 1455 , 353 , 0.08 } , 
-            { 32 ,12 , "Damage_Bombe.png1" , 1555 , 355 , 0.08 } , 
+            { 26 ,13 , "Damage_Freeze.png" , 250  , 355 , 0.08 } , 
+            { 27 , 6 , "Unlock_New_Skills.png" , 350  , 355 , 0.08 } , 
+            { 28 ,11 , "Critical_Head.png" , 549  , 355 , 0.08 } , 
+            { 29 ,21 , "Timer_Freeze.png" , 1155 , 355 , 0.08 } , 
+            
+            { 30 ,22 , "Timer_Lightning.png" , 1355 , 355 , 0.08 } , 
+            { 31 ,13 , "Damage_Freeze.png" , 1455 , 353 , 0.08 } , 
+            { 32 ,12 , "Damage_Bombe.png" , 1555 , 355 , 0.08 } , 
         
-            { 33 ,14 , "Damage_Lightning.png1" , 225  , 430 , 0.08 } , 
-            { 34 , 1 , "Timer.png1" , 325  , 428 , 0.08 } , 
-            { 35 ,10 , "Area.png1" , 425  , 430 , 0.08 } , 
-            { 36 ,16 , "" , 524  , 430 , 0.08 } , 
-            { 37 , 0 , "Damage.png1" , 625  , 430 , 0.08 } , 
-            { 38 ,16 , "" , 725  , 430 , 0.08 } , 
-            { 39 ,16 , "" , 905  , 405 , 0.08 } , 
+            { 33 ,14 , "Damage_Lightning.png" , 225  , 430 , 0.08 } , 
+            { 34 , 1 , "Timer.png" , 325  , 428 , 0.08 } , 
+            { 35 ,10 , "Area.png" , 425  , 430 , 0.08 } , 
+            { 36 ,17 , "Luck.png" , 524  , 430 , 0.08 } , 
+            { 37 , 0 , "Damage.png" , 625  , 430 , 0.08 } , 
+            { 38 ,19 , "Healing.png" , 725  , 430 , 0.08 } , 
+            { 39 , 3 , "Health.png" , 905  , 405 , 0.08 } , 
 
-            { 40 , 1 , "Timer.png1" , 1079 , 430 , 0.08 } , 
-            { 41 ,14 , "Damage_Lightning.png1" , 1180 , 430 , 0.08 } ,
-            { 42 ,16 , "" , 1280 , 430 , 0.08 } , 
-            { 43 , 0 , "Damage.png1" , 1380 , 430 , 0.08 } , 
-            { 44 , 3 , "Health.png1" , 1480 , 430 , 0.08 } , 
-            { 45 , 2 , "Defence.png1" , 1579 , 430 , 0.08 } ,
+            { 40 , 1 , "Timer.png" , 1079 , 430 , 0.08 } , 
+            { 41 ,14 , "Damage_Lightning.png" , 1180 , 430 , 0.08 } ,
+            { 42 ,19 , "Healing.png" , 1280 , 430 , 0.08 } , 
+            { 43 , 0 , "Damage.png" , 1380 , 430 , 0.08 } , 
+            { 44 , 3 , "Health.png" , 1480 , 430 , 0.08 } , 
+            { 45 , 2 , "Defence.png" , 1579 , 430 , 0.08 } ,
 
-            { 46 , 3 , "Health.png1" , 250  , 505 , 0.08 } , 
-            { 47 ,16 , "" , 350  , 505 , 0.08 } , 
-            { 48 ,12 , "Damage_Bombe.png1" , 549  , 505 , 0.08 } , 
-            { 49 , 3 , "Health.png1" , 650  , 503 , 0.08 } , 
-            { 50 ,10 , "Area.png1" , 805  , 505 , 0.08 } , 
-            { 51 , 4 , "First_Skills.png1" , 905  , 503 , 0.08 } ,
-            { 52 ,16 , "" , 1005 , 503 , 0.08 } , 
-            { 53 , 7 , "Unlock_Freeze.png1" , 1154 , 505 , 0.08 } , 
-            { 54 ,16 , "" , 1255 , 505 , 0.08 } , 
-            { 55 , 6 , "Unlock_New_Skills.png1" , 1455 , 505 , 0.08 } , 
-            { 56 , 5 , "End.png1" , 1555 , 503 , 0.08 } , 
+            { 46 , 3 , "Health.png" , 250  , 505 , 0.08 } , 
+            { 47 ,22 , "Timer_Lightning.png" , 350  , 505 , 0.08 } , 
+            { 48 ,12 , "Damage_Bombe.png" , 549  , 505 , 0.08 } , 
+            { 49 , 3 , "Health.png" , 650  , 503 , 0.08 } , 
+            { 50 ,10 , "Area.png" , 805  , 505 , 0.08 } , 
+            { 51 , 4 , "First_Skills.png" , 905  , 503 , 0.08 } ,
+            { 52 ,17 , "Luck.png" , 1005 , 503 , 0.08 } , 
+            { 53 , 7 , "Unlock_Freeze.png" , 1154 , 505 , 0.08 } , 
+            { 54 ,17 , "Luck.png" , 1255 , 505 , 0.08 } , 
+            { 55 , 6 , "Unlock_New_Skills.png" , 1455 , 505 , 0.08 } , 
+            { 56 , 5 , "End.png" , 1555 , 503 , 0.08 } , 
             
-            { 57 , 0 , "Damage.png1" , 224  , 580 , 0.08 } , 
-            { 58 ,12 , "Damage_Bombe.png1" , 325  , 581 , 0.08 } , 
-            { 59 ,16 , "" , 425  , 580 , 0.08 } , 
-            { 60 , 2 , "Defence.png1" , 525  , 580 , 0.08 } , 
-            { 61 ,16 , "" , 624  , 580 , 0.08 } , 
-            { 62 ,15 , "Double_Coins.png1" , 725  , 580 , 0.08 } , 
+            { 57 , 0 , "Damage.png" , 224  , 580 , 0.08 } , 
+            { 58 ,12 , "Damage_Bombe.png" , 325  , 581 , 0.08 } , 
+            { 59 ,20 , "Timer_Bombe.png" , 425  , 580 , 0.08 } , 
+            { 60 , 2 , "Defence.png" , 525  , 580 , 0.08 } , 
+            { 61 ,21 , "Timer_Freeze.png" , 624  , 580 , 0.08 } , 
+            { 62 ,15 , "Double_Coins.png" , 725  , 580 , 0.08 } , 
 
-            { 63 ,11 , "Critical_Head.png1" , 1080 , 580 , 0.08 } , 
-            { 64 ,16 , "" , 1180 , 581 , 0.08 } , 
-            { 65 , 2 , "Defence.png1" , 1280 , 578 , 0.08 } , 
-            { 66 , 1 , "Timer.png1" , 1379 , 580 , 0.08 } , 
-            { 67 ,13 , "Damage_Freeze.png1" , 1480 , 580 , 0.08 } , 
-            { 68 ,16 , "" , 1580 , 580 , 0.08 } , 
+            { 63 ,11 , "Critical_Head.png" , 1080 , 580 , 0.08 } , 
+            { 64 ,16 , "Fire_Rate.png" , 1180 , 581 , 0.08 } , 
+            { 65 , 2 , "Defence.png" , 1280 , 578 , 0.08 } , 
+            { 66 , 1 , "Timer.png" , 1379 , 580 , 0.08 } , 
+            { 67 ,13 , "Damage_Freeze.png" , 1480 , 580 , 0.08 } , 
+            { 68 ,17 , "Luck.png" , 1580 , 580 , 0.08 } , 
             
-            { 69 , 1 , "Timer.png1" , 249  , 655 , 0.08 } , 
-            { 70 ,15 , "Double_Coins.png1" , 350  , 653 , 0.08 } , 
-            { 71 , 9 , "Unlock_Bombe.png1" , 450  , 655 , 0.08 } , 
-            { 72 ,16 , "" , 649  , 655 , 0.08 } , 
-            { 73 , 0 , "Damage.png1" , 905  , 605 , 0.08 } , 
-            { 74 ,15 , "Double_Coins.png1" , 1254 , 655 , 0.08 } , 
-            { 75 ,16 , "" , 1455 , 655 , 0.08 } , 
-            { 76 , 3 , "Health.png1" , 1555 , 655 , 0.08 } , 
+            { 69 , 1 , "Timer.png" , 249  , 655 , 0.08 } , 
+            { 70 ,15 , "Double_Coins.png" , 350  , 653 , 0.08 } , 
+            { 71 , 9 , "Unlock_Bombe.png" , 450  , 655 , 0.08 } , 
+            { 72 ,16 , "Fire_Rate.png" , 649  , 655 , 0.08 } , 
+            { 73 , 0 , "Damage.png" , 905  , 605 , 0.08 } , 
+            { 74 ,15 , "Double_Coins.png" , 1254 , 655 , 0.08 } , 
+            { 75 ,20 , "Timer_Bombe.png" , 1455 , 655 , 0.08 } , 
+            { 76 , 3 , "Health.png" , 1555 , 655 , 0.08 } , 
             
-            { 77 ,16 , "" , 830  , 680 , 0.08 } , 
-            { 78 , 2 , "Defence.png1" , 979  , 680 , 0.08 } , 
+            { 77 ,17 , "Luck.png" , 830  , 680 , 0.08 } , 
+            { 78 , 2 , "Defence.png" , 979  , 680 , 0.08 } , 
             
-            { 79 , 2 , "Defence.png1" , 330  , 755 , 0.08 } , 
-            { 80 ,11 , "Critical_Head.png1" , 430  , 753 , 0.08 } ,
-            { 81 ,14 , "Damage_Lightning.png1" , 530  , 755 , 0.08 } , 
-            { 82 ,15 , "Double_Coins.png1" , 629  , 755 , 0.08 } , 
-            { 83 , 1 , "Timer.png1" , 730  , 755 , 0.08 } , 
-            { 84 ,10 , "Area.png1" , 830  , 755 , 0.08 } , 
+            { 79 , 2 , "Defence.png" , 330  , 755 , 0.08 } , 
+            { 80 ,11 , "Critical_Head.png" , 430  , 753 , 0.08 } ,
+            { 81 ,14 , "Damage_Lightning.png" , 530  , 755 , 0.08 } , 
+            { 82 ,15 , "Double_Coins.png" , 629  , 755 , 0.08 } , 
+            { 83 , 1 , "Timer.png" , 730  , 755 , 0.08 } , 
+            { 84 ,10 , "Area.png" , 830  , 755 , 0.08 } , 
             
-            { 85 , 6 , "Unlock_New_Skills.png1" , 904  , 755 , 0.08 } , 
-            { 86 ,16 , "" , 979  , 755 , 0.08 } , 
-            { 87 ,16 , "" , 1054 , 755 , 0.08 } , 
-            { 88 , 3 , "Health.png1" , 1155 , 755 , 0.08 } , 
-            { 89 ,16 , "" , 1255 , 755 , 0.08 } , 
-            { 90 ,16 , "" , 1355 , 755 , 0.08 } , 
-            { 91 , 2 , "Defence.png1" , 1455 , 755 , 0.08 } ,
+            { 85 , 6 , "Unlock_New_Skills.png" , 904  , 755 , 0.08 } , 
+            { 86 ,20 , "Timer_Bombe.png" , 979  , 755 , 0.08 } , 
+            { 87 ,21 , "Timer_Freeze.png" , 1054 , 755 , 0.08 } , 
+            { 88 , 3 , "Health.png" , 1155 , 755 , 0.08 } , 
+            { 89 ,22 , "Timer_Lightning.png" , 1255 , 755 , 0.08 } , 
+            { 90 ,19 , "Healing.png" , 1355 , 755 , 0.08 } , 
+            { 91 , 2 , "Defence.png" , 1455 , 755 , 0.08 } ,
             
-            { 92 , 0 , "Damage.png1" , 405  , 855 , 0.08 } , 
-            { 93 , 6 , "Unlock_New_Skills.png1" , 504  , 855 , 0.08 } , 
-            { 94 , 3 , "Health.png1" , 605  , 855 , 0.08 } , 
-            { 95 , 2 , "Defence.png1" , 705  , 855 , 0.08 } , 
-            { 96 ,13 , "Damage_Freeze.png1" , 805  , 855 , 0.08 } , 
-            { 97 ,16 , "" , 905  , 855 , 0.08 } ,
+            { 92 , 0 , "Damage.png" , 405  , 855 , 0.08 } , 
+            { 93 ,14 , "Damage_Lightning.png" , 504  , 855 , 0.08 } , 
+            { 94 , 3 , "Health.png" , 605  , 855 , 0.08 } , 
+            { 95 , 2 , "Defence.png" , 705  , 855 , 0.08 } , 
+            { 96 ,13 , "Damage_Freeze.png" , 805  , 855 , 0.08 } , 
+            { 97 ,16 , "Fire_Rate.png" , 905  , 855 , 0.08 } ,
             
-            { 98  ,11 , "Critical_Head.png1" , 980  , 855 , 0.08 } , 
-            { 99  , 1 , "Timer.png1" , 1080 , 853 , 0.08 } , 
-            { 100 ,16 , "" , 1180 , 855 , 0.08 } , 
-            { 101 ,12 , "Damage_Bombe.png1" , 1279 , 855 , 0.08 } , 
-            { 102 ,14 , "Damage_Lightning.png1" , 1380 , 855 , 0.08 } ,
+            { 98  ,11 , "Critical_Head.png" , 980  , 855 , 0.08 } , 
+            { 99  , 1 , "Timer.png" , 1080 , 853 , 0.08 } , 
+            { 100 ,20 , "Timer_Bombe.png" , 1180 , 855 , 0.08 } , 
+            { 101 ,12 , "Damage_Bombe.png" , 1279 , 855 , 0.08 } , 
+            { 102 ,14 , "Damage_Lightning.png" , 1380 , 855 , 0.08 } ,
 
         };
 
@@ -546,7 +547,7 @@
         Coins_Actuel.resize(6);
 
         for( int Count = 0 ; Count < Is_Unlocks_Skills.size() ; Count++ )
-            Is_Unlocks_Skills[Count] = true;
+            Is_Unlocks_Skills[Count] = false;
         
         Is_Draw_Poison[0] = true; 
         Is_Draw_Skills[51] = true ;
@@ -609,10 +610,7 @@
                 Coins_Actuel[Count] = 99999999;
 
             // for( int Count = 0 ; Count < Is_Draw_Poison.size() ; Count++ )
-                Is_Draw_Poison[1] = true;
-                Is_Draw_Poison[2] = true;
-                Is_Draw_Poison[3] = true;
-                Is_Draw_Poison[4] = true;
+            //     Is_Draw_Poison[Count] = true;
 
         //////////////////////////////////////////////////////////////////////////
 
@@ -774,25 +772,35 @@
 
         vector<tuple< vector<int> , string >> Path_Text = {
 
-            { {51} , "      Unlocks a new combat path" },
-            { {56} , "          Final Boss" } ,
-            { {9,37,55,95 } , "       Unlocks a new poison with\n               unique effects" } ,
-            { {6,11,27,39,29,62,75,81,91,97 }  , "    Increase attack power by 10%" } ,
-            { {14,17,21,26,41,60,67,73,88,94 } , "  Increases skill cooldown by 10%" } ,
-            { {3,18,35,42,50,59,63,76,83,100 } , "  Increases area of effect by 10%" } ,
-            { {8,16,31,34,49,52,65,70,80,99 }  , "     Increases the chance of rare\n                drops by 5%" } ,
-            { {2,19,36,40,45,57,72,74,86,93 }  , "     Increases headshot critical\n               chance by 5%" } ,
-            { {4,13,25,32,38,54,71,77,90,92 }  , "     Doubles the effectiveness of\n           all bonuses by 2%" } ,
-            { {7,15,22,28,53,66,69,82,85,101 } , "        Reduces the time between\n                shotsby 10%" } ,
-            { {12,58,64 } , "       Chance to freeze enemies\n              for 2 seconds" } ,
-            { {20,61,87 } , "    Calls down a bolt of lightning\n            to strike enemies" } ,
-            { {23,48,78 } , "     Bombs spawn randomly across\n              the battlefield" } , 
-            { {10,30,68 } , "  The frost timer increases by 30%" } ,
-            { {1,44,46 }  , "    The Lightning timer increases\n                  by 30%" } ,
-            { {24,84,98 } , "  The Bombs timer increases by 30%" } ,
-            { {0,43,89 }  , "   Increases Frost Damage by 30%" } ,
-            { {5,47,96 }  , "     Increases Lightning Damag\n                     by 30%" } ,
-            { {33,79,102}  , "  Increases Bombs Damage by 30%" } 
+            { {51} , "Unlocks your first skills" },
+            { {56} , "The final destination of the skill tree" } ,
+
+            { {53}  , "Unlocks the Freeze ability" } ,
+            { {71}  , "Unlocks the Bomb ability" } ,
+            { {14}  , "Unlocks the Lightning ability" } ,
+
+            { {2,10,20,37,43,57,73,92} , "Increases your attack damage" } ,
+            { {23,24,34,40,66,69,83,99}  , "Reduces the cooldown of your abilities" } ,
+            { {17,45,60,65,78,79,91,95} , "Reduces damage received from enemies" } ,
+            { {0,7,39,44,46,49,76,88,94} , "Increases your maximum health" } ,
+
+            { {4,8,35,50,84}  , "Increases the attack area" } ,
+            { {19,28,63,80,98}  , "Increases the chance of a critical hit" } ,
+            { {12,32,48,58,101}  , "Increases bomb damage" } ,
+            { {15,26,31,67,96} , "Increases freeze damage" } ,
+            { {9,33,41,81,102} , "Increases lightning damage" } ,
+           
+            { {3,62,70,74,82} , "Increases the coins earned" } ,
+            { {1,25,64,72,97} , "Increases your attack speed" } , 
+            { {5,13,38,42,90} , "Restores your health" } ,
+            { {18,36,52,54,68,77}  , "Increases your chance of finding rare rewards" } ,
+            
+            { {6,59,75,86,100} , "Reduces bomb cooldown" } ,
+            { {11,21,29,61,87}  , "Reduces freeze cooldown" } ,
+            { {16,22,30,47,89}  , "Reduces lightning cooldown" } ,
+
+            { {27,55,85,93}  , "Unlocks new skills in the skill tree" } ,
+            
 
         };
 
@@ -929,10 +937,10 @@
                         End_Skills ++;
                         Skills_System->play();
 
-                        if( Index == 37 ){   Is_Draw_Poison[1] = true;  }
+                        if( Index == 85 ){   Is_Draw_Poison[1] = true;  }
                         if( Index == 55 ){   Is_Draw_Poison[2] = true;  }
-                        if( Index == 95 ){   Is_Draw_Poison[3] = true;  }
-                        if( Index == 9 ){    Is_Draw_Poison[4] = true;  }
+                        if( Index == 27 ){   Is_Draw_Poison[3] = true;  }
+                        if( Index == 9 ){   Is_Draw_Poison[4] = true;  }
                     
                     }
 
