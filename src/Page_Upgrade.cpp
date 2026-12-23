@@ -48,8 +48,9 @@
 
         vector<tuple< int , string , int , float , float >> Path_Skills = {
             
-            { 0 , "------" , 100 , 0.15 , 0.15 } ,  { 1 , "------" , 100 , 0.15 , 0.15 } , 
-            { 2 , "Cost :" , 100 , 0.15 , 0.15 }
+            { 0 , "------" , 100 , 0.15 , 0.15 } ,  
+            { 1 , "------" , 100 , 0.15 , 0.15 } , 
+            { 2 , "Cost :" , 100 , 0.16 , 0.16 } , 
 
         };
 
@@ -57,7 +58,7 @@
 
             Text_Skills_Upgrade.emplace_back( Font_System , Content , Size );
             Text_Skills_Upgrade[Index].setScale({ Size_X , Size_Y });
-            
+
         }
 
     }
@@ -79,7 +80,7 @@
             { 2 , "Right.png"    , 40   , 922 , 0.7 , 0.7 } , 
             { 3 , "Esc.png"      , 40   , 982 , 0.7 , 0.7 } ,
             { 4 , "Settings.png" , 1806 , 59  , 0.9 , 0.9 } , 
-            { 5 , "Map.png"      , 1475 , 908 , 1.3 , 1.2 } ,  
+            { 5 , "Map.png"      , 1468 , 893 , 1.6 , 1.6 } ,  
             { 6 , "Title.png"    , 50    , 0   , 0.2 , .2 } ,    
 
         };
@@ -108,7 +109,7 @@
             { 8  , 2 , "coins3.png" , 40 , 185 , 0.6  } , 
             { 9  , 3 , "coins4.png" , 40 , 255 , 0.6  } , 
             { 10 , 4 , "coins5.png" , 40 , 325 , 0.6  } ,
-            { 11 , 5 , "coins6.png" , 40 , 397 , 0.65 } ,
+            { 11 , 5 , "coins6.png" , 40 , 397 , 0.6  } ,
 
 
         };
@@ -126,58 +127,125 @@
 
        vector<tuple<int, int, string, float, float , float >> Path_Skills = {
 
-            { 0  , 15 , "Power.png"  , 428  , 155 , 0.08 } , { 1  , 13 , "Time.png"    , 528  , 155 , 0.08 } , 
-            { 2  , 6  , "Head.png"   , 628  , 155 , 0.08 } , { 3  , 4  , "Area.png"    , 730  , 155 , 0.08 } , 
-            { 4  , 7  , "Double.png" , 828  , 155 , 0.08 } , { 5  , 16 , "Power.png"   , 903  , 155 , 0.08 } ,
-            { 6  , 2  , "Damag.png"  , 1003 , 155 , 0.08 } , { 7  , 8  , "Rate.png"    , 1103 , 155 , 0.08 } , 
-            { 8  , 5  , "Luck.png"   , 1203 , 155 , 0.08 } , { 9  , 0  , "Poison.png"  , 1303 , 155 , 0.08 } , 
-            { 10 , 12 , "Time.png"   , 1403 , 155 , 0.08 } , { 11 , 2  , "Damag.png"   , 355  , 255 , 0.08 } ,
-            { 12 , 9  , "Fress.png"  , 453  , 255 , 0.08 } , { 13 , 7  , "Double.png"  , 553  , 255 , 0.08 } , 
-            { 14 , 3  , "Timer.png"  , 653  , 255 , 0.08 } , { 15 , 8  , "Rate.png"    , 753  , 255 , 0.08 } , 
-            { 16 , 5  , "Luck.png"   , 828  , 255 , 0.08 } , { 17 , 3  , "Timer.png"   , 903  , 255 , 0.08 } ,
-            { 18 , 4  , "Area.png"   , 980  , 255 , 0.08 } , { 19  , 6  , "Head.png"   , 1078 , 255 , 0.08 } , 
-            { 20 , 10 , "Tholt.png"  , 1178 , 255 , 0.08 } , { 21  , 3  , "Timer.png"  , 1278 , 255 , 0.08 } , 
-            { 22 , 8  , "Rate.png"   , 1378 , 255 , 0.08 } , { 23  , 11 , "Bomb.png"   , 1478 , 255 , 0.08 } ,
-            { 24 , 14 , "Power.png"  , 828  , 330 , 0.08 } , { 25  , 7  , "Double.png" , 978  , 330 , 0.08 } , 
-            { 26 , 3  , "Timer.png"  , 248  , 355 , 0.08 } , { 27  , 2  , "Damag.png"  , 350  , 355 , 0.08 } , 
-            { 28 , 8  , "Rate.png"   , 548  , 355 , 0.08 } , { 29  , 2  , "Damag.png"  , 1153 , 355 , 0.08 } ,
-            { 30 , 12 , "Time.png"   , 1353 , 355 , 0.08 } , { 31  , 5  , "Luck.png"   , 1453 , 355 , 0.08 } , 
-            { 32 , 7  , "Double.png" , 1553 , 355 , 0.08 } , { 33  , 17 , "Power.png"  , 223  , 430 , 0.08 } , 
-            { 34 , 5  , "Luck.png"   , 323  , 430 , 0.08 } , { 35  , 4  , "Area.png"   , 425  , 430 , 0.08 } ,
-            { 36 , 6  , "Head.png"   , 523  , 430 , 0.08 } , { 37  , 0  , "Poison.png" , 625  , 430 , 0.08 } , 
-            { 38 , 7  , "Double.png" , 723  , 430 , 0.08 } , { 39  , 2  , "Damag.png"  , 904  , 405 , 0.08 } , 
-            { 40 , 6  , "Head.png"   , 1078 , 430 , 0.08 } , { 41  , 3  , "Timer.png"  , 1178 , 430 , 0.08 } ,
-            { 42 , 4  , "Area.png"   , 1280 , 430 , 0.08 } , { 43  , 15 , "Power.png"  , 1378 , 430 , 0.08 } , 
-            { 44 , 13 , "Time.png"   , 1478 , 430 , 0.08 } , { 45  , 6  , "Head.png"   , 1578 , 430 , 0.08 } ,
-            { 46 , 13 , "Time.png"   , 249  , 505 , 0.08 } , { 47  , 16 , "Power.png"  , 349  , 505 , 0.08 } , 
-            { 48 , 11 , "Bomb.png"   , 549  , 505 , 0.08 } , { 49  , 5  , "Luck.png"   , 649  , 505 , 0.08 } , 
-            { 50 , 4  , "Area.png"   , 804  , 505 , 0.08 } , { 51  , 1  , "Tree.png"   , 904  , 505 , 0.08 } ,
-            { 52 , 5  , "Luck.png"   , 1004 , 505 , 0.08 } , { 53  , 8  , "Rate.png"   , 1153 , 505 , 0.08 } , 
-            { 54 , 7  , "Double.png" , 1253 , 505 , 0.08 } , { 55  , 0  , "Poison.png" , 1453 , 505 , 0.08 } , 
-            { 56 , 18 , "End.png"    , 1553 , 505 , 0.08 } , { 57  , 6  , "Head.png"   ,  223 , 580 , 0.08 } , 
-            { 58 , 9  , "Fress.png"  , 323  , 580 , 0.08 } , { 59  , 4  , "Area.png"   , 425  , 580 , 0.08 } ,
-            { 60 , 3  , "Timer.png"  , 523  , 580 , 0.08 } , { 61  , 10 , "Tholt.png"  , 623  , 580 , 0.08 } , 
-            { 62 , 2  , "Damag.png"  , 725  , 580 , 0.08 } , { 63  , 4  , "Area.png"   , 1080 , 580 , 0.08 } , 
-            { 64 , 9  , "Fress.png"  , 1178 , 580 , 0.08 } , { 65  , 5  , "Luck.png"   , 1278 , 580 , 0.08 } ,
-            { 66 , 8  , "Rate.png"   , 1378 , 580 , 0.08 } , { 67  , 3  , "Timer.png"  , 1478 , 580 , 0.08 } , 
-            { 68 , 12 , "Time.png"   , 1578 , 580 , 0.08 } , { 69  ,  8 , "Rate.png"   , 248  , 655 , 0.08 } , 
-            { 70 , 5  , "Luck.png"   , 348  , 655 , 0.08 } , { 71  , 7  , "Double.png" , 448  , 655 , 0.08 } ,
-            { 72 , 6  , "Head.png"   , 648  , 655 , 0.08 } , { 73  , 3  , "Timer.png"  , 903  , 605 , 0.08 } , 
-            { 74 , 6  , "Head.png"   , 1253 , 655 , 0.08 } , { 75  , 2  , "Damag.png"  , 1453 , 655 , 0.08 } , 
-            { 76 , 4  , "Area.png"   , 1555 , 655 , 0.08 } , { 77  , 7  , "Double.png" , 828  , 680 , 0.08 } ,
-            { 78 , 11 , "Bomb.png"   , 978  , 680 , 0.08 } , { 79  , 17 , "Power.png"  , 329  , 755 , 0.08 } , 
-            { 80 , 5  , "Luck.png"   , 429  , 755 , 0.08 } , { 81  , 2  , "Damag.png"  , 529  , 755 , 0.08 } , 
-            { 82 , 8  , "Rate.png"   , 629  , 755 , 0.08 } , { 83  , 4  , "Area.png"   , 729  , 755 , 0.08 } , 
-            { 84 , 14 , "Power.png"  , 829  , 755 , 0.08 } , { 85  , 8  , "Rate.png"   , 903  , 755 , 0.08 } , 
-            { 86 , 6  , "Head.png"   , 978  , 755 , 0.08 } , { 87  , 10 , "Tholt.png"  , 1053 , 755 , 0.08 } , 
-            { 88 , 3  , "Timer.png"  , 1153 , 755 , 0.08 } , { 89  , 15 , "Power.png"  , 1253 , 755 , 0.08 } , 
-            { 90 , 7  , "Double.png" , 1353 , 755 , 0.08 } , { 91  , 2  , "Damag.png"  , 1453 , 755 , 0.08 } ,
-            { 92 , 7  , "Double.png" , 403  , 855 , 0.08 } , { 93  , 6  , "Head.png"   , 503  , 855 , 0.08 } , 
-            { 94 , 3  , "Timer.png"  , 603  , 855 , 0.08 } , { 95  , 0  , "Poison.png" , 703  , 855 , 0.08 } , 
-            { 96 , 16 , "Power.png"  , 803  , 855 , 0.08 } , { 97  , 2  , "Damag.png"  , 903  , 855 , 0.08 } ,
-            { 98 , 14 , "Power.png"  , 978  , 855 , 0.08 } , { 99  , 5  , "Luck.png"   , 1078 , 855 , 0.08 } , 
-            { 100 , 4 , "Area.png"   , 1180 , 855 , 0.08 } , { 101 , 8  , "Rate.png"   , 1278 , 855 , 0.08 } , 
-            { 102 , 17 , "Power.png" , 1378 , 855 , 0.08 } ,
+            { 0  , 6 , "Unlock_New_Skills.png1" , 430  , 155 , 0.08 } , 
+            { 1  ,16 , "" , 530  , 155 , 0.08 } , 
+            { 2  , 0 , "Damage.png1" , 629  , 155 , 0.08 } , 
+            { 3  ,15 , "Double_Coins.png1" , 730  , 155 , 0.08 } , 
+            { 4  ,10 , "Area.png1" , 830  , 155 , 0.08 } , 
+            
+            { 5  ,16 , "" , 905  , 155 , 0.08 } , 
+            { 6  ,16 , "" , 1005 , 155 , 0.08 } , 
+            { 7  , 3 , "Health.png1" , 1104 , 155 , 0.08 } , 
+            { 8  ,10 , "Area.png1" , 1205 , 153 , 0.08 } , 
+            { 9  ,14 , "Damage_Lightning.png1" , 1305 , 155 , 0.08 } , 
+            { 10 , 0 , "Damage.png1" , 1405 , 155 , 0.08 } , 
+        
+            { 11 ,16 , "" , 355  , 255 , 0.08 } , 
+            { 12 ,12 , "Damage_Bombe.png1" , 455  , 256 , 0.08 } , 
+            { 13 ,16 , "" , 555  , 255 , 0.08 } , 
+            { 14 , 8 , "Unlock_Lightning.png1" , 655  , 255 , 0.08 } , 
+            { 15 ,13 , "Damage_Freeze.png1" , 754  , 255 , 0.08 } , 
+            { 16 ,16 , "" , 830  , 253 , 0.08 } , 
+
+            { 17 , 2 , "Defence.png1" , 905  , 255 , 0.08 } , 
+            { 18 ,16 , "" , 980  , 255 , 0.08 } , 
+            { 19 ,11 , "Critical_Head.png1" , 1079 , 255 , 0.08 } , 
+            { 20 , 0 , "Damage.png1" , 1179 , 255 , 0.08 } , 
+            { 21 ,16 , "" , 1280 , 255 , 0.08 } , 
+            { 22 ,16 , "" , 1379 , 255 , 0.08 } , 
+            { 23 , 1 , "Timer.png1" , 1479 , 255 , 0.08 } ,
+
+            { 24 , 1 , "Timer.png1" , 830  , 330 , 0.08 } , 
+            { 25 ,16 , "" , 980  , 330 , 0.08 } , 
+
+            { 26 ,13 , "Damage_Freeze.png1" , 250  , 355 , 0.08 } , 
+            { 27 , 6 , "Unlock_New_Skills.png1" , 350  , 355 , 0.08 } , 
+            { 28 ,11 , "Critical_Head.png1" , 549  , 355 , 0.08 } , 
+            { 29 , 3 , "Health.png1" , 1155 , 355 , 0.08 } , 
+            { 30 ,16 , "" , 1355 , 355 , 0.08 } , 
+            { 31 ,13 , "Damage_Freeze.png1" , 1455 , 353 , 0.08 } , 
+            { 32 ,12 , "Damage_Bombe.png1" , 1555 , 355 , 0.08 } , 
+        
+            { 33 ,14 , "Damage_Lightning.png1" , 225  , 430 , 0.08 } , 
+            { 34 , 1 , "Timer.png1" , 325  , 428 , 0.08 } , 
+            { 35 ,10 , "Area.png1" , 425  , 430 , 0.08 } , 
+            { 36 ,16 , "" , 524  , 430 , 0.08 } , 
+            { 37 , 0 , "Damage.png1" , 625  , 430 , 0.08 } , 
+            { 38 ,16 , "" , 725  , 430 , 0.08 } , 
+            { 39 ,16 , "" , 905  , 405 , 0.08 } , 
+
+            { 40 , 1 , "Timer.png1" , 1079 , 430 , 0.08 } , 
+            { 41 ,14 , "Damage_Lightning.png1" , 1180 , 430 , 0.08 } ,
+            { 42 ,16 , "" , 1280 , 430 , 0.08 } , 
+            { 43 , 0 , "Damage.png1" , 1380 , 430 , 0.08 } , 
+            { 44 , 3 , "Health.png1" , 1480 , 430 , 0.08 } , 
+            { 45 , 2 , "Defence.png1" , 1579 , 430 , 0.08 } ,
+
+            { 46 , 3 , "Health.png1" , 250  , 505 , 0.08 } , 
+            { 47 ,16 , "" , 350  , 505 , 0.08 } , 
+            { 48 ,12 , "Damage_Bombe.png1" , 549  , 505 , 0.08 } , 
+            { 49 , 3 , "Health.png1" , 650  , 503 , 0.08 } , 
+            { 50 ,10 , "Area.png1" , 805  , 505 , 0.08 } , 
+            { 51 , 4 , "First_Skills.png1" , 905  , 503 , 0.08 } ,
+            { 52 ,16 , "" , 1005 , 503 , 0.08 } , 
+            { 53 , 7 , "Unlock_Freeze.png1" , 1154 , 505 , 0.08 } , 
+            { 54 ,16 , "" , 1255 , 505 , 0.08 } , 
+            { 55 , 6 , "Unlock_New_Skills.png1" , 1455 , 505 , 0.08 } , 
+            { 56 , 5 , "End.png1" , 1555 , 503 , 0.08 } , 
+            
+            { 57 , 0 , "Damage.png1" , 224  , 580 , 0.08 } , 
+            { 58 ,12 , "Damage_Bombe.png1" , 325  , 581 , 0.08 } , 
+            { 59 ,16 , "" , 425  , 580 , 0.08 } , 
+            { 60 , 2 , "Defence.png1" , 525  , 580 , 0.08 } , 
+            { 61 ,16 , "" , 624  , 580 , 0.08 } , 
+            { 62 ,15 , "Double_Coins.png1" , 725  , 580 , 0.08 } , 
+
+            { 63 ,11 , "Critical_Head.png1" , 1080 , 580 , 0.08 } , 
+            { 64 ,16 , "" , 1180 , 581 , 0.08 } , 
+            { 65 , 2 , "Defence.png1" , 1280 , 578 , 0.08 } , 
+            { 66 , 1 , "Timer.png1" , 1379 , 580 , 0.08 } , 
+            { 67 ,13 , "Damage_Freeze.png1" , 1480 , 580 , 0.08 } , 
+            { 68 ,16 , "" , 1580 , 580 , 0.08 } , 
+            
+            { 69 , 1 , "Timer.png1" , 249  , 655 , 0.08 } , 
+            { 70 ,15 , "Double_Coins.png1" , 350  , 653 , 0.08 } , 
+            { 71 , 9 , "Unlock_Bombe.png1" , 450  , 655 , 0.08 } , 
+            { 72 ,16 , "" , 649  , 655 , 0.08 } , 
+            { 73 , 0 , "Damage.png1" , 905  , 605 , 0.08 } , 
+            { 74 ,15 , "Double_Coins.png1" , 1254 , 655 , 0.08 } , 
+            { 75 ,16 , "" , 1455 , 655 , 0.08 } , 
+            { 76 , 3 , "Health.png1" , 1555 , 655 , 0.08 } , 
+            
+            { 77 ,16 , "" , 830  , 680 , 0.08 } , 
+            { 78 , 2 , "Defence.png1" , 979  , 680 , 0.08 } , 
+            
+            { 79 , 2 , "Defence.png1" , 330  , 755 , 0.08 } , 
+            { 80 ,11 , "Critical_Head.png1" , 430  , 753 , 0.08 } ,
+            { 81 ,14 , "Damage_Lightning.png1" , 530  , 755 , 0.08 } , 
+            { 82 ,15 , "Double_Coins.png1" , 629  , 755 , 0.08 } , 
+            { 83 , 1 , "Timer.png1" , 730  , 755 , 0.08 } , 
+            { 84 ,10 , "Area.png1" , 830  , 755 , 0.08 } , 
+            
+            { 85 , 6 , "Unlock_New_Skills.png1" , 904  , 755 , 0.08 } , 
+            { 86 ,16 , "" , 979  , 755 , 0.08 } , 
+            { 87 ,16 , "" , 1054 , 755 , 0.08 } , 
+            { 88 , 3 , "Health.png1" , 1155 , 755 , 0.08 } , 
+            { 89 ,16 , "" , 1255 , 755 , 0.08 } , 
+            { 90 ,16 , "" , 1355 , 755 , 0.08 } , 
+            { 91 , 2 , "Defence.png1" , 1455 , 755 , 0.08 } ,
+            
+            { 92 , 0 , "Damage.png1" , 405  , 855 , 0.08 } , 
+            { 93 , 6 , "Unlock_New_Skills.png1" , 504  , 855 , 0.08 } , 
+            { 94 , 3 , "Health.png1" , 605  , 855 , 0.08 } , 
+            { 95 , 2 , "Defence.png1" , 705  , 855 , 0.08 } , 
+            { 96 ,13 , "Damage_Freeze.png1" , 805  , 855 , 0.08 } , 
+            { 97 ,16 , "" , 905  , 855 , 0.08 } ,
+            
+            { 98  ,11 , "Critical_Head.png1" , 980  , 855 , 0.08 } , 
+            { 99  , 1 , "Timer.png1" , 1080 , 853 , 0.08 } , 
+            { 100 ,16 , "" , 1180 , 855 , 0.08 } , 
+            { 101 ,12 , "Damage_Bombe.png1" , 1279 , 855 , 0.08 } , 
+            { 102 ,14 , "Damage_Lightning.png1" , 1380 , 855 , 0.08 } ,
 
         };
 
@@ -198,7 +266,7 @@
 
         Frame_Description_Upgrade.resize(14);
         Frame_Coins_Upgrade.resize(12);
-        Frame_Skills_Upgrade.resize(2);
+        Frame_Skills_Upgrade.resize(1);
         
         Frame_Rectangle_Upgrade.resize(126);
         Frame_Circle_Upgrade.resize(103);
@@ -261,8 +329,7 @@
         
         vector<tuple< int , float , float , float , float , Color  >> Path_Skills = {
            
-            { 0 , 2 , 270 , 83 , 12 , Color(255,255,255) } ,
-            { 1 , 2 , 270 , 83 , 12 , Color(0  , 0 , 0 ,240) } ,
+            { 0 , 1.5 , 270 , 83 , 12 , Color(0,0,0,200) } ,
            
         };
 
@@ -273,6 +340,7 @@
             Frame_Skills_Upgrade[Index].setFillColor( Rgba );
             
         }
+
         vector<tuple< int , float , int , float, float , Color >> Path_Circle ={
     
             { 0   , 2 , 25 , 425  , 150 , Color(0,0,0,100) } , 
@@ -401,15 +469,15 @@
             { 12 , 0 , 700  , 275 , 50 , 2.5  , Color(100, 89, 55) } , { 13 , 0 , 1025 , 275 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 14 , 0 , 1125 , 275 , 50 , 2.5  , Color(100, 89, 55) } , { 15 , 0 , 1225 , 275 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 16 , 0 , 1325 , 275 , 50 , 2.5  , Color(100, 89, 55) } , { 17 , 0 , 1425 , 275 , 50 , 2.5  , Color(100, 89, 55) } ,
-            { 18 , 0 , 775  , 350 , 50 , 2.5  , Color(100, 89, 55) } , { 19 , 0 , 875  , 350 , 50 , 2.5  , Color(100, 89, 55) } ,
+            { 18 , 0 , 775  , 350 , 50 , 2.5  , Color(100, 89, 55) } , { 19 , 0 , 875  , 350 , 49.5 , 2.5, Color(100, 89, 55) } ,
             { 20 , 0 , 295  , 375 , 50 , 2.5  , Color(100, 89, 55) } , { 21 , 0 , 395  , 375 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 22 , 0 , 595  , 375 , 50 , 2.5  , Color(100, 89, 55) } , { 23 , 0 , 1100 , 375 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 24 , 0 , 1300 , 375 , 50 , 2.5  , Color(100, 89, 55) } , { 25 , 0 , 1400 , 375 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 26 , 0 , 1500 , 375 , 50 , 2.5  , Color(100, 89, 55) } , { 27 , 0 , 270  , 450 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 28 , 0 , 370  , 450 , 50 , 2.5  , Color(100, 89, 55) } , { 29 , 0 , 470  , 450 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 30 , 0 , 570  , 450 , 50 , 2.5  , Color(100, 89, 55) } , { 31 , 0 , 670  , 450 , 50 , 2.5  , Color(100, 89, 55) } ,
-            { 32 , 0 , 770  , 450 , 56 , 2.5  , Color(100, 89, 55) } , { 33 , 0 , 850  , 425 , 50 , 2.5  , Color(100, 89, 55) } ,
-            { 34 , 0 , 950  , 425 , 50 , 2.5  , Color(100, 89, 55) } , { 35 , 0 , 1025 , 450 , 50 , 2.5  , Color(100, 89, 55) } ,
+            { 32 , 0 , 770  , 450 , 55.5 , 2.5  , Color(100, 89, 55) } , { 33 , 0 , 850  , 425 , 50 , 2.5  , Color(100, 89, 55) } ,
+            { 34 , 0 , 950  , 425 , 49.5 , 2.5, Color(100, 89, 55) } , { 35 , 0 , 1025 , 450 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 36 , 0 , 1125 , 450 , 50 , 2.5  , Color(100, 89, 55) } , { 37 , 0 , 1225 , 450 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 38 , 0 , 1325 , 450 , 50 , 2.5  , Color(100, 89, 55) } , { 39 , 0 , 1425 , 450 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 40 , 0 , 1525 , 450 , 50 , 2.5  , Color(100, 89, 55) } , { 41 , 0 , 295  , 525 , 50 , 2.5  , Color(100, 89, 55) } ,
@@ -420,16 +488,16 @@
             { 50 , 0 , 1400 , 525 , 50 , 2.5  , Color(100, 89, 55) } , { 51 , 0 , 1500 , 525 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 52 , 0 , 270  , 600 , 50 , 2.5  , Color(100, 89, 55) } , { 53 , 0 , 370  , 600 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 54 , 0 , 470  , 600 , 50 , 2.5  , Color(100, 89, 55) } , { 55 , 0 , 570  , 600 , 50 , 2.5  , Color(100, 89, 55) } ,
-            { 56 , 0 , 670  , 600 , 50 , 2.5  , Color(100, 89, 55) } , { 57 , 0 , 770  , 600 , 56 , 2.5  , Color(100, 89, 55) } ,
+            { 56 , 0 , 670  , 600 , 50 , 2.5  , Color(100, 89, 55) } , { 57 , 0 , 770  , 600 , 55.5 , 2.5  , Color(100, 89, 55) } ,
             { 58 , 0 , 1025 , 600 , 50 , 2.5  , Color(100, 89, 55) } , { 59 , 0 , 1125 , 600 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 60 , 0 , 1225 , 600 , 50 , 2.5  , Color(100, 89, 55) } , { 61 , 0 , 1325 , 600 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 62 , 0 , 1425 , 600 , 50 , 2.5  , Color(100, 89, 55) } , { 63 , 0 , 1525 , 600 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 64 , 0 , 295  , 675 , 50 , 2.5  , Color(100, 89, 55) } , { 65 , 0 , 395  , 675 , 50 , 2.5  , Color(100, 89, 55) } ,
-            { 66 , 0 , 495  , 675 , 50 , 2.5  , Color(100, 89, 55) } , { 67 , 0 , 695  , 675 , 50 , 2.5  , Color(100, 89, 55) } ,
+            { 66 , 0 , 495  , 675 , 49.5 , 2.5  , Color(100, 89, 55) } , { 67 , 0 , 695  , 675 , 49.5 , 2.5  , Color(100, 89, 55) } ,
             { 68 , 0 , 850  , 625 , 50 , 2.5  , Color(100, 89, 55) } , { 69 , 0 , 950  , 625 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 70 , 0 , 1200 , 675 , 50 , 2.5  , Color(100, 89, 55) } , { 71 , 0 , 1400 , 675 , 50 , 2.5  , Color(100, 89, 55) } ,
-            { 72 , 0 , 1500 , 675 , 50 , 2.5  , Color(100, 89, 55) } , { 73 , 0 , 925  , 700 , 50 , 2.5  , Color(100, 89, 55) } ,
-            { 74 , 0 , 1025 , 700 , 50 , 2.5  , Color(100, 89, 55) } , { 75 , 0 , 375  , 775 , 50 , 2.5  , Color(100, 89, 55) } ,
+            { 72 , 0 , 1500 , 675 , 50 , 2.5  , Color(100, 89, 55) } , { 73 , 0 , 924  , 700 , 50 , 2.5  , Color(100, 89, 55) } ,
+            { 74 , 0 , 1024 , 700 , 50 , 2.5  , Color(100, 89, 55) } , { 75 , 0 , 375  , 775 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 76 , 0 , 475  , 775 , 50 , 2.5  , Color(100, 89, 55) } , { 77 , 0 , 575  , 775 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 78 , 0 , 675  , 775 , 50 , 2.5  , Color(100, 89, 55) } , { 79 , 0 , 775  , 775 , 50 , 2.5  , Color(100, 89, 55) } ,
             { 80 , 0 , 1100 , 775 , 50 , 2.5  , Color(100, 89, 55) } , { 81 , 0 , 1200 , 775 , 50 , 2.5  , Color(100, 89, 55) } ,
@@ -478,7 +546,7 @@
         Coins_Actuel.resize(6);
 
         for( int Count = 0 ; Count < Is_Unlocks_Skills.size() ; Count++ )
-            Is_Unlocks_Skills[Count] = false;
+            Is_Unlocks_Skills[Count] = true;
         
         Is_Draw_Poison[0] = true; 
         Is_Draw_Skills[51] = true ;
@@ -524,27 +592,29 @@
 
         };
 
-        Group_Hover = {
-          
-            { 78   , -96 , 75   , -100 , 150  , -50 , 85   , -90 , 200  , -50 } ,
-         
-        };
-
         view_Upgrade = window.getDefaultView();
         view_Upgrade.move({-40,0});
         view_Upgrade.zoom(0.5);
+        view_Upgrade.setCenter({935.f, 505.f});
 
         Default_Upgrade = view_Upgrade ;
+        view_Hover_Upgrade = view_Upgrade ;
+        view_Hover_Upgrade.zoom(1.2);
         
         End_Skills = 0; 
 
-        /// remove this !!!
+        /// remove this !!!  //////////////////////////////////////////////////////
 
-        for( int Count = 0 ; Count < Coins_Actuel.size() ; Count++ )
-            Coins_Actuel[Count] = 99999999;
+            for( int Count = 0 ; Count < Coins_Actuel.size() ; Count++ )
+                Coins_Actuel[Count] = 99999999;
 
-        // for( int Count = 0 ; Count < Is_Draw_Poison.size() ; Count++ )
-        //     Is_Draw_Poison[Count] = true;
+            // for( int Count = 0 ; Count < Is_Draw_Poison.size() ; Count++ )
+                Is_Draw_Poison[1] = true;
+                Is_Draw_Poison[2] = true;
+                Is_Draw_Poison[3] = true;
+                Is_Draw_Poison[4] = true;
+
+        //////////////////////////////////////////////////////////////////////////
 
     }
 
@@ -668,11 +738,11 @@
         vector<tuple< int , Color , Color >> Path_Hover = {
         
             { 8  , Color(255, 255, 255) , Color(255,255,255) } ,
-            { 9  , Color(63, 56, 34) , Color(0, 0, 0,230) } ,
+            { 9  , Color(63, 56, 34   ) , Color(0, 0, 0,230) } ,
             { 10 , Color(255, 255, 255) , Color(255,255,255) } ,
-            { 11 , Color(63, 56, 34) , Color(0, 0, 0,230) } ,
+            { 11 , Color(63, 56, 34   ) , Color(0, 0, 0,230) } ,
             { 12 , Color(255, 255, 255) , Color(255,255,255) } ,
-            { 13 , Color(63, 56, 34) , Color(0, 0, 0,230) } ,
+            { 13 , Color(63, 56, 34   ) , Color(0, 0, 0,230) } ,
 
         };
 
@@ -766,44 +836,41 @@
             
             if(!Frame_Circle_Upgrade[Index].getGlobalBounds().contains(Mouse_View) && Is_Draw_Skills[Index] )
                 Is_Hover = false ;
-            
-            for( auto [ Back_X  , Back_Y , Front_X , Front_Y , Coins_X , Coins_Y , Description_X , Description_Y , Cost_X , Cost_Y ] : Group_Hover ){
 
-                if(Frame_Circle_Upgrade[Index].getGlobalBounds().contains(Mouse_View)&& Is_Draw_Skills[Index]){
+            if(Frame_Circle_Upgrade[Index].getGlobalBounds().contains(Mouse_View)&& Is_Draw_Skills[Index]){
 
-                    Vector2f Position_Circle = Frame_Circle_Upgrade[Index].getPosition();
+                Vector2f Position_Circle = Frame_Circle_Upgrade[Index].getPosition();
+                Vector2f Position_Text = Frame_Skills_Upgrade[0].getPosition();
+                Vector2f Position_Costs = Text_Skills_Upgrade[2].getPosition();
+                  
+                FloatRect Bounds = Text_Skills_Upgrade[0].getGlobalBounds();
+                Vector2f Position_Coins = { Bounds.position.x + Bounds.size.x, Bounds.position.y };
 
-                    Frame_Skills_Upgrade[0].setPosition({ Position_Circle.x + Back_X  , Position_Circle.y + Back_Y });
-                    Frame_Skills_Upgrade[1].setPosition({ Position_Circle.x + Front_X , Position_Circle.y + Front_Y });
-                                                
-                    Text_Skills_Upgrade[0].setPosition({ Position_Circle.x  + Cost_X  , Position_Circle.y + Cost_Y });
-                    Text_Skills_Upgrade[1].setPosition({ Position_Circle.x  + Description_X , Position_Circle.y + Description_Y });
-                    Text_Skills_Upgrade[2].setPosition({ Position_Circle.x  + Coins_X , Position_Circle.y + Coins_Y });
+                Frame_Skills_Upgrade[0].setPosition({ Position_Circle.x + 78  , Position_Circle.y + -96 });                             
+                Text_Skills_Upgrade[0].setPosition({ Position_Costs.x  + 50  , Position_Costs.y + 1 });
+                Text_Skills_Upgrade[1].setPosition({ Position_Circle.x + 85 , Position_Circle.y + -90 });
+                Text_Skills_Upgrade[2].setPosition({ Position_Text.x  + 140 , Position_Text.y + 55 });
 
-                    Vector2f Position_Coins = Text_Skills_Upgrade[0].getPosition();
+                for( int i = 0 ; i < Is_Hover_Poison.size() ; i++ ){
 
-                    for( int i = 0 ; i < Is_Hover_Poison.size() ; i++ ){
+                    if( Is_Hover_Poison[i] ){
 
-                        if( Is_Hover_Poison[i] ){
-
-                            if( Content == 10 || Content == 50 || Content == 2000 ||Content == 1000000 ){
-                                Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 20 , Position_Coins.y - 1});
-                            }else if( Content == 200 || Content == 500 || Content == 10000 ||Content == 50000 ){
-                                Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 30 , Position_Coins.y - 1 });
-                            }else if( Content == 200000 || Content == 500000 ){
-                                Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 40 , Position_Coins.y - 1 });
-                            }else if( Content == 10000000 ){
-                                Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 30 , Position_Coins.y - 1 });
-                            }
-
+                        if( Content == 10 || Content == 50 || Content == 2000 ||Content == 1000000 ){
+                            Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 5 , Position_Coins.y - 2 });
+                        }else if( Content == 200 || Content == 500 || Content == 10000 ||Content == 50000 ){
+                            Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 5 , Position_Coins.y - 3 });
+                        }else if( Content == 200000 || Content == 500000 ){
+                            Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 5 , Position_Coins.y - 2 });
+                        }else if( Content == 10000000 ){
+                            Icon_Coins_Upgrade_Sprite[i+6]->setPosition({Position_Coins.x + 5 , Position_Coins.y - 5 });
                         }
-                    
+
                     }
-
+                    
                 }
-            
-            }
 
+            }
+            
         }
     
     }
@@ -884,7 +951,7 @@
             if(Mouse::isButtonPressed(Mouse::Button::Right)){
                 
                 view_Upgrade = Default_Upgrade ;
-                view_Upgrade.setCenter({945.f, 500.f}); 
+                view_Hover_Upgrade =  Default_Upgrade ; 
 
             }
             
@@ -922,6 +989,8 @@
                 Vector2i Position = Count_Position - Last_Position ;
               
                 view_Upgrade.move(Vector2f(-Position.x,-Position.y));
+                view_Hover_Upgrade.move(Vector2f(-Position.x,-Position.y));
+
             }
 
             Last_Position = Mouse::getPosition(window);
@@ -939,7 +1008,7 @@
             }else if (MouseWheel->delta < 0){
             
                 if (view_Upgrade.getSize().x < 1500.f)
-                    view_Upgrade.zoom(1.1f);  
+                    view_Upgrade.zoom(1.3f);  
             }
 
         }
@@ -1013,24 +1082,28 @@
 
             }
 
-            for( auto [ Index , Coins , Content , Text , Is_Hover ] : Prix_Actuel ){
+        window.setView(view_Hover_Upgrade);
 
-                if(Is_Hover){
+        for( auto [ Index , Coins , Content , Text , Is_Hover ] : Prix_Actuel ){
+
+            if(Is_Hover){
                     
-                    for( int i = 0 ; i < Frame_Skills_Upgrade.size() ; i++ )
-                        window.draw(Frame_Skills_Upgrade[i]);
+                for( int i = 0 ; i < Frame_Skills_Upgrade.size() ; i++ )
+                    window.draw(Frame_Skills_Upgrade[i]);
 
-                    for( int i = 0 ; i < Text_Skills_Upgrade.size() ; i++ )
-                        window.draw(Text_Skills_Upgrade[i]);
+                for( int i = 0 ; i < Text_Skills_Upgrade.size() ; i++ )
+                    window.draw(Text_Skills_Upgrade[i]);
 
-                    for( int i = 6 ; i < Icon_Coins_Upgrade_Sprite.size() ; i++ ){
+                for( int i = 6 ; i < Icon_Coins_Upgrade_Sprite.size() ; i++ ){
                         
-                        if(Is_Hover_Poison[i-6])
-                            window.draw(Icon_Coins_Upgrade_Sprite[i].value());
+                    if(Is_Hover_Poison[i-6])
+                        window.draw(Icon_Coins_Upgrade_Sprite[i].value());
 
-                    }
                 }
+
             }
+
+        }
 
         window.setView(window.getDefaultView());
 

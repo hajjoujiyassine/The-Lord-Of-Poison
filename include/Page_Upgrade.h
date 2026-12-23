@@ -64,13 +64,13 @@ class Page_Upgrade : public Text_Upgrade , public Frame_Upgrade , virtual public
         bool Is_Move_Click;
 
         vector<tuple<int,int,int,string,bool>> Prix_Actuel;
-        vector<tuple<float,float,float,float,float,float,float,float,float,float>> Group_Hover;
         vector<int> Coins_Actuel;
 
         int End_Skills;
 
         View view_Upgrade;
         View Default_Upgrade;
+        View view_Hover_Upgrade;
     
         Vector2i Last_Position;
         bool Is_Hover = false;

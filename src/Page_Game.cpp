@@ -99,7 +99,7 @@
 
             Local = Location::Upgrade;
             Choix = Menu::None;
-            view_Upgrade.setCenter({945.f, 500.f});  
+            view_Upgrade.setCenter({935.f, 505.f});   
 
         }
 
